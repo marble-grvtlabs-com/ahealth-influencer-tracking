@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19 21:35",
+  "as_of": "2026-12-20 16:40",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -3559,6 +3559,18 @@
       "via": "code"
     },
     {
+      "inviter": "6b17b0bb778efceaf159b6a8",
+      "at": "2026-12-19 15:11",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-19 16:33",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
       "inviter": "6b17b0ba778efceaf159b6a4",
       "at": "2026-12-11 12:33",
       "os": "아이폰",
@@ -3655,6 +3667,18 @@
       "via": "code"
     },
     {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-19 23:05",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-20 09:16",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
       "inviter": "6b1f3ace0b3f8a3e820cd52c",
       "at": "2026-12-14 18:42",
       "os": "아이폰",
@@ -3715,14 +3739,14 @@
       "via": "code"
     },
     {
-      "inviter": "6b17b0bb778efceaf159b6a8",
-      "at": "2026-12-19 15:11",
+      "inviter": "6b1f3ace0b3f8a3e820cd52c",
+      "at": "2026-12-20 05:20",
       "os": "아이폰",
       "via": "code"
     },
     {
-      "inviter": "6af5867f963745c0cc1cd242",
-      "at": "2026-12-19 16:33",
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-20 14:20",
       "os": "안드로이드",
       "via": "code"
     }
@@ -3765,7 +3789,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-19 21:30",
+  "mongo_as_of": "2026-12-20 16:32",
   "mixpanel": {
     "as_of": "2026-12-17 10:30",
     "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
