@@ -165,6 +165,31 @@ def final1(mem):
 <p class="muted">지스터(12/14)는 Mixpanel이 12/11에 종료돼 AppsFlyer 한국 오가닉 가입으로 같은 규칙을 적용했습니다. 기준 {z["baseline"]:.0f}명, 인정선 {z["line"]:.0f}명에 {", ".join(f"{k.replace('-', '/')} {v}명" for k, v in z["days"])}으로 넘은 날이 없습니다.</p>
 <p class="muted">춘자·건강봇 같은 온드미디어는 계산에서 뺐습니다. 11/20~21 한국 계정 조회는 하루 1.7만~1.9만 회로 평소와 같았고 춘자가 하루 30만~61만 회 늘어난 11/24~26·12/4에도 한국 오가닉 가입은 오르지 않았습니다.</p></section>"""
 
+def uplift2(mem):
+    """2차 코드 없이 들어온 증분. 1차와 같은 규칙(기준 + 하루 흔들림 × 2 를 넘은 날만 인정)."""
+    f = d.get("round2_uplift")
+    if not f: return ""
+    up = f["uplift"]; line = f["line"]; ms = [i for i in mem if i.get("uploaded") or cnt(i["user_id"])]
+    ms.sort(key=lambda i: (-cnt(i["user_id"]), i["upload"] or "9"))
+    row = lambda i: (f'<tr><td><b>{e(i["name"])}</b><br><span class="muted">{day(i["upload"]) if i.get("uploaded") else "업로드 전"}</span></td><td class="n">{man(i["cost"])}</td>'
+        f'<td class="n g">{cnt(i["user_id"], "code")}명</td><td class="n">{cnt(i["user_id"], "link")}명</td><td class="n"><b>{up.get(i["name"], 0)}명</b></td></tr>')
+    tc, tl = (sum(cnt(i["user_id"], v) for i in ms) for v in ("code", "link"))
+    body = "".join(map(row, ms)) + f'<tr class="sum"><td><b>합계</b></td><td class="n"><b>{man(sum(i["cost"] for i in ms))}</b></td><td class="n g"><b>{tc}명</b></td><td class="n"><b>{tl}명</b></td><td class="n"><b>{sum(up.values())}명</b></td></tr>'
+    mx = max([line] + [v for _, v in f["days"]]) * 1.1; ups = {}
+    for i in ms:
+        if i.get("uploaded"): ups.setdefault(i["upload"][5:], []).append(i["name"])
+    bars = "".join(f'<div style="flex:1;text-align:center;font-size:11px"><div class="muted">{v}</div><div style="height:{v / mx * 150:.0f}px;background:{"var(--brand)" if v > line else "#cfd4da"};border-radius:3px 3px 0 0"></div><div class="muted" style="height:18px;line-height:18px">{k.replace("-", "/")}</div><div style="height:28px;color:var(--brand-ink);font-size:10px;line-height:1.2">{e(" · ".join(ups.get(k, [])))}</div></div>' for k, v in f["days"])
+    hl = lambda y, c, t: f'<div style="position:absolute;left:0;right:0;bottom:{y / mx * 150 + 46:.0f}px;border-top:1px dashed {c}"><span style="position:absolute;right:0;top:-17px;font-size:11px;color:{c};background:var(--bg,#fff);padding:0 4px">{t}</span></div>'
+    over = [k for k, v in f["days"] if v > line]
+    res = f'넘은 날은 {", ".join(k.replace("-", "/") for k in over)}입니다.' if over else "넘은 날이 없어 2차 영상의 코드 없이 들어온 증분은 0명입니다."
+    return f"""<section><h2>2차 가입 · 코드 없이 들어온 증분</h2><p class="muted">1차와 같은 방법으로 계산했습니다. {stamp(f["as_of"])} 기준이고 가입 수를 다 센 {f["days"][-1][0].replace("-", "/")}까지 봤습니다.</p>
+<div class="scroll"><table class="kr" style="min-width:560px"><thead><tr><th>인플루언서</th><th class="n">비용</th><th class="n g">초대 코드</th><th class="n">링크</th><th class="n">코드 없이 들어온 증분</th></tr></thead><tbody>{body}</tbody></table></div>
+<h3 style="margin-top:22px">인정된 날</h3>
+<p>평소 하루 {f["baseline"]:.0f}명, 인정선 {line:.0f}명(평소 + 하루 흔들림 {f["sd"]:.0f}명 × 2)입니다. {res}</p>
+<div class="scroll"><div style="position:relative;display:flex;align-items:flex-end;gap:4px;min-width:700px;padding:8px 92px 0 0">{hl(f["baseline"], "#868e96", f'기준 {f["baseline"]:.0f}명')}{hl(line, "var(--brand-ink)", f"인정선 {line:.0f}명")}{bars}</div></div>
+<p class="muted">{e(f["source"])}. 0명은 코드를 안 넣고 들어온 사람이 한 명도 없다는 뜻이 아니라 하루 흔들림보다 커 보이는 증가가 없었다는 뜻입니다.</p>
+<p class="muted">1차 유연조·여준영 때 쓴 Mixpanel은 12/11에 종료돼 지스터와 같은 AppsFlyer 숫자와 기준을 썼습니다. 두 도구는 세는 방법이 달라 1차 가입 수와 바로 비교할 수 없습니다.</p></section>"""
+
 def med_of(xs):
     xs = sorted(x for x in xs if x is not None)
     if not xs: return None
@@ -307,7 +332,7 @@ for k, rnd in enumerate(("1차", "2차")):
     cc, rr = render(mem)
     tot = sum(cnt(i["user_id"]) for i in mem); nup = sum(1 for i in mem if i["uploaded"])
     tabs += f'<button data-p="r{k+1}" class="{"active-section" if k == 0 else ""}">{rnd} 캠페인 · {len(mem)}명</button>'
-    panes += (f'<div class="pane" id="r{k+1}"{"" if k == 0 else " hidden"}>' + (final1(mem) if rnd == "1차" else "") + f'<section><h2>{rnd} 핵심</h2><p class="muted">계약 {len(mem)}명 · 업로드 {nup}명 · 가입 합계 {tot}명</p><div class="camps">{cc}</div></section>'
+    panes += (f'<div class="pane" id="r{k+1}"{"" if k == 0 else " hidden"}>' + (final1(mem) if rnd == "1차" else uplift2(mem)) + f'<section><h2>{rnd} 핵심</h2><p class="muted">계약 {len(mem)}명 · 업로드 {nup}명 · 가입 합계 {tot}명</p><div class="camps">{cc}</div></section>'
               + (cat_perf(mem) if rnd == "2차" else "") + f'<section><h2>{rnd} 인플루언서별</h2><p class="muted">이름을 누르면 올라간 게시물이 열립니다. CVR은 조회 대비 가입 비율입니다. {SRC}</p>'
               f'<div class="scroll"><table class="all">{HEAD}<tbody>{rr}</tbody></table></div></section></div>')
 mem2 = sorted([i for i in infl if i.get("round") == "2차"], key=cat_key)
