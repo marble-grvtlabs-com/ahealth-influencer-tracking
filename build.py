@@ -176,19 +176,22 @@ def uplift2(mem):
     tc, tl = (sum(cnt(i["user_id"], v) for i in ms) for v in ("code", "link"))
     body = "".join(map(row, ms)) + f'<tr class="sum"><td><b>합계</b></td><td class="n"><b>{man(sum(i["cost"] for i in ms))}</b></td><td class="n g"><b>{tc}명</b></td><td class="n"><b>{tl}명</b></td><td class="n"><b>{sum(up.values())}명</b></td></tr>'
     mx = max([line] + [v for _, v in f["days"]]) * 1.1; ups = {}
-    for i in ms:
-        if i.get("uploaded"): ups.setdefault(i["upload"][5:], []).append(i["name"])
-    bars = "".join(f'<div style="flex:1;text-align:center;font-size:11px"><div class="muted">{v}</div><div style="height:{v / mx * 150:.0f}px;background:{"var(--brand)" if v > line else "#cfd4da"};border-radius:3px 3px 0 0"></div><div class="muted" style="height:18px;line-height:18px">{k.replace("-", "/")}</div><div style="height:28px;color:var(--brand-ink);font-size:10px;line-height:1.2">{e(" · ".join(ups.get(k, [])))}</div></div>' for k, v in f["days"])
-    hl = lambda y, c, t: f'<div style="position:absolute;left:0;right:0;bottom:{y / mx * 150 + 46:.0f}px;border-top:1px dashed {c}"><span style="position:absolute;right:0;top:-17px;font-size:11px;color:{c};background:var(--bg,#fff);padding:0 4px">{t}</span></div>'
-    over = [k for k, v in f["days"] if v > line]
+    for i in d["influencers"]:
+        if i.get("uploaded") and i.get("upload"): ups.setdefault(i["upload"][5:], []).append(i["name"])
+    lv = {k: n % 2 * 2 for n, k in enumerate(sorted(ups))}  # 이름이 옆 날짜와 겹치지 않게 두 줄로 엇갈린다
+    first = {k[5:] for k, *_ in d["round1_final"]["credited_days"]}; hit = lambda k, v: k in first or (k >= f["start"] and v > line)
+    bars = "".join(f'<div style="flex:1 0 0;min-width:0;text-align:center;font-size:10px"><div class="muted" style="font-size:10px;line-height:15px;white-space:nowrap">{v}</div><div style="height:{v / mx * 150:.0f}px;background:{"var(--brand)" if hit(k, v) else "#cfd4da"};border-radius:3px 3px 0 0"></div><div class="muted" style="height:18px;font-size:10px;line-height:18px;white-space:nowrap;letter-spacing:-.4px">{f"{int(k[:2])}/{int(k[3:])}" if n == 0 or k.endswith("-01") else int(k[3:])}</div><div style="height:52px;padding-top:{lv.get(k, 0) * 13}px;box-sizing:border-box;color:var(--brand-ink);font-size:10px;line-height:13px;white-space:nowrap;display:flex;flex-direction:column;align-items:center">{"".join(f"<span>{e(x)}</span>" for x in ups.get(k, []))}</div></div>' for n, (k, v) in enumerate(f["days"]))
+    hl = lambda y, c, t: f'<div style="position:absolute;left:0;right:0;bottom:{y / mx * 150 + 70:.0f}px;border-top:1px dashed {c}"><span style="position:absolute;right:0;top:-17px;font-size:11px;color:{c};background:var(--bg,#fff);padding:0 4px">{t}</span></div>'
+    over = [k for k, v in f["days"] if k >= f["start"] and v > line]
     res = f'넘은 날은 {", ".join(k.replace("-", "/") for k in over)}입니다.' if over else "넘은 날이 없어 2차 영상의 코드 없이 들어온 증분은 0명입니다."
     return f"""<section><h2>2차 가입 · 코드 없이 들어온 증분</h2><p class="muted">1차와 같은 방법으로 계산했습니다. {stamp(f["as_of"])} 기준이고 가입 수를 다 센 {f["days"][-1][0].replace("-", "/")}까지 봤습니다.</p>
 <div class="scroll"><table class="kr" style="min-width:560px"><thead><tr><th>인플루언서</th><th class="n">비용</th><th class="n g">초대 코드</th><th class="n">링크</th><th class="n">코드 없이 들어온 증분</th></tr></thead><tbody>{body}</tbody></table></div>
 <h3 style="margin-top:22px">인정된 날</h3>
-<p>평소 하루 {f["baseline"]:.0f}명, 인정선 {line:.0f}명(평소 + 하루 흔들림 {f["sd"]:.0f}명 × 2)입니다. {res}</p>
-<div class="scroll"><div style="position:relative;display:flex;align-items:flex-end;gap:4px;min-width:700px;padding:8px 92px 0 0">{hl(f["baseline"], "#868e96", f'기준 {f["baseline"]:.0f}명')}{hl(line, "var(--brand-ink)", f"인정선 {line:.0f}명")}{bars}</div></div>
+<p>2차 첫 업로드 전 열흘({f["base_from"].replace("-", "/")}~{f["base_to"].replace("-", "/")})은 하루 평균 {f["baseline"]:.0f}명이고, 인정선은 {line:.0f}명(평소 + 하루 흔들림 {f["sd"]:.0f}명 × 2)입니다. {res}</p>
+<div class="scroll"><div style="position:relative;display:flex;align-items:flex-end;gap:3px;min-width:1080px;padding:8px 84px 0 0">{hl(f["baseline"], "#868e96", f'기준 {f["baseline"]:.0f}명')}{hl(line, "var(--brand-ink)", f"인정선 {line:.0f}명")}{bars}</div></div>
 <p class="muted">{e(f["source"])}. 0명은 코드를 안 넣고 들어온 사람이 한 명도 없다는 뜻이 아니라 하루 흔들림보다 커 보이는 증가가 없었다는 뜻입니다.</p>
-<p class="muted">1차 유연조·여준영 때 쓴 Mixpanel은 12/11에 종료돼 지스터와 같은 AppsFlyer 숫자와 기준을 썼습니다. 두 도구는 세는 방법이 달라 1차 가입 수와 바로 비교할 수 없습니다.</p></section>"""
+<p class="muted">그래프는 1차와 2차를 같은 자료로 이어 그렸습니다. 색칠한 날은 1차에서 인정된 11/20·11/21과 2차에서 인정선을 넘은 날입니다. 1차 표의 확정 숫자는 12/11에 끊긴 Mixpanel로 센 값이라 이 그래프보다 큽니다. 겹치는 31일을 비교하면 이 자료는 Mixpanel의 약 70%이고 오르내림은 비슷합니다.</p>
+<p class="muted">평소 열흘에는 가입이 유독 많았던 12/6(566명)이 들어 있습니다. 이날을 빼면 인정선이 낮아져 12/13(492명)과 12/17(476명)이 넘습니다. 12/17은 그날 조회가 1만 넘게 늘어난 것으로 확인된 2차 영상이 없어 1차 규칙대로 나눠 주지 않았고, 12/13은 그날 조회 기록이 없어 판단할 수 없습니다.</p></section>"""
 
 def med_of(xs):
     xs = sorted(x for x in xs if x is not None)
