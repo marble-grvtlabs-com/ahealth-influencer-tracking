@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21 15:32",
+  "as_of": "2026-12-21 21:22",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -108,8 +108,8 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 85751,
-      "likes": 637,
+      "views": 86103,
+      "likes": 641,
       "comments": 151,
       "shares": 0,
       "saves": 0,
@@ -243,7 +243,7 @@
       "code": "SEOYNG",
       "link": "https://ahealth.onelink.me/0mmS/seoyng",
       "user_id": "6b2209d3c7786e8b85dd25c0",
-      "upload": "2026-12-24",
+      "upload": "2026-12-22",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 100000,
@@ -471,7 +471,7 @@
     },
     {
       "name": "둥지",
-      "code": "DUNGJI",
+      "code": "",
       "link": "https://ahealth.onelink.me/0mmS/dungji",
       "user_id": "6b17b0ba778efceaf159b6a2",
       "upload": "2026-12-24",
@@ -491,7 +491,8 @@
       "median": 4494,
       "median_n": 9,
       "thumb": "thumbs/doong.gee.jpg",
-      "account": "대기업 직장인 러너"
+      "account": "대기업 직장인 러너",
+      "code_pending": "DUNGJI"
     },
     {
       "name": "혜니",
@@ -960,7 +961,7 @@
       "code": "SIYEON",
       "link": "https://ahealth.onelink.me/0mmS/siyeon",
       "user_id": "6b2209d7c7786e8b85dd25d8",
-      "upload": "",
+      "upload": "2026-12-21",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 50000,
@@ -1076,7 +1077,8 @@
       "median": 61000,
       "median_n": 9,
       "thumb": "thumbs/backbombb.jpg",
-      "account": "간호사 · 운동 · 재테크 · 연기 (인증 계정)"
+      "account": "간호사 · 운동 · 재테크 · 연기 (인증 계정)",
+      "code_pending": "BACKBO"
     },
     {
       "name": "무수코드",
@@ -1101,7 +1103,8 @@
       "median": 18500,
       "median_n": 10,
       "account": "부부 일상 콩트",
-      "thumb": "thumbs/moosoo_code.jpg"
+      "thumb": "thumbs/moosoo_code.jpg",
+      "code_pending": "MOOSOO"
     },
     {
       "name": "제니파파",
@@ -1178,7 +1181,8 @@
       "median": null,
       "median_n": null,
       "thumb": "",
-      "account": ""
+      "account": "",
+      "code_pending": "JJPAPA"
     }
   ],
   "signups": [
