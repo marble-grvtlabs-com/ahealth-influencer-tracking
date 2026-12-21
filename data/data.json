@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21 21:22",
+  "as_of": "2026-12-21 21:26",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -1105,32 +1105,6 @@
       "account": "부부 일상 콩트",
       "thumb": "thumbs/moosoo_code.jpg",
       "code_pending": "MOOSOO"
-    },
-    {
-      "name": "제니파파",
-      "code": "",
-      "link": "",
-      "user_id": "",
-      "upload": "",
-      "uploaded": false,
-      "channel": "인스타그램 릴스",
-      "cost": 100000,
-      "cost_note": "",
-      "post": null,
-      "campaign": "전환 캠페인",
-      "round": "2차",
-      "handle": "love_jennypapa",
-      "group": "가족·돌봄",
-      "category": "부부·가족 이야기",
-      "concept": "아빠·딸 가족 일상",
-      "persona": "아빠(제니파파)·딸 제니",
-      "followers": "6.3천",
-      "audience": "3040 부모, 가족 일상 공감",
-      "median": 7340,
-      "median_n": 10,
-      "thumb": "thumbs/love_jennypapa.jpg",
-      "account": "캐나다 13년 살다 온 가족 일상",
-      "code_pending": "JENIPA"
     },
     {
       "name": "초초로그",
