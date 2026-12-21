@@ -62,7 +62,9 @@ def render(members):
     infl = members
     total = sum(cnt(i["user_id"]) for i in infl); n_link = sum(cnt(i["user_id"], "link") for i in infl); n_code = total - n_link
     up = [i for i in infl if i["uploaded"]]
-    up_cost = sum(i["cost"] for i in up); up_views = sum(i["views"] for i in up)
+    up_cost = sum(i["cost"] for i in up); up_views = sum(i.get("views") or 0 for i in up)
+    seen = [i for i in up if i.get("views")]  # 조회를 아직 못 본 사람은 조회 단가·가입률에서 뺀다
+    seen_cost = sum(i["cost"] for i in seen); seen_sg = sum(cnt(i["user_id"]) for i in seen)
     all_cost = sum(i["cost"] for i in infl)
     kr_cpm1 = kr["spend"] / kr["impressions"]; kr_cpa = kr["spend"] / kr["signups"]
     
@@ -87,8 +89,8 @@ def render(members):
             n = c + l
             when = f'{day(i["upload"])}<br>' + (f'{clock(i["posted_at"])}<br>' if i.get("posted_at") else "") + '<span class="idx good">업로드 완료</span>'
             m = "".join((f'<td class="n">{i[k]:,}</td>' if not (k == "views" and i.get("views_src") == "화면" and i[k] >= 10000) else f'<td class="n">약 {views_txt(i[k])}</td>') if isinstance(i.get(k), int) else '<td class="n">-</td>' for k in KEYS)
-            m += f'<td class="n g"><b>{c}명</b></td><td class="n"><b>{l}명</b></td><td class="n"><b>{n}명</b></td><td class="n"><b>{pct(n, i["views"])}</b></td>'
-            m += f'<td class="n g"><b>{won1(i["cost"] / i["views"])}</b></td><td class="n"><b>{won(i["cost"] / n) if n else "-"}</b></td>'
+            m += f'<td class="n g"><b>{c}명</b></td><td class="n"><b>{l}명</b></td><td class="n"><b>{n}명</b></td><td class="n"><b>{pct(n, i["views"]) if i.get("views") else "-"}</b></td>'
+            m += f'<td class="n g"><b>{won1(i["cost"] / i["views"]) if i.get("views") else "-"}</b></td><td class="n"><b>{won(i["cost"] / n) if n else "-"}</b></td>'
         else:
             when = f'{day(i["upload"])}<br><span class="idx mid">업로드 예정</span>'
             m = "".join(f'<td class="n{" g" if k in (5, 9) else ""}">{DASH}</td>' for k in range(11))
@@ -96,15 +98,15 @@ def render(members):
                  + (f'<td><code>{e(i["code"])}</code><br><a href="{e(i["link"])}">{e(i["link"].replace("https://", ""))}</a></td></tr>' if i["code"] else '<td><span class="muted">코드 세팅 전</span></td></tr>'))
     rows += (f'<tr class="sum"><td><b>총합계</b><br><span class="muted">계약 {len(infl)}명 · 업로드 {len(up)}명</span></td><td></td><td class="n"><b>{man(all_cost)}</b><br><span class="muted">업로드분 {man(up_cost)}</span></td>'
              + "".join(f'<td class="n"><b>{sum(i.get(k) or 0 for i in up):,}</b></td>' for k in KEYS)
-             + f'<td class="n g"><b>{n_code}명</b></td><td class="n"><b>{n_link}명</b></td><td class="n"><b>{total}명</b></td><td class="n"><b>{pct(total, up_views)}</b></td>'
-             + f'<td class="n g"><b>{won1(up_cost / up_views) if up_views else "-"}</b></td><td class="n"><b>{won(up_cost / total) if total else "-"}</b></td><td><span class="muted">단가는 업로드분 비용 기준</span></td></tr>')
+             + f'<td class="n g"><b>{n_code}명</b></td><td class="n"><b>{n_link}명</b></td><td class="n"><b>{total}명</b></td><td class="n"><b>{pct(seen_sg if len(seen) < len(up) else total, up_views)}</b></td>'
+             + f'<td class="n g"><b>{won1(seen_cost / up_views) if up_views else "-"}</b></td><td class="n"><b>{won(up_cost / total) if total else "-"}</b></td><td><span class="muted">단가는 업로드분 비용 기준</span></td></tr>')
     
     camp_cards = ""
     for camp, (k1, s1, k2, s2) in GOAL.items():
         mem = [i for i in infl if i["campaign"] == camp]
         if not mem: continue
         done = [i for i in mem if i["uploaded"]]
-        cost = sum(i["cost"] for i in done); views = sum(i["views"] for i in done); sg = sum(cnt(i["user_id"]) for i in done)
+        cost = sum(i["cost"] for i in done); views = sum(i.get("views") or 0 for i in done); sg = sum(cnt(i["user_id"]) for i in done)
         if camp == "조회 캠페인":
             v1 = f"{views:,}회" if done else "-"; v2 = won1(cost / views) if views else "-"
         else:
@@ -180,7 +182,7 @@ def cat_perf(mem):
         return (f'<tr{" class=\"grp\"" if big else ""}><td><{tag}>{e(label)}</{tag}></td><td class="n">{len(ms)}명</td><td class="n">{man(cost)}</td>'
                 f'<td class="n">{views_txt(round(md)) if md is not None else "-"}</td><td class="n g">{len(up)}명</td>'
                 f'<td class="n">{f"{v:,}회" if up else DASH}</td><td class="n">{f"{sg}명" if up else DASH}</td>'
-                f'<td class="n g">{won1(uc / v) if v else DASH}</td><td class="n">{won(uc / sg) if sg else DASH}</td></tr>')
+                f'<td class="n g">{won1(sum(i["cost"] for i in up if i.get("views")) / v) if v else DASH}</td><td class="n">{won(uc / sg) if sg else DASH}</td></tr>')
     body = ""
     for g, cs in ORDER:
         gm = [i for i in mem if i.get("group") == g]
@@ -262,7 +264,7 @@ def concept_tab(mem):
                 h = i.get("handle", ""); link = f"https://www.instagram.com/{h}/reels/"
                 img = f'<img class="g" src="{e(i["thumb"])}" loading="lazy" alt="{e(i["name"])} 릴스 맨 위 8개">' if i.get("thumb") else '<span class="small">화면 찍기 전</span>'
                 post = i.get("post") or i.get("up_post")
-                pv = ((f'약 {views_txt(i["views"])}' if i.get("views_src") == "화면" and i["views"] >= 10000 else f'{i["views"]:,}') if i["uploaded"] and isinstance(i.get("views"), int) else i.get("up_views", ""))
+                pv = ((f'약 {views_txt(i["views"])}' if i.get("views_src") == "화면" and i["views"] >= 10000 else f'{i["views"]:,}') if i["uploaded"] and isinstance(i.get("views"), int) else i.get("up_views", "-" if i["uploaded"] else ""))
                 post = post if i["uploaded"] else None
                 up = (f'<div class="row2"><span class="tag green">업로드 완료</span><a class="up" href="{e(post)}">업로드본 보기</a><span class="small">조회 {e(pv)}</span></div>' if post else "")
                 v, k = i.get("median"), i.get("median_n") or 0
