@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21 10:22",
+  "as_of": "2026-12-21 10:28",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -108,9 +108,9 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 84340,
-      "likes": 633,
-      "comments": 154,
+      "views": 85511,
+      "likes": 635,
+      "comments": 151,
       "shares": 0,
       "saves": 0,
       "day7": {
@@ -1178,7 +1178,7 @@
       "code": "",
       "link": "",
       "user_id": "",
-      "upload": "",
+      "upload": "2026-12-26",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 150000,
@@ -1229,7 +1229,7 @@
       "code": "",
       "link": "",
       "user_id": "",
-      "upload": "",
+      "upload": "2027-01-02",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 100000,
@@ -1266,6 +1266,31 @@
       "handle": "vomvomyozm",
       "group": "운동·건강",
       "category": "운동 강사·건강 정보",
+      "concept": "",
+      "persona": "",
+      "followers": "",
+      "audience": "",
+      "median": null,
+      "median_n": null,
+      "thumb": "",
+      "account": ""
+    },
+    {
+      "name": "진진파파",
+      "code": "",
+      "link": "",
+      "user_id": "",
+      "upload": "2026-12-24",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 200000,
+      "cost_note": "3.3% 떼기 전",
+      "post": null,
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "bliss_tory",
+      "group": "가족·돌봄",
+      "category": "부부·가족 이야기",
       "concept": "",
       "persona": "",
       "followers": "",
@@ -3772,6 +3797,18 @@
       "at": "2026-12-20 21:10",
       "os": "아이폰",
       "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-21 08:43",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-12-20 23:14",
+      "os": "아이폰",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -3812,7 +3849,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-20 22:40",
+  "mongo_as_of": "2026-12-21 10:25",
   "mixpanel": {
     "as_of": "2026-12-17 10:30",
     "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
