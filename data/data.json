@@ -1,4163 +1,4163 @@
 {
- "as_of": "2026-12-22 21:26",
- "influencers": [
-  {
-   "name": "고잉메리미",
-   "code": "GOINGM",
-   "link": "https://ahealth.onelink.me/0mmS/goingm",
-   "user_id": "6af5867f963745c0cc1cd242",
-   "upload": "2026-11-19",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 1500000,
-   "cost_note": "VAT 별도",
-   "post": "https://www.instagram.com/reel/Df6rhsqSCyJ/",
-   "posted_at": "2026-11-19 17:48",
-   "views": 298000,
-   "likes": 934,
-   "comments": 25,
-   "shares": 112,
-   "saves": 98,
-   "campaign": "조회 캠페인",
-   "day7": {
-    "views": 65791,
-    "likes": 400,
-    "comments": 15,
-    "shares": 57,
-    "saves": 54,
-    "signups_code": 7,
-    "signups_link": 1,
-    "recorded_at": "2026-11-26 21:27"
-   },
-   "round": "1차",
-   "views_src": "화면"
-  },
-  {
-   "name": "여준영",
-   "code": "YEOJUN",
-   "link": "https://ahealth.onelink.me/0mmS/yeojun",
-   "user_id": "6af5867f963745c0cc1cd23e",
-   "upload": "2026-11-20",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 1500000,
-   "cost_note": "3.3% 떼기 전",
-   "post": "https://www.instagram.com/reel/Df8bijhzXyq/",
-   "posted_at": "2026-11-20 10:05",
-   "views": 529000,
-   "likes": 9861,
-   "comments": 104,
-   "shares": 1614,
-   "saves": 337,
-   "campaign": "조회 캠페인",
-   "round": "1차",
-   "views_src": "화면"
-  },
-  {
-   "name": "유연조",
-   "code": "YEONJO",
-   "link": "https://ahealth.onelink.me/0mmS/yeonjo",
-   "user_id": "6af5867f963745c0cc1cd240",
-   "upload": "2026-11-20",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 3000000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "조회 캠페인",
-   "post": "https://www.instagram.com/reel/Df9RtJzB6dW/",
-   "posted_at": "2026-11-20 17:56",
-   "views": 563000,
-   "likes": 4665,
-   "comments": 98,
-   "shares": 11258,
-   "saves": 535,
-   "round": "1차",
-   "views_src": "화면"
-  },
-  {
-   "name": "고도비만 미연이",
-   "code": "MIYEON",
-   "link": "https://ahealth.onelink.me/0mmS/miyeon",
-   "user_id": "6af57ebb9da3d4668e933468",
-   "upload": "2026-11-24",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 600000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "post": "https://www.instagram.com/reel/DgH8icsCKsi/",
-   "posted_at": "2026-11-24 21:23",
-   "views": 16000,
-   "likes": 113,
-   "comments": 20,
-   "shares": 2,
-   "saves": 12,
-   "round": "1차",
-   "views_src": "화면"
-  },
-  {
-   "name": "나도 산다",
-   "code": "NADOSD",
-   "link": "https://ahealth.onelink.me/0mmS/nadosd",
-   "user_id": "6af5867e963745c0cc1cd23a",
-   "upload": "2026-11-29",
-   "uploaded": true,
-   "channel": "유튜브 쇼츠",
-   "cost": 800000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
-   "posted_at": "2026-11-29 20:30",
-   "views": 87206,
-   "likes": 648,
-   "comments": 153,
-   "shares": 0,
-   "saves": 0,
-   "day7": {
-    "views": 69097,
-    "likes": 534,
-    "comments": 130,
-    "shares": 0,
-    "saves": 0,
-    "signups_code": 20,
-    "signups_link": 2,
-    "recorded_at": "2026-12-07 03:25"
-   },
-   "round": "1차"
-  },
-  {
-   "name": "한결",
-   "code": "HGYEOL",
-   "link": "https://ahealth.onelink.me/0mmS/hgyeol",
-   "user_id": "6af5867e963745c0cc1cd238",
-   "upload": "2026-12-03",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 1000000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "post": "https://www.instagram.com/reel/DgesMN5AcRr/",
-   "posted_at": "2026-12-03 17:23",
-   "views": 15000,
-   "likes": 87,
-   "comments": 6,
-   "round": "1차",
-   "views_src": "화면"
-  },
-  {
-   "name": "지스터",
-   "code": "ZISTER",
-   "link": "https://ahealth.onelink.me/0mmS/zister",
-   "user_id": "6b1f3ace0b3f8a3e820cd52c",
-   "upload": "2026-12-14",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 850000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "post": "https://www.instagram.com/reel/Dg7BgfYzbKQ/",
-   "posted_at": "2026-12-14 17:31",
-   "views": 14000,
-   "likes": 48,
-   "comments": 62,
-   "round": "1차",
-   "views_src": "화면"
-  },
-  {
-   "name": "신은희",
-   "code": "EUNHEE",
-   "link": "https://ahealth.onelink.me/0mmS/eunhee",
-   "user_id": "6b17b0ba778efceaf159b6a4",
-   "upload": "2026-12-11",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 250000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "post": "https://www.instagram.com/reel/DgyvBsYS-Ie/",
-   "posted_at": "2026-12-11 12:13",
-   "views": 23000,
-   "likes": 169,
-   "comments": 8,
-   "round": "2차",
-   "handle": "ssapsa",
-   "group": "운동·건강",
-   "category": "다이어트·감량·유지",
-   "concept": "-33kg 뒤 유지",
-   "persona": "30대 육아맘",
-   "followers": "8.8천",
-   "audience": "3040 여성 감량·러닝",
-   "median": 18500,
-   "median_n": 10,
-   "thumb": "thumbs/ssapsa.jpg",
-   "account": "-33kg 러닝 감량",
-   "up_post": "https://www.instagram.com/reel/DgyvBsYS-Ie/",
-   "up_views": "1.6만",
-   "views_src": "화면",
-   "day7": {
-    "views": 22000,
-    "likes": null,
-    "comments": null,
-    "shares": null,
-    "saves": null,
-    "signups_code": 16,
-    "signups_link": 0,
-    "recorded_at": "2026-12-19 10:30",
-    "note": "8일차 화면 조회(좋아요 등 화면에 없음)"
-   }
-  },
-  {
-   "name": "조의영역",
-   "code": "JOUIYE",
-   "link": "https://ahealth.onelink.me/0mmS/jouiye",
-   "user_id": "6b17b0b9778efceaf159b69e",
-   "upload": "2026-12-14",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 300000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "post": "https://www.instagram.com/reel/Dg4tPqJyU91/",
-   "posted_at": "2026-12-13 19:53",
-   "views": 38000,
-   "likes": 191,
-   "comments": 3,
-   "round": "2차",
-   "handle": "h_jotv",
-   "group": "운동·건강",
-   "category": "운동 강사·건강 정보",
-   "concept": "다이어트 파스타",
-   "persona": "30대 남성 트레이너",
-   "followers": "5.3천",
-   "audience": "2030 남녀 다이어트·헬스",
-   "median": 29000,
-   "median_n": 10,
-   "thumb": "thumbs/h_jotv.jpg",
-   "account": "15년차 트레이너",
-   "up_post": "https://www.instagram.com/reel/Dg4tPqJyU91/",
-   "up_views": "3.7만",
-   "views_src": "화면"
-  },
-  {
-   "name": "정서영",
-   "code": "SEOYNG",
-   "link": "https://ahealth.onelink.me/0mmS/seoyng",
-   "user_id": "6b2209d3c7786e8b85dd25c0",
-   "upload": "2026-12-22",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 100000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "jeongmi23funny",
-   "group": "가족·돌봄",
-   "category": "투병·부모 돌봄",
-   "concept": "치매 할머니 일상",
-   "persona": "출연 80대 치매 할머니 · 운영은 딸(50대)",
-   "followers": "5.3천",
-   "audience": "4060 여성, 부모 돌봄·치매 가족 공감",
-   "median": 13000,
-   "median_n": 10,
-   "thumb": "thumbs/jeongmi23funny.jpg",
-   "account": "오봉이와 할머니",
-   "code_pending": "JEOOMI"
-  },
-  {
-   "name": "지수",
-   "code": "JISUYG",
-   "link": "https://ahealth.onelink.me/0mmS/jisuyg",
-   "user_id": "6b2209d3c7786e8b85dd25c2",
-   "upload": "2026-12-25",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 50000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "jisu.yoga.tes",
-   "group": "운동·건강",
-   "category": "운동 강사·건강 정보",
-   "concept": "강사 운동 일상",
-   "persona": "20대 후반~30대 여성 강사",
-   "followers": "3.9천",
-   "audience": "2030 여성 운동",
-   "median": 1981,
-   "median_n": 9,
-   "thumb": "thumbs/jisu.yoga.tes.jpg",
-   "account": "요가·필라테스 강사"
-  },
-  {
-   "name": "냐냐효빈",
-   "code": "HYOBIN",
-   "link": "https://ahealth.onelink.me/0mmS/hyobin",
-   "user_id": "6b2209d2c7786e8b85dd25ba",
-   "upload": "",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 200000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "nyanya_hyobin",
-   "group": "여성·엄마 일상",
-   "category": "육아·워킹맘",
-   "concept": "가족 상황극",
-   "persona": "30대 육아맘",
-   "followers": "3만",
-   "audience": "2030 육아맘",
-   "median": 28000,
-   "median_n": 9,
-   "thumb": "thumbs/nyanya_hyobin.jpg",
-   "account": "가족·육아 상황극"
-  },
-  {
-   "name": "씅새댁",
-   "code": "XXEUNG",
-   "link": "https://ahealth.onelink.me/0mmS/xxeung",
-   "user_id": "6b2209d4c7786e8b85dd25c6",
-   "upload": "2026-12-23",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 150000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "xxeung_home",
-   "group": "여성·엄마 일상",
-   "category": "살림·생활 절약",
-   "concept": "신혼 살림",
-   "persona": "30대 초 신혼(군인 가족)",
-   "followers": "2.4천",
-   "audience": "2030 신혼·군인 가족",
-   "median": 31500,
-   "median_n": 10,
-   "thumb": "thumbs/xxeung_home.jpg",
-   "account": "신혼 구축집 살림·리빙"
-  },
-  {
-   "name": "해야지",
-   "code": "HEYAJI",
-   "link": "https://ahealth.onelink.me/0mmS/heyaji",
-   "user_id": "6b17b0b9778efceaf159b6a0",
-   "upload": "2026-12-16",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 350000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "heyaji.fit",
-   "group": "운동·건강",
-   "category": "다이어트·감량·유지",
-   "concept": "음식별 걸음 수 문답",
-   "persona": "40대 초(41세)",
-   "followers": "1.7만",
-   "audience": "4050 여성 다이어터",
-   "median": 6836,
-   "median_n": 10,
-   "thumb": "thumbs/heyaji.fit.jpg",
-   "account": "40대 유지어터",
-   "up_post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
-   "up_views": "1,998",
-   "post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
-   "views": 2418,
-   "views_src": "화면",
-   "likes": 13,
-   "comments": 5,
-   "posted_at": "2026-12-16 16:42"
-  },
-  {
-   "name": "아는지",
-   "code": "ANEUNJ",
-   "link": "https://ahealth.onelink.me/0mmS/aneunj",
-   "user_id": "6b17b0bc778efceaf159b6ac",
-   "upload": "2026-12-22",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 150000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "ahneunji.moves",
-   "group": "운동·건강",
-   "category": "운동 강사·건강 정보",
-   "concept": "강사 몸매관리 루틴",
-   "persona": "30대 초 여성 필라테스 강사",
-   "followers": "-",
-   "audience": "2030 여성",
-   "median": 5527,
-   "median_n": 9,
-   "thumb": "thumbs/ahneunji.moves.jpg",
-   "account": "필라테스 강사",
-   "post": "https://www.instagram.com/reel/DhPyLWZS2wo/"
-  },
-  {
-   "name": "머니스낵",
-   "code": "MOSNAK",
-   "link": "https://ahealth.onelink.me/0mmS/mosnak",
-   "user_id": "6b17b0bb778efceaf159b6a8",
-   "upload": "2026-12-19",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 150000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "money_snack_",
-   "group": "절약·재테크",
-   "category": "짠테크·저축·돈 관리",
-   "concept": "내 집 마련 안 줄인 돈",
-   "persona": "30대 남성 직장인",
-   "followers": "9.2천",
-   "audience": "2030 직장인 재테크",
-   "median": 6496,
-   "median_n": 10,
-   "thumb": "thumbs/money_snack_.jpg",
-   "account": "월급 310만 직장인 재테크",
-   "views": 2654,
-   "likes": 35,
-   "comments": 16,
-   "views_src": "화면",
-   "post": "https://www.instagram.com/reel/DhHoxh7y5X1/",
-   "posted_at": "2026-12-19 15:03"
-  },
-  {
-   "name": "김진선",
-   "code": "JINSUN",
-   "link": "https://ahealth.onelink.me/0mmS/jinsun",
-   "user_id": "6b17b0bb778efceaf159b6aa",
-   "upload": "",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 400000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "mouth__dieter",
-   "group": "운동·건강",
-   "category": "다이어트·감량·유지",
-   "concept": "PT쌤 시점 상황극",
-   "persona": "30대 여성",
-   "followers": "2.7만",
-   "audience": "2030 여성 다이어터",
-   "median": 104000,
-   "median_n": 10,
-   "thumb": "thumbs/mouth__dieter.jpg",
-   "account": "당당한 입담 다이어터"
-  },
-  {
-   "name": "이서린",
-   "code": "SEORIN",
-   "link": "https://ahealth.onelink.me/0mmS/seorin",
-   "user_id": "6b17b0bd778efceaf159b6b4",
-   "upload": "2026-12-23",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 100000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "yunavely_mom",
-   "group": "여성·엄마 일상",
-   "category": "육아·워킹맘",
-   "concept": "사진 한 장 칼로리",
-   "persona": "30대 엄마",
-   "followers": "1.1만",
-   "audience": "3040 엄마",
-   "median": 5623,
-   "median_n": 9,
-   "thumb": "thumbs/yunavely_mom.jpg",
-   "account": "키 182 엄마 뷰티·라이프"
-  },
-  {
-   "name": "둥지",
-   "code": "DUNGJI",
-   "link": "https://ahealth.onelink.me/0mmS/dungji",
-   "user_id": "6b17b0ba778efceaf159b6a2",
-   "upload": "2026-12-22",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 200000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "doong.gee",
-   "group": "운동·건강",
-   "category": "러닝·등산",
-   "concept": "러닝으로 돈 버는 법 3",
-   "persona": "30대 초 직장인 여성",
-   "followers": "-",
-   "audience": "2030 직장인 러너",
-   "median": 4494,
-   "median_n": 9,
-   "thumb": "thumbs/doong.gee.jpg",
-   "account": "대기업 직장인 러너"
-  },
-  {
-   "name": "혜니",
-   "code": "HYEFIT",
-   "link": "https://ahealth.onelink.me/0mmS/hyefit",
-   "user_id": "6b17b0bb778efceaf159b6a6",
-   "upload": "2026-12-23",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 400000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "hyeni_fit",
-   "group": "운동·건강",
-   "category": "다이어트·감량·유지",
-   "concept": "전신운동+식단 사진",
-   "persona": "30대 워킹맘(간호사)",
-   "followers": "7만",
-   "audience": "3040 여성 산후·뱃살 관리",
-   "median": 35500,
-   "median_n": 10,
-   "thumb": "thumbs/hyeni_fit.jpg",
-   "account": "산후 20kg 감량 워킹맘"
-  },
-  {
-   "name": "오세훈",
-   "code": "SEHOON",
-   "link": "https://ahealth.onelink.me/0mmS/sehoon",
-   "user_id": "6b17b0bc778efceaf159b6ae",
-   "upload": "2026-12-22",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 150000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "health_hasehun",
-   "group": "운동·건강",
-   "category": "운동 강사·건강 정보",
-   "concept": "직설 다이어트 조언",
-   "persona": "30대 남성 PT 지도자",
-   "followers": "1.7만",
-   "audience": "2030 다이어트",
-   "median": 14000,
-   "median_n": 9,
-   "thumb": "thumbs/health_hasehun.jpg",
-   "account": "PT 지도자",
-   "post": "https://www.instagram.com/reel/DhP5anezjev/"
-  },
-  {
-   "name": "다은",
-   "code": "DAEUNI",
-   "link": "https://ahealth.onelink.me/0mmS/daeuni",
-   "user_id": "6b17b0bc778efceaf159b6b0",
-   "upload": "",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 200000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "cass2000cc",
-   "group": "운동·건강",
-   "category": "러닝·등산",
-   "concept": "러닝·대회 기록",
-   "persona": "30대 여성",
-   "followers": "-",
-   "audience": "2030 러너·하이록스",
-   "median": 20000,
-   "median_n": 9,
-   "thumb": "thumbs/cass2000cc.jpg",
-   "account": "러닝·대회 기록"
-  },
-  {
-   "name": "윤성",
-   "code": "RUNMIL",
-   "link": "https://ahealth.onelink.me/0mmS/runmil",
-   "user_id": "6b2209d0c7786e8b85dd25a8",
-   "upload": "2026-12-30",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 400000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "run_military",
-   "group": "운동·건강",
-   "category": "러닝·등산",
-   "concept": "러닝 도전",
-   "persona": "20대 남성",
-   "followers": "1만",
-   "audience": "2030 러너, 남성 많음",
-   "median": 90000,
-   "median_n": 10,
-   "thumb": "thumbs/run_military.jpg",
-   "account": "20대 러닝 도전"
-  },
-  {
-   "name": "평다빵",
-   "code": "DABANG",
-   "link": "https://ahealth.onelink.me/0mmS/dabang",
-   "user_id": "6b2209d0c7786e8b85dd25aa",
-   "upload": "2026-12-22",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 250000,
-   "cost_note": "부가세 별도",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "be_yeon_",
-   "group": "운동·건강",
-   "category": "다이어트·감량·유지",
-   "concept": "다이어터 거짓말 TOP3",
-   "persona": "20대 여성",
-   "followers": "-",
-   "audience": "2030 여성 다이어트",
-   "median": 15500,
-   "median_n": 10,
-   "thumb": "thumbs/be_yeon_.jpg",
-   "account": "다이어트 정보(소속사)",
-   "post": "https://www.instagram.com/reel/DhPyZsUoNJt/"
-  },
-  {
-   "name": "오늘건강",
-   "code": "REALOK",
-   "link": "https://ahealth.onelink.me/0mmS/realok",
-   "user_id": "6b2209d0c7786e8b85dd25ac",
-   "upload": "2026-12-22",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 50000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "realokjoo",
-   "group": "운동·건강",
-   "category": "운동 강사·건강 정보",
-   "concept": "작심삼일 홈 스쿼트",
-   "persona": "30대 남성 트레이너",
-   "followers": "-",
-   "audience": "2040 다이어트",
-   "median": 4158,
-   "median_n": 10,
-   "thumb": "thumbs/realokjoo.jpg",
-   "account": "건강 정보",
-   "post": "https://www.instagram.com/reel/DhPtjNxyAUt/"
-  },
-  {
-   "name": "주누맘",
-   "code": "JUNUMA",
-   "link": "https://ahealth.onelink.me/0mmS/junuma",
-   "user_id": "6b2209d1c7786e8b85dd25ae",
-   "upload": "2026-12-23",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 100000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "junumind",
-   "group": "여성·엄마 일상",
-   "category": "육아·워킹맘",
-   "concept": "아기 엄마 건강비서",
-   "persona": "30대 육아맘",
-   "followers": "1.5천",
-   "audience": "3040 육아맘",
-   "median": 14000,
-   "median_n": 7,
-   "thumb": "thumbs/junumind.jpg",
-   "account": "육아 부부"
-  },
-  {
-   "name": "송현하",
-   "code": "HYEONH",
-   "link": "https://ahealth.onelink.me/0mmS/hyeonh",
-   "user_id": "6b2209d1c7786e8b85dd25b0",
-   "upload": "2026-12-23",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 300000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "shyeonha",
-   "group": "여성·엄마 일상",
-   "category": "육아·워킹맘",
-   "concept": "아프고 바뀐 주부 일상",
-   "persona": "40대 엄마(중학생 자녀)",
-   "followers": "8천",
-   "audience": "3040 엄마",
-   "median": 14000,
-   "median_n": 9,
-   "thumb": "thumbs/shyeonha.jpg",
-   "account": "사춘기 키우는 엄마"
-  },
-  {
-   "name": "오윤재",
-   "code": "OHYOON",
-   "link": "https://ahealth.onelink.me/0mmS/ohyoon",
-   "user_id": "6b2209d1c7786e8b85dd25b2",
-   "upload": "2026-12-21",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 200000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "ohyoonjae85",
-   "group": "가족·돌봄",
-   "category": "부부·가족 이야기",
-   "concept": "식단 찍는 사위",
-   "persona": "40대 초 아빠(85년생)",
-   "followers": "5천",
-   "audience": "3040 부부·가족",
-   "median": 83000,
-   "median_n": 9,
-   "thumb": "thumbs/ohyoonjae85.jpg",
-   "account": "덤벨 든 아빠"
-  },
-  {
-   "name": "크리스틴",
-   "code": "CHRSTI",
-   "link": "https://ahealth.onelink.me/0mmS/chrsti",
-   "user_id": "6b2209d2c7786e8b85dd25b6",
-   "upload": "",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 50000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "christine_ahn_",
-   "group": "여성·엄마 일상",
-   "category": "4050 여성 일상·자기관리",
-   "concept": "워킹맘 자기관리",
-   "persona": "40대 워킹맘",
-   "followers": "9.2천",
-   "audience": "3040 여성 자기관리·뷰티",
-   "median": 17500,
-   "median_n": 10,
-   "thumb": "thumbs/christine_ahn_.jpg",
-   "account": "워킹맘 자기관리"
-  },
-  {
-   "name": "정은지",
-   "code": "QUOKKA",
-   "link": "https://ahealth.onelink.me/0mmS/quokka",
-   "user_id": "6b2209d2c7786e8b85dd25b8",
-   "upload": "2026-12-28",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 350000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "quokka_fintips",
-   "group": "절약·재테크",
-   "category": "짠테크·저축·돈 관리",
-   "concept": "재테크 정보형",
-   "persona": "30대 초 여성 직장인",
-   "followers": "1.5만",
-   "audience": "2030 사회초년생·취준생",
-   "median": 61000,
-   "median_n": 10,
-   "thumb": "thumbs/quokka_fintips.jpg",
-   "account": "직장인 1억 모으기"
-  },
-  {
-   "name": "햇살부부",
-   "code": "HAESOL",
-   "link": "https://ahealth.onelink.me/0mmS/haesol",
-   "user_id": "6b2209d3c7786e8b85dd25bc",
-   "upload": "2026-12-18",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 150000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "sunshine_couple_yy",
-   "group": "가족·돌봄",
-   "category": "부부·가족 이야기",
-   "concept": "포인트로 치킨 쿠폰",
-   "persona": "40~50대 부부",
-   "followers": "1만",
-   "audience": "4050 부부",
-   "median": 38500,
-   "median_n": 10,
-   "thumb": "thumbs/sunshine_couple_yy.jpg",
-   "account": "사투리 부부",
-   "views": 11000,
-   "likes": 166,
-   "comments": 10,
-   "views_src": "화면",
-   "post": "https://www.instagram.com/reel/DhF1uBvPBR3/",
-   "posted_at": "2026-12-18 22:19"
-  },
-  {
-   "name": "도로롱",
-   "code": "DORONG",
-   "link": "https://ahealth.onelink.me/0mmS/dorong",
-   "user_id": "6b2209d4c7786e8b85dd25c8",
-   "upload": "2026-12-23",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 100000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "workingmom_dororong_",
-   "group": "여성·엄마 일상",
-   "category": "육아·워킹맘",
-   "concept": "워킹맘 새해 목표",
-   "persona": "40대 워킹맘",
-   "followers": "2.4천",
-   "audience": "3040 학부모·워킹맘",
-   "median": 10443,
-   "median_n": 10,
-   "thumb": "thumbs/workingmom_dororong_.jpg",
-   "account": "40대 워킹맘(얼굴 없음)"
-  },
-  {
-   "name": "오묘씨",
-   "code": "OMYOSI",
-   "link": "https://ahealth.onelink.me/0mmS/omyosi",
-   "user_id": "6b2209d5c7786e8b85dd25cc",
-   "upload": "2026-12-28",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 400000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "omyo_ssi",
-   "group": "여성·엄마 일상",
-   "category": "4050 여성 일상·자기관리",
-   "concept": "툰 캐러셀+릴스",
-   "persona": "40대 여성 캐릭터(툰)",
-   "followers": "4.2만",
-   "audience": "4050 여성",
-   "median": 38000,
-   "median_n": 10,
-   "thumb": "thumbs/omyo_ssi.jpg",
-   "account": "AI 캐릭터 인스타툰"
-  },
-  {
-   "name": "비비",
-   "code": "BIBIMD",
-   "link": "https://ahealth.onelink.me/0mmS/bibimd",
-   "user_id": "6b2209d3c7786e8b85dd25be",
-   "upload": "2026-12-22",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 50000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "bibi.mood_",
-   "group": "여성·엄마 일상",
-   "category": "육아·워킹맘",
-   "concept": "주부 일상·등산",
-   "persona": "40대 엄마(사춘기 남매)",
-   "followers": "1.1천",
-   "audience": "3040 엄마",
-   "median": 2601,
-   "median_n": 10,
-   "thumb": "thumbs/bibi.mood_.jpg",
-   "account": "초딩맘 일상·등산"
-  },
-  {
-   "name": "묭언니",
-   "code": "MYOUNG",
-   "link": "https://ahealth.onelink.me/0mmS/myoung",
-   "user_id": "6b2209d5c7786e8b85dd25ca",
-   "upload": "2026-12-22",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 100000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "myoung.daily",
-   "group": "여성·엄마 일상",
-   "category": "살림·생활 절약",
-   "concept": "다이소 절약 일상",
-   "persona": "40대 애둘맘",
-   "followers": "4.2천",
-   "audience": "3040 주부 절약 쇼핑",
-   "median": 9591,
-   "median_n": 9,
-   "thumb": "thumbs/myoung.daily.jpg",
-   "account": "40대 애둘맘 절약 쇼핑",
-   "post": "https://www.instagram.com/reel/DhPy2WSR5UF/"
-  },
-  {
-   "name": "지후",
-   "code": "LITTLE",
-   "link": "https://ahealth.onelink.me/0mmS/little",
-   "user_id": "6b2209d6c7786e8b85dd25d2",
-   "upload": "2026-12-30",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 200000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "the_littlehouse__",
-   "group": "여성·엄마 일상",
-   "category": "4050 여성 일상·자기관리",
-   "concept": "50대 산책·집안일",
-   "persona": "50대 후반(58세) 여성",
-   "followers": "1만",
-   "audience": "5060 여성",
-   "median": 22500,
-   "median_n": 10,
-   "thumb": "thumbs/the_littlehouse__.jpg",
-   "account": "50대 전원주택"
-  },
-  {
-   "name": "김생충",
-   "code": "CHOONG",
-   "link": "https://ahealth.onelink.me/0mmS/choong",
-   "user_id": "6b2209d6c7786e8b85dd25d4",
-   "upload": "2026-12-27",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 100000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "kimsaengchoong",
-   "group": "절약·재테크",
-   "category": "짠테크·저축·돈 관리",
-   "concept": "짠테크·N잡",
-   "persona": "30대 초 남성 직장인",
-   "followers": "3.2천",
-   "audience": "2030 직장인 짠테크",
-   "median": 42000,
-   "median_n": 10,
-   "thumb": "thumbs/kimsaengchoong.jpg",
-   "account": "짠테크·N잡"
-  },
-  {
-   "name": "등산하는 HYEM",
-   "code": "HYEMNI",
-   "link": "https://ahealth.onelink.me/0mmS/hyemni",
-   "user_id": "6b2209d6c7786e8b85dd25d6",
-   "upload": "2026-12-30",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 150000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "hhhyemnni",
-   "group": "운동·건강",
-   "category": "러닝·등산",
-   "concept": "등산하며 적립",
-   "persona": "30대 여성",
-   "followers": "1만",
-   "audience": "2030 등산",
-   "median": 8765,
-   "median_n": 10,
-   "thumb": "thumbs/hhhyemnni.jpg",
-   "account": "등산 여성"
-  },
-  {
-   "name": "시연",
-   "code": "SIYEON",
-   "link": "https://ahealth.onelink.me/0mmS/siyeon",
-   "user_id": "6b2209d7c7786e8b85dd25d8",
-   "upload": "2026-12-21",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 50000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "sy._.home",
-   "group": "여성·엄마 일상",
-   "category": "살림·생활 절약",
-   "concept": "퇴근 후 틈틈이 걷기",
-   "persona": "30대 중반(90년생) 워킹맘",
-   "followers": "2.3천",
-   "audience": "3040 워킹맘",
-   "median": 10425,
-   "median_n": 10,
-   "thumb": "thumbs/sy._.home.jpg",
-   "account": "워킹맘 살림"
-  },
-  {
-   "name": "육남매",
-   "code": "YUKNAM",
-   "link": "https://ahealth.onelink.me/0mmS/yuknam",
-   "user_id": "6b2209d7c7786e8b85dd25da",
-   "upload": "",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 50000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "6namma",
-   "group": "가족·돌봄",
-   "category": "부부·가족 이야기",
-   "concept": "시골 부모님 일상",
-   "persona": "30~40대 자녀 + 시골 부모",
-   "followers": "3.5천",
-   "audience": "3050 가족",
-   "median": 12839,
-   "median_n": 10,
-   "thumb": "thumbs/6namma.jpg",
-   "account": "시골 부모님 농사"
-  },
-  {
-   "name": "이아람",
-   "code": "DANGRA",
-   "link": "https://ahealth.onelink.me/0mmS/dangra",
-   "user_id": "6b2209d7c7786e8b85dd25dc",
-   "upload": "2026-12-29",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 200000,
-   "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "dangdang_rami",
-   "group": "가족·돌봄",
-   "category": "투병·부모 돌봄",
-   "concept": "부모님 돌봄",
-   "persona": "41세 요양보호사 워킹맘",
-   "followers": "4.4천",
-   "audience": "4050 여성·돌봄 종사자",
-   "median": 40000,
-   "median_n": 9,
-   "thumb": "thumbs/dangdang_rami.jpg",
-   "account": "요양보호 워킹맘"
-  },
-  {
-   "name": "연선",
-   "code": "YEONSN",
-   "link": "",
-   "user_id": "",
-   "upload": "2026-12-27",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 100000,
-   "cost_note": "",
-   "post": null,
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "ximximxeonxeon",
-   "group": "운동·건강",
-   "category": "다이어트·감량·유지",
-   "concept": "-27kg 감량기",
-   "persona": "20대 여성",
-   "followers": "2.1천",
-   "audience": "2030 여성 감량·패션",
-   "median": 6630,
-   "median_n": 10,
-   "thumb": "thumbs/ximximxeonxeon.jpg",
-   "account": "-27kg 감량"
-  },
-  {
-   "name": "백간",
-   "code": "BACKBO",
-   "link": "",
-   "user_id": "",
-   "upload": "",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 500000,
-   "cost_note": "",
-   "post": null,
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "backbombb",
-   "group": "운동·건강",
-   "category": "운동 강사·건강 정보",
-   "concept": "간호사가 쓰는 건강 앱",
-   "persona": "30대 남성 간호사",
-   "followers": "3.2만",
-   "audience": "2030 남녀, 간호·운동·재테크 관심",
-   "median": 61000,
-   "median_n": 9,
-   "thumb": "thumbs/backbombb.jpg",
-   "account": "간호사 · 운동 · 재테크 · 연기 (인증 계정)"
-  },
-  {
-   "name": "무수코드",
-   "code": "MOOSOO",
-   "link": "",
-   "user_id": "",
-   "upload": "2026-12-22",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 150000,
-   "cost_note": "",
-   "post": "https://www.instagram.com/reel/DhPtmShzTQP/",
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "moosoo_code",
-   "group": "가족·돌봄",
-   "category": "부부·가족 이야기",
-   "concept": "부부 일상 콩트",
-   "persona": "부부 계정",
-   "followers": "2.2천",
-   "audience": "부부 일상 콩트 시청자",
-   "median": 18500,
-   "median_n": 10,
-   "account": "부부 일상 콩트",
-   "thumb": "thumbs/moosoo_code.jpg"
-  },
-  {
-   "name": "초초로그",
-   "code": "CHOCHO",
-   "link": "",
-   "user_id": "",
-   "upload": "2026-12-31",
-   "uploaded": false,
-   "channel": "인스타그램 릴스",
-   "cost": 100000,
-   "cost_note": "",
-   "post": null,
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "choice_o.x",
-   "group": "가족·돌봄",
-   "category": "부부·가족 이야기",
-   "concept": "대가족 육아 일상",
-   "persona": "30대 엄마, 대가족·육아 일상(육남매 장녀)",
-   "followers": "1.2천",
-   "audience": "3040 엄마, 육아·대가족 공감",
-   "median": 11000,
-   "median_n": 9,
-   "thumb": "thumbs/choice_o.x.jpg",
-   "account": "이초희 · 연상연하부부·육아·대가족·라이프스타일"
-  },
-  {
-   "name": "진진파파",
-   "code": "JJPAPA",
-   "link": "",
-   "user_id": "",
-   "upload": "2026-12-22",
-   "uploaded": true,
-   "channel": "인스타그램 릴스",
-   "cost": 200000,
-   "cost_note": "3.3% 떼기 전",
-   "post": null,
-   "campaign": "전환 캠페인",
-   "round": "2차",
-   "handle": "bliss_tory",
-   "group": "가족·돌봄",
-   "category": "부부·가족 이야기",
-   "concept": "",
-   "persona": "",
-   "followers": "",
-   "audience": "",
-   "median": null,
-   "median_n": null,
-   "thumb": "",
-   "account": ""
-  }
- ],
- "signups": [
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-24 21:13",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-24 21:16",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-24 21:46",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-24 21:47",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-24 22:00",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-24 22:02",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-24 22:03",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-24 22:38",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-24 22:52",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-24 22:53",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-24 23:06",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-25 00:58",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-25 05:06",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-25 05:19",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-25 06:29",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-25 06:58",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-25 10:24",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-25 21:11",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-26 16:04",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-11-26 23:26",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-12-03 00:49",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-12-03 06:32",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-12-03 21:36",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-12-06 13:51",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-12-06 22:40",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-12-07 07:11",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd238",
-   "at": "2026-12-03 17:34",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd238",
-   "at": "2026-12-04 04:21",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd238",
-   "at": "2026-12-04 09:49",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd238",
-   "at": "2026-12-04 17:23",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd238",
-   "at": "2026-12-05 04:34",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd238",
-   "at": "2026-12-06 15:15",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd238",
-   "at": "2026-12-08 08:43",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd238",
-   "at": "2026-12-08 18:36",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd238",
-   "at": "2026-12-12 07:15",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd238",
-   "at": "2026-12-13 14:50",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd238",
-   "at": "2026-12-14 07:48",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-29 20:34",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-29 20:57",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-29 21:10",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-29 21:11",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-29 21:13",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-29 21:29",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-29 21:56",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-29 22:14",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-29 22:43",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-29 23:01",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-29 23:09",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-29 23:37",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-30 00:15",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-30 00:27",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-30 01:27",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-30 08:22",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-30 08:35",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-11-30 11:56",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-12-01 13:23",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-12-02 00:10",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-12-02 03:20",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-12-04 20:06",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-12-07 08:17",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-12-08 07:57",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-12-11 11:24",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-12-13 22:39",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 10:22",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 10:22",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 10:23",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 10:30",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 10:38",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 10:38",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 10:43",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 10:50",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 10:55",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 11:01",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 11:02",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 11:13",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 11:24",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 11:27",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 11:50",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 12:27",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 12:28",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 12:31",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 12:45",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 12:46",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 12:52",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 13:34",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 13:45",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 14:12",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 14:18",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 15:11",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 15:24",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 15:41",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 16:40",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 17:45",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 17:56",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 18:03",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 18:03",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 20:23",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 20:28",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 20:36",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 20:39",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 20:49",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 21:29",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 22:10",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 22:13",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-20 23:19",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-21 00:09",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-21 07:44",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-21 08:28",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-21 09:17",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-21 10:44",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-21 11:11",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-21 11:16",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-21 11:52",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-21 12:10",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-21 12:20",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-21 14:09",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-21 16:09",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-22 15:23",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-22 19:27",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-22 22:11",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-23 12:01",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-23 19:00",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-23 19:13",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-24 14:09",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-24 22:59",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-25 00:53",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-25 17:41",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-25 20:51",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-26 12:30",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-26 23:44",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-27 00:31",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-28 15:15",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-29 13:56",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-29 14:12",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-29 19:58",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-29 21:42",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-30 21:22",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-01 12:40",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-03 08:15",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-03 23:33",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-04 00:08",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-04 13:26",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-04 13:44",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-04 14:07",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-05 10:42",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-06 10:30",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-07 00:23",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-07 08:53",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-07 23:05",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-08 14:45",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-13 03:41",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-16 13:44",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-16 21:02",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-18 00:48",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-18 17:44",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 08:59",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 11:46",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 18:14",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 18:22",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 18:25",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 18:27",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 18:35",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 18:39",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 18:42",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 18:44",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 18:48",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 18:48",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:02",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:07",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:13",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:14",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:16",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:19",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:31",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:32",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:35",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:35",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:41",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:43",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:44",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:52",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 19:53",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 20:02",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 20:12",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 20:14",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 20:17",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 20:17",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 20:24",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 20:26",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 20:28",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 20:34",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 20:50",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 21:09",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 21:10",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 21:13",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 21:16",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 21:18",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 21:37",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 21:45",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 21:58",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 21:59",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 22:03",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 22:05",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 22:08",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 22:10",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 22:11",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 22:14",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 22:16",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 22:17",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 22:17",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 22:24",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 22:28",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 22:43",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 22:44",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 22:45",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 23:04",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 23:12",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 23:20",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 23:26",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 23:32",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 23:46",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 23:47",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 23:48",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 23:52",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 23:58",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-20 23:59",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 00:01",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 00:04",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 00:08",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 00:14",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 00:18",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 00:20",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 00:22",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 00:24",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 00:26",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 00:33",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 00:49",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 00:54",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 01:07",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 01:10",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 01:11",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 01:17",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 01:38",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 01:42",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 01:55",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 01:59",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 02:09",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 02:19",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 02:36",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 02:55",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 03:16",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 03:50",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 04:33",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 05:23",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 07:13",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 07:14",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 07:17",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 07:36",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 07:44",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 07:51",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 08:13",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 09:00",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 09:02",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 09:19",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 09:25",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 09:35",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 09:59",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 10:05",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 10:15",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 10:27",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 10:40",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 10:44",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 10:46",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 10:50",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 10:59",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 10:59",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 11:03",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 11:05",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 11:05",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 11:05",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 11:13",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 11:34",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 12:06",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 12:45",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 13:01",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 13:11",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 13:12",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 13:18",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 14:02",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 14:09",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 15:20",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 15:39",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 15:42",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 16:28",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 17:26",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 17:26",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 18:17",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 18:30",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 23:04",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-21 23:32",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-22 10:04",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-22 11:43",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-22 13:25",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-22 14:06",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-22 17:17",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-22 20:53",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-22 22:49",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-23 03:12",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-23 07:31",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-23 11:47",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-23 11:56",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-23 13:06",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-23 13:23",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-23 22:58",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-24 00:54",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-24 09:03",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-24 10:18",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-24 13:43",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-24 14:47",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-24 15:06",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-24 21:41",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-24 22:29",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-25 13:18",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-25 14:08",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-26 09:32",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-26 18:18",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-26 18:31",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-26 19:46",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-26 22:35",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-27 14:03",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-28 04:27",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-29 02:05",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-30 21:05",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-01 17:26",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-02 01:15",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-06 13:30",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-06 18:00",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-06 20:52",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-06 21:40",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-06 21:53",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-06 23:27",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-07 03:53",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-07 20:18",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-09 01:14",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-10 01:29",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-10 17:59",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-19 19:11",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-19 19:38",
-   "os": "안드로이드",
-   "via": "link"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-20 07:38",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-20 10:01",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-20 21:30",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-22 03:37",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-26 10:44",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-26 19:41",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-27 19:40",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-27 23:33",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-27 23:55",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-28 01:53",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-28 04:56",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-28 05:20",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-28 10:55",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-28 18:02",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-29 17:59",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-03 15:20",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-04 05:32",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-05 23:05",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-06 09:03",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-06 13:08",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-06 19:13",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-07 13:59",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-07 14:51",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-08 15:09",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-08 21:50",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-09 14:46",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-12 15:31",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-13 23:26",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-16 20:32",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0b9778efceaf159b69e",
-   "at": "2026-12-13 22:34",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0b9778efceaf159b69e",
-   "at": "2026-12-14 05:34",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0b9778efceaf159b69e",
-   "at": "2026-12-14 09:11",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0b9778efceaf159b69e",
-   "at": "2026-12-14 12:19",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0b9778efceaf159b6a0",
-   "at": "2026-12-16 21:08",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0b9778efceaf159b6a0",
-   "at": "2026-12-17 14:42",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0bb778efceaf159b6a8",
-   "at": "2026-12-19 15:11",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-12-19 16:33",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-11 12:33",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-11 12:34",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-11 14:05",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-11 15:25",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-12 01:20",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-12 10:03",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-13 16:25",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-14 23:20",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-14 23:26",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-16 14:05",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-17 09:00",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-17 20:43",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-18 17:00",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-18 17:40",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-18 17:49",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-18 19:26",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-19 23:05",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-20 09:16",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6b1f3ace0b3f8a3e820cd52c",
-   "at": "2026-12-14 18:42",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b1f3ace0b3f8a3e820cd52c",
-   "at": "2026-12-14 18:46",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b1f3ace0b3f8a3e820cd52c",
-   "at": "2026-12-14 21:10",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b1f3ace0b3f8a3e820cd52c",
-   "at": "2026-12-14 21:42",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6b1f3ace0b3f8a3e820cd52c",
-   "at": "2026-12-14 21:45",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b1f3ace0b3f8a3e820cd52c",
-   "at": "2026-12-14 22:30",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b1f3ace0b3f8a3e820cd52c",
-   "at": "2026-12-15 00:13",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6b1f3ace0b3f8a3e820cd52c",
-   "at": "2026-12-15 02:11",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b1f3ace0b3f8a3e820cd52c",
-   "at": "2026-12-15 14:48",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b1f3ace0b3f8a3e820cd52c",
-   "at": "2026-12-18 20:52",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6b1f3ace0b3f8a3e820cd52c",
-   "at": "2026-12-20 05:20",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-12-20 14:20",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-20 21:10",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-12-21 08:43",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af57ebb9da3d4668e933468",
-   "at": "2026-12-20 23:14",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0bc778efceaf159b6ac",
-   "at": "2026-12-21 13:25",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6b2209d4c7786e8b85dd25c8",
-   "at": "2026-12-21 15:41",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b2209d3c7786e8b85dd25bc",
-   "at": "2026-12-19 10:56",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6b2209d3c7786e8b85dd25bc",
-   "at": "2026-12-19 23:54",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6b2209d3c7786e8b85dd25bc",
-   "at": "2026-12-20 16:46",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6b2209d3c7786e8b85dd25bc",
-   "at": "2026-12-20 16:49",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0bc778efceaf159b6ae",
-   "at": "2026-12-22 20:20",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0bc778efceaf159b6ae",
-   "at": "2026-12-22 20:31",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-22 03:16",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6b17b0ba778efceaf159b6a4",
-   "at": "2026-12-22 15:45",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867e963745c0cc1cd23a",
-   "at": "2026-12-21 20:11",
-   "os": "안드로이드",
-   "via": "code"
-  }
- ],
- "kr_paid": {
-  "period": "10월 6일~11월 5일",
-  "spend": 186600000,
-  "impressions": 39900000,
-  "signups": 54886,
-  "media": [
-   [
-    "페이스북·인스타",
-    59270000,
-    5880000
-   ],
-   [
-    "구글",
-    48760000,
-    12320000
-   ],
-   [
-    "몰로코",
-    32330000,
-    15070000
-   ],
-   [
-    "앱러빈",
-    31460000,
-    3170000
-   ],
-   [
-    "틱톡",
-    9190000,
-    3340000
-   ],
-   [
-    "애플 검색광고",
-    5590000,
-    120000
-   ]
-  ]
- },
- "mongo_as_of": "2026-12-22 21:25",
- "mixpanel": {
-  "as_of": "2026-12-17 10:30",
-  "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
-  "by_code": {
-   "YEONJO": 180,
-   "YEOJUN": 76,
-   "NADOSD": 21,
-   "GOINGM": 26,
-   "MIYEON": 15,
-   "HGYEOL": 7
-  }
- },
- "round1_final": {
-  "as_of": "2026-12-17 12:30",
-  "kr_paid_cpa": 4300,
-  "baseline": 615.6,
-  "sd": 59,
-  "uplift": {
-   "유연조": 166,
-   "여준영": 65,
-   "고잉메리미": 10
-  },
-  "credited_days": [
-   [
-    "2026-11-20",
-    778,
-    162
-   ],
-   [
-    "2026-11-21",
-    883,
-    267
-   ]
+  "as_of": "2026-12-22 21:26",
+  "influencers": [
+    {
+      "name": "고잉메리미",
+      "code": "GOINGM",
+      "link": "https://ahealth.onelink.me/0mmS/goingm",
+      "user_id": "6af5867f963745c0cc1cd242",
+      "upload": "2026-11-19",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 1500000,
+      "cost_note": "VAT 별도",
+      "post": "https://www.instagram.com/reel/Df6rhsqSCyJ/",
+      "posted_at": "2026-11-19 17:48",
+      "views": 298000,
+      "likes": 934,
+      "comments": 25,
+      "shares": 112,
+      "saves": 98,
+      "campaign": "조회 캠페인",
+      "day7": {
+        "views": 65791,
+        "likes": 400,
+        "comments": 15,
+        "shares": 57,
+        "saves": 54,
+        "signups_code": 7,
+        "signups_link": 1,
+        "recorded_at": "2026-11-26 21:27"
+      },
+      "round": "1차",
+      "views_src": "화면"
+    },
+    {
+      "name": "여준영",
+      "code": "YEOJUN",
+      "link": "https://ahealth.onelink.me/0mmS/yeojun",
+      "user_id": "6af5867f963745c0cc1cd23e",
+      "upload": "2026-11-20",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 1500000,
+      "cost_note": "3.3% 떼기 전",
+      "post": "https://www.instagram.com/reel/Df8bijhzXyq/",
+      "posted_at": "2026-11-20 10:05",
+      "views": 529000,
+      "likes": 9861,
+      "comments": 104,
+      "shares": 1614,
+      "saves": 337,
+      "campaign": "조회 캠페인",
+      "round": "1차",
+      "views_src": "화면"
+    },
+    {
+      "name": "유연조",
+      "code": "YEONJO",
+      "link": "https://ahealth.onelink.me/0mmS/yeonjo",
+      "user_id": "6af5867f963745c0cc1cd240",
+      "upload": "2026-11-20",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 3000000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "조회 캠페인",
+      "post": "https://www.instagram.com/reel/Df9RtJzB6dW/",
+      "posted_at": "2026-11-20 17:56",
+      "views": 563000,
+      "likes": 4665,
+      "comments": 98,
+      "shares": 11258,
+      "saves": 535,
+      "round": "1차",
+      "views_src": "화면"
+    },
+    {
+      "name": "고도비만 미연이",
+      "code": "MIYEON",
+      "link": "https://ahealth.onelink.me/0mmS/miyeon",
+      "user_id": "6af57ebb9da3d4668e933468",
+      "upload": "2026-11-24",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 600000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "post": "https://www.instagram.com/reel/DgH8icsCKsi/",
+      "posted_at": "2026-11-24 21:23",
+      "views": 16000,
+      "likes": 113,
+      "comments": 20,
+      "shares": 2,
+      "saves": 12,
+      "round": "1차",
+      "views_src": "화면"
+    },
+    {
+      "name": "나도 산다",
+      "code": "NADOSD",
+      "link": "https://ahealth.onelink.me/0mmS/nadosd",
+      "user_id": "6af5867e963745c0cc1cd23a",
+      "upload": "2026-11-29",
+      "uploaded": true,
+      "channel": "유튜브 쇼츠",
+      "cost": 800000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
+      "posted_at": "2026-11-29 20:30",
+      "views": 87206,
+      "likes": 648,
+      "comments": 153,
+      "shares": 0,
+      "saves": 0,
+      "day7": {
+        "views": 69097,
+        "likes": 534,
+        "comments": 130,
+        "shares": 0,
+        "saves": 0,
+        "signups_code": 20,
+        "signups_link": 2,
+        "recorded_at": "2026-12-07 03:25"
+      },
+      "round": "1차"
+    },
+    {
+      "name": "한결",
+      "code": "HGYEOL",
+      "link": "https://ahealth.onelink.me/0mmS/hgyeol",
+      "user_id": "6af5867e963745c0cc1cd238",
+      "upload": "2026-12-03",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 1000000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "post": "https://www.instagram.com/reel/DgesMN5AcRr/",
+      "posted_at": "2026-12-03 17:23",
+      "views": 15000,
+      "likes": 87,
+      "comments": 6,
+      "round": "1차",
+      "views_src": "화면"
+    },
+    {
+      "name": "지스터",
+      "code": "ZISTER",
+      "link": "https://ahealth.onelink.me/0mmS/zister",
+      "user_id": "6b1f3ace0b3f8a3e820cd52c",
+      "upload": "2026-12-14",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 850000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "post": "https://www.instagram.com/reel/Dg7BgfYzbKQ/",
+      "posted_at": "2026-12-14 17:31",
+      "views": 14000,
+      "likes": 48,
+      "comments": 62,
+      "round": "1차",
+      "views_src": "화면"
+    },
+    {
+      "name": "신은희",
+      "code": "EUNHEE",
+      "link": "https://ahealth.onelink.me/0mmS/eunhee",
+      "user_id": "6b17b0ba778efceaf159b6a4",
+      "upload": "2026-12-11",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 250000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "post": "https://www.instagram.com/reel/DgyvBsYS-Ie/",
+      "posted_at": "2026-12-11 12:13",
+      "views": 23000,
+      "likes": 169,
+      "comments": 8,
+      "round": "2차",
+      "handle": "ssapsa",
+      "group": "운동·건강",
+      "category": "다이어트·감량·유지",
+      "concept": "-33kg 뒤 유지",
+      "persona": "30대 육아맘",
+      "followers": "8.8천",
+      "audience": "3040 여성 감량·러닝",
+      "median": 18500,
+      "median_n": 10,
+      "thumb": "thumbs/ssapsa.jpg",
+      "account": "-33kg 러닝 감량",
+      "up_post": "https://www.instagram.com/reel/DgyvBsYS-Ie/",
+      "up_views": "1.6만",
+      "views_src": "화면",
+      "day7": {
+        "views": 22000,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "signups_code": 16,
+        "signups_link": 0,
+        "recorded_at": "2026-12-19 10:30",
+        "note": "8일차 화면 조회(좋아요 등 화면에 없음)"
+      }
+    },
+    {
+      "name": "조의영역",
+      "code": "JOUIYE",
+      "link": "https://ahealth.onelink.me/0mmS/jouiye",
+      "user_id": "6b17b0b9778efceaf159b69e",
+      "upload": "2026-12-14",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 300000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "post": "https://www.instagram.com/reel/Dg4tPqJyU91/",
+      "posted_at": "2026-12-13 19:53",
+      "views": 38000,
+      "likes": 191,
+      "comments": 3,
+      "round": "2차",
+      "handle": "h_jotv",
+      "group": "운동·건강",
+      "category": "운동 강사·건강 정보",
+      "concept": "다이어트 파스타",
+      "persona": "30대 남성 트레이너",
+      "followers": "5.3천",
+      "audience": "2030 남녀 다이어트·헬스",
+      "median": 29000,
+      "median_n": 10,
+      "thumb": "thumbs/h_jotv.jpg",
+      "account": "15년차 트레이너",
+      "up_post": "https://www.instagram.com/reel/Dg4tPqJyU91/",
+      "up_views": "3.7만",
+      "views_src": "화면"
+    },
+    {
+      "name": "정서영",
+      "code": "SEOYNG",
+      "link": "https://ahealth.onelink.me/0mmS/seoyng",
+      "user_id": "6b2209d3c7786e8b85dd25c0",
+      "upload": "2026-12-22",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 100000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "jeongmi23funny",
+      "group": "가족·돌봄",
+      "category": "투병·부모 돌봄",
+      "concept": "치매 할머니 일상",
+      "persona": "출연 80대 치매 할머니 · 운영은 딸(50대)",
+      "followers": "5.3천",
+      "audience": "4060 여성, 부모 돌봄·치매 가족 공감",
+      "median": 13000,
+      "median_n": 10,
+      "thumb": "thumbs/jeongmi23funny.jpg",
+      "account": "오봉이와 할머니",
+      "code_pending": "JEOOMI"
+    },
+    {
+      "name": "지수",
+      "code": "JISUYG",
+      "link": "https://ahealth.onelink.me/0mmS/jisuyg",
+      "user_id": "6b2209d3c7786e8b85dd25c2",
+      "upload": "2026-12-25",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 50000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "jisu.yoga.tes",
+      "group": "운동·건강",
+      "category": "운동 강사·건강 정보",
+      "concept": "강사 운동 일상",
+      "persona": "20대 후반~30대 여성 강사",
+      "followers": "3.9천",
+      "audience": "2030 여성 운동",
+      "median": 1981,
+      "median_n": 9,
+      "thumb": "thumbs/jisu.yoga.tes.jpg",
+      "account": "요가·필라테스 강사"
+    },
+    {
+      "name": "냐냐효빈",
+      "code": "HYOBIN",
+      "link": "https://ahealth.onelink.me/0mmS/hyobin",
+      "user_id": "6b2209d2c7786e8b85dd25ba",
+      "upload": "",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 200000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "nyanya_hyobin",
+      "group": "여성·엄마 일상",
+      "category": "육아·워킹맘",
+      "concept": "가족 상황극",
+      "persona": "30대 육아맘",
+      "followers": "3만",
+      "audience": "2030 육아맘",
+      "median": 28000,
+      "median_n": 9,
+      "thumb": "thumbs/nyanya_hyobin.jpg",
+      "account": "가족·육아 상황극"
+    },
+    {
+      "name": "씅새댁",
+      "code": "XXEUNG",
+      "link": "https://ahealth.onelink.me/0mmS/xxeung",
+      "user_id": "6b2209d4c7786e8b85dd25c6",
+      "upload": "2026-12-23",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 150000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "xxeung_home",
+      "group": "여성·엄마 일상",
+      "category": "살림·생활 절약",
+      "concept": "신혼 살림",
+      "persona": "30대 초 신혼(군인 가족)",
+      "followers": "2.4천",
+      "audience": "2030 신혼·군인 가족",
+      "median": 31500,
+      "median_n": 10,
+      "thumb": "thumbs/xxeung_home.jpg",
+      "account": "신혼 구축집 살림·리빙"
+    },
+    {
+      "name": "해야지",
+      "code": "HEYAJI",
+      "link": "https://ahealth.onelink.me/0mmS/heyaji",
+      "user_id": "6b17b0b9778efceaf159b6a0",
+      "upload": "2026-12-16",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 350000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "heyaji.fit",
+      "group": "운동·건강",
+      "category": "다이어트·감량·유지",
+      "concept": "음식별 걸음 수 문답",
+      "persona": "40대 초(41세)",
+      "followers": "1.7만",
+      "audience": "4050 여성 다이어터",
+      "median": 6836,
+      "median_n": 10,
+      "thumb": "thumbs/heyaji.fit.jpg",
+      "account": "40대 유지어터",
+      "up_post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
+      "up_views": "1,998",
+      "post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
+      "views": 2418,
+      "views_src": "화면",
+      "likes": 13,
+      "comments": 5,
+      "posted_at": "2026-12-16 16:42"
+    },
+    {
+      "name": "아는지",
+      "code": "ANEUNJ",
+      "link": "https://ahealth.onelink.me/0mmS/aneunj",
+      "user_id": "6b17b0bc778efceaf159b6ac",
+      "upload": "2026-12-22",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 150000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "ahneunji.moves",
+      "group": "운동·건강",
+      "category": "운동 강사·건강 정보",
+      "concept": "강사 몸매관리 루틴",
+      "persona": "30대 초 여성 필라테스 강사",
+      "followers": "-",
+      "audience": "2030 여성",
+      "median": 5527,
+      "median_n": 9,
+      "thumb": "thumbs/ahneunji.moves.jpg",
+      "account": "필라테스 강사",
+      "post": "https://www.instagram.com/reel/DhPyLWZS2wo/"
+    },
+    {
+      "name": "머니스낵",
+      "code": "MOSNAK",
+      "link": "https://ahealth.onelink.me/0mmS/mosnak",
+      "user_id": "6b17b0bb778efceaf159b6a8",
+      "upload": "2026-12-19",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 150000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "money_snack_",
+      "group": "절약·재테크",
+      "category": "짠테크·저축·돈 관리",
+      "concept": "내 집 마련 안 줄인 돈",
+      "persona": "30대 남성 직장인",
+      "followers": "9.2천",
+      "audience": "2030 직장인 재테크",
+      "median": 6496,
+      "median_n": 10,
+      "thumb": "thumbs/money_snack_.jpg",
+      "account": "월급 310만 직장인 재테크",
+      "views": 2654,
+      "likes": 35,
+      "comments": 16,
+      "views_src": "화면",
+      "post": "https://www.instagram.com/reel/DhHoxh7y5X1/",
+      "posted_at": "2026-12-19 15:03"
+    },
+    {
+      "name": "김진선",
+      "code": "JINSUN",
+      "link": "https://ahealth.onelink.me/0mmS/jinsun",
+      "user_id": "6b17b0bb778efceaf159b6aa",
+      "upload": "",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 400000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "mouth__dieter",
+      "group": "운동·건강",
+      "category": "다이어트·감량·유지",
+      "concept": "PT쌤 시점 상황극",
+      "persona": "30대 여성",
+      "followers": "2.7만",
+      "audience": "2030 여성 다이어터",
+      "median": 104000,
+      "median_n": 10,
+      "thumb": "thumbs/mouth__dieter.jpg",
+      "account": "당당한 입담 다이어터"
+    },
+    {
+      "name": "이서린",
+      "code": "SEORIN",
+      "link": "https://ahealth.onelink.me/0mmS/seorin",
+      "user_id": "6b17b0bd778efceaf159b6b4",
+      "upload": "2026-12-23",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 100000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "yunavely_mom",
+      "group": "여성·엄마 일상",
+      "category": "육아·워킹맘",
+      "concept": "사진 한 장 칼로리",
+      "persona": "30대 엄마",
+      "followers": "1.1만",
+      "audience": "3040 엄마",
+      "median": 5623,
+      "median_n": 9,
+      "thumb": "thumbs/yunavely_mom.jpg",
+      "account": "키 182 엄마 뷰티·라이프"
+    },
+    {
+      "name": "둥지",
+      "code": "DUNGJI",
+      "link": "https://ahealth.onelink.me/0mmS/dungji",
+      "user_id": "6b17b0ba778efceaf159b6a2",
+      "upload": "2026-12-22",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 200000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "doong.gee",
+      "group": "운동·건강",
+      "category": "러닝·등산",
+      "concept": "러닝으로 돈 버는 법 3",
+      "persona": "30대 초 직장인 여성",
+      "followers": "-",
+      "audience": "2030 직장인 러너",
+      "median": 4494,
+      "median_n": 9,
+      "thumb": "thumbs/doong.gee.jpg",
+      "account": "대기업 직장인 러너"
+    },
+    {
+      "name": "혜니",
+      "code": "HYEFIT",
+      "link": "https://ahealth.onelink.me/0mmS/hyefit",
+      "user_id": "6b17b0bb778efceaf159b6a6",
+      "upload": "2026-12-23",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 400000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "hyeni_fit",
+      "group": "운동·건강",
+      "category": "다이어트·감량·유지",
+      "concept": "전신운동+식단 사진",
+      "persona": "30대 워킹맘(간호사)",
+      "followers": "7만",
+      "audience": "3040 여성 산후·뱃살 관리",
+      "median": 35500,
+      "median_n": 10,
+      "thumb": "thumbs/hyeni_fit.jpg",
+      "account": "산후 20kg 감량 워킹맘"
+    },
+    {
+      "name": "오세훈",
+      "code": "SEHOON",
+      "link": "https://ahealth.onelink.me/0mmS/sehoon",
+      "user_id": "6b17b0bc778efceaf159b6ae",
+      "upload": "2026-12-22",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 150000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "health_hasehun",
+      "group": "운동·건강",
+      "category": "운동 강사·건강 정보",
+      "concept": "직설 다이어트 조언",
+      "persona": "30대 남성 PT 지도자",
+      "followers": "1.7만",
+      "audience": "2030 다이어트",
+      "median": 14000,
+      "median_n": 9,
+      "thumb": "thumbs/health_hasehun.jpg",
+      "account": "PT 지도자",
+      "post": "https://www.instagram.com/reel/DhP5anezjev/"
+    },
+    {
+      "name": "다은",
+      "code": "DAEUNI",
+      "link": "https://ahealth.onelink.me/0mmS/daeuni",
+      "user_id": "6b17b0bc778efceaf159b6b0",
+      "upload": "",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 200000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "cass2000cc",
+      "group": "운동·건강",
+      "category": "러닝·등산",
+      "concept": "러닝·대회 기록",
+      "persona": "30대 여성",
+      "followers": "-",
+      "audience": "2030 러너·하이록스",
+      "median": 20000,
+      "median_n": 9,
+      "thumb": "thumbs/cass2000cc.jpg",
+      "account": "러닝·대회 기록"
+    },
+    {
+      "name": "윤성",
+      "code": "RUNMIL",
+      "link": "https://ahealth.onelink.me/0mmS/runmil",
+      "user_id": "6b2209d0c7786e8b85dd25a8",
+      "upload": "2026-12-30",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 400000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "run_military",
+      "group": "운동·건강",
+      "category": "러닝·등산",
+      "concept": "러닝 도전",
+      "persona": "20대 남성",
+      "followers": "1만",
+      "audience": "2030 러너, 남성 많음",
+      "median": 90000,
+      "median_n": 10,
+      "thumb": "thumbs/run_military.jpg",
+      "account": "20대 러닝 도전"
+    },
+    {
+      "name": "평다빵",
+      "code": "DABANG",
+      "link": "https://ahealth.onelink.me/0mmS/dabang",
+      "user_id": "6b2209d0c7786e8b85dd25aa",
+      "upload": "2026-12-22",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 250000,
+      "cost_note": "부가세 별도",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "be_yeon_",
+      "group": "운동·건강",
+      "category": "다이어트·감량·유지",
+      "concept": "다이어터 거짓말 TOP3",
+      "persona": "20대 여성",
+      "followers": "-",
+      "audience": "2030 여성 다이어트",
+      "median": 15500,
+      "median_n": 10,
+      "thumb": "thumbs/be_yeon_.jpg",
+      "account": "다이어트 정보(소속사)",
+      "post": "https://www.instagram.com/reel/DhPyZsUoNJt/"
+    },
+    {
+      "name": "오늘건강",
+      "code": "REALOK",
+      "link": "https://ahealth.onelink.me/0mmS/realok",
+      "user_id": "6b2209d0c7786e8b85dd25ac",
+      "upload": "2026-12-22",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 50000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "realokjoo",
+      "group": "운동·건강",
+      "category": "운동 강사·건강 정보",
+      "concept": "작심삼일 홈 스쿼트",
+      "persona": "30대 남성 트레이너",
+      "followers": "-",
+      "audience": "2040 다이어트",
+      "median": 4158,
+      "median_n": 10,
+      "thumb": "thumbs/realokjoo.jpg",
+      "account": "건강 정보",
+      "post": "https://www.instagram.com/reel/DhPtjNxyAUt/"
+    },
+    {
+      "name": "주누맘",
+      "code": "JUNUMA",
+      "link": "https://ahealth.onelink.me/0mmS/junuma",
+      "user_id": "6b2209d1c7786e8b85dd25ae",
+      "upload": "2026-12-23",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 100000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "junumind",
+      "group": "여성·엄마 일상",
+      "category": "육아·워킹맘",
+      "concept": "아기 엄마 건강비서",
+      "persona": "30대 육아맘",
+      "followers": "1.5천",
+      "audience": "3040 육아맘",
+      "median": 14000,
+      "median_n": 7,
+      "thumb": "thumbs/junumind.jpg",
+      "account": "육아 부부"
+    },
+    {
+      "name": "송현하",
+      "code": "HYEONH",
+      "link": "https://ahealth.onelink.me/0mmS/hyeonh",
+      "user_id": "6b2209d1c7786e8b85dd25b0",
+      "upload": "2026-12-23",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 300000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "shyeonha",
+      "group": "여성·엄마 일상",
+      "category": "육아·워킹맘",
+      "concept": "아프고 바뀐 주부 일상",
+      "persona": "40대 엄마(중학생 자녀)",
+      "followers": "8천",
+      "audience": "3040 엄마",
+      "median": 14000,
+      "median_n": 9,
+      "thumb": "thumbs/shyeonha.jpg",
+      "account": "사춘기 키우는 엄마"
+    },
+    {
+      "name": "오윤재",
+      "code": "OHYOON",
+      "link": "https://ahealth.onelink.me/0mmS/ohyoon",
+      "user_id": "6b2209d1c7786e8b85dd25b2",
+      "upload": "2026-12-21",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 200000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "ohyoonjae85",
+      "group": "가족·돌봄",
+      "category": "부부·가족 이야기",
+      "concept": "식단 찍는 사위",
+      "persona": "40대 초 아빠(85년생)",
+      "followers": "5천",
+      "audience": "3040 부부·가족",
+      "median": 83000,
+      "median_n": 9,
+      "thumb": "thumbs/ohyoonjae85.jpg",
+      "account": "덤벨 든 아빠"
+    },
+    {
+      "name": "크리스틴",
+      "code": "CHRSTI",
+      "link": "https://ahealth.onelink.me/0mmS/chrsti",
+      "user_id": "6b2209d2c7786e8b85dd25b6",
+      "upload": "",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 50000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "christine_ahn_",
+      "group": "여성·엄마 일상",
+      "category": "4050 여성 일상·자기관리",
+      "concept": "워킹맘 자기관리",
+      "persona": "40대 워킹맘",
+      "followers": "9.2천",
+      "audience": "3040 여성 자기관리·뷰티",
+      "median": 17500,
+      "median_n": 10,
+      "thumb": "thumbs/christine_ahn_.jpg",
+      "account": "워킹맘 자기관리"
+    },
+    {
+      "name": "정은지",
+      "code": "QUOKKA",
+      "link": "https://ahealth.onelink.me/0mmS/quokka",
+      "user_id": "6b2209d2c7786e8b85dd25b8",
+      "upload": "2026-12-28",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 350000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "quokka_fintips",
+      "group": "절약·재테크",
+      "category": "짠테크·저축·돈 관리",
+      "concept": "재테크 정보형",
+      "persona": "30대 초 여성 직장인",
+      "followers": "1.5만",
+      "audience": "2030 사회초년생·취준생",
+      "median": 61000,
+      "median_n": 10,
+      "thumb": "thumbs/quokka_fintips.jpg",
+      "account": "직장인 1억 모으기"
+    },
+    {
+      "name": "햇살부부",
+      "code": "HAESOL",
+      "link": "https://ahealth.onelink.me/0mmS/haesol",
+      "user_id": "6b2209d3c7786e8b85dd25bc",
+      "upload": "2026-12-18",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 150000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "sunshine_couple_yy",
+      "group": "가족·돌봄",
+      "category": "부부·가족 이야기",
+      "concept": "포인트로 치킨 쿠폰",
+      "persona": "40~50대 부부",
+      "followers": "1만",
+      "audience": "4050 부부",
+      "median": 38500,
+      "median_n": 10,
+      "thumb": "thumbs/sunshine_couple_yy.jpg",
+      "account": "사투리 부부",
+      "views": 11000,
+      "likes": 166,
+      "comments": 10,
+      "views_src": "화면",
+      "post": "https://www.instagram.com/reel/DhF1uBvPBR3/",
+      "posted_at": "2026-12-18 22:19"
+    },
+    {
+      "name": "도로롱",
+      "code": "DORONG",
+      "link": "https://ahealth.onelink.me/0mmS/dorong",
+      "user_id": "6b2209d4c7786e8b85dd25c8",
+      "upload": "2026-12-23",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 100000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "workingmom_dororong_",
+      "group": "여성·엄마 일상",
+      "category": "육아·워킹맘",
+      "concept": "워킹맘 새해 목표",
+      "persona": "40대 워킹맘",
+      "followers": "2.4천",
+      "audience": "3040 학부모·워킹맘",
+      "median": 10443,
+      "median_n": 10,
+      "thumb": "thumbs/workingmom_dororong_.jpg",
+      "account": "40대 워킹맘(얼굴 없음)"
+    },
+    {
+      "name": "오묘씨",
+      "code": "OMYOSI",
+      "link": "https://ahealth.onelink.me/0mmS/omyosi",
+      "user_id": "6b2209d5c7786e8b85dd25cc",
+      "upload": "2026-12-28",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 400000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "omyo_ssi",
+      "group": "여성·엄마 일상",
+      "category": "4050 여성 일상·자기관리",
+      "concept": "툰 캐러셀+릴스",
+      "persona": "40대 여성 캐릭터(툰)",
+      "followers": "4.2만",
+      "audience": "4050 여성",
+      "median": 38000,
+      "median_n": 10,
+      "thumb": "thumbs/omyo_ssi.jpg",
+      "account": "AI 캐릭터 인스타툰"
+    },
+    {
+      "name": "비비",
+      "code": "BIBIMD",
+      "link": "https://ahealth.onelink.me/0mmS/bibimd",
+      "user_id": "6b2209d3c7786e8b85dd25be",
+      "upload": "2026-12-22",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 50000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "bibi.mood_",
+      "group": "여성·엄마 일상",
+      "category": "육아·워킹맘",
+      "concept": "주부 일상·등산",
+      "persona": "40대 엄마(사춘기 남매)",
+      "followers": "1.1천",
+      "audience": "3040 엄마",
+      "median": 2601,
+      "median_n": 10,
+      "thumb": "thumbs/bibi.mood_.jpg",
+      "account": "초딩맘 일상·등산"
+    },
+    {
+      "name": "묭언니",
+      "code": "MYOUNG",
+      "link": "https://ahealth.onelink.me/0mmS/myoung",
+      "user_id": "6b2209d5c7786e8b85dd25ca",
+      "upload": "2026-12-22",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 100000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "myoung.daily",
+      "group": "여성·엄마 일상",
+      "category": "살림·생활 절약",
+      "concept": "다이소 절약 일상",
+      "persona": "40대 애둘맘",
+      "followers": "4.2천",
+      "audience": "3040 주부 절약 쇼핑",
+      "median": 9591,
+      "median_n": 9,
+      "thumb": "thumbs/myoung.daily.jpg",
+      "account": "40대 애둘맘 절약 쇼핑",
+      "post": "https://www.instagram.com/reel/DhPy2WSR5UF/"
+    },
+    {
+      "name": "지후",
+      "code": "LITTLE",
+      "link": "https://ahealth.onelink.me/0mmS/little",
+      "user_id": "6b2209d6c7786e8b85dd25d2",
+      "upload": "2026-12-30",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 200000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "the_littlehouse__",
+      "group": "여성·엄마 일상",
+      "category": "4050 여성 일상·자기관리",
+      "concept": "50대 산책·집안일",
+      "persona": "50대 후반(58세) 여성",
+      "followers": "1만",
+      "audience": "5060 여성",
+      "median": 22500,
+      "median_n": 10,
+      "thumb": "thumbs/the_littlehouse__.jpg",
+      "account": "50대 전원주택"
+    },
+    {
+      "name": "김생충",
+      "code": "CHOONG",
+      "link": "https://ahealth.onelink.me/0mmS/choong",
+      "user_id": "6b2209d6c7786e8b85dd25d4",
+      "upload": "2026-12-27",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 100000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "kimsaengchoong",
+      "group": "절약·재테크",
+      "category": "짠테크·저축·돈 관리",
+      "concept": "짠테크·N잡",
+      "persona": "30대 초 남성 직장인",
+      "followers": "3.2천",
+      "audience": "2030 직장인 짠테크",
+      "median": 42000,
+      "median_n": 10,
+      "thumb": "thumbs/kimsaengchoong.jpg",
+      "account": "짠테크·N잡"
+    },
+    {
+      "name": "등산하는 HYEM",
+      "code": "HYEMNI",
+      "link": "https://ahealth.onelink.me/0mmS/hyemni",
+      "user_id": "6b2209d6c7786e8b85dd25d6",
+      "upload": "2026-12-30",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 150000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "hhhyemnni",
+      "group": "운동·건강",
+      "category": "러닝·등산",
+      "concept": "등산하며 적립",
+      "persona": "30대 여성",
+      "followers": "1만",
+      "audience": "2030 등산",
+      "median": 8765,
+      "median_n": 10,
+      "thumb": "thumbs/hhhyemnni.jpg",
+      "account": "등산 여성"
+    },
+    {
+      "name": "시연",
+      "code": "SIYEON",
+      "link": "https://ahealth.onelink.me/0mmS/siyeon",
+      "user_id": "6b2209d7c7786e8b85dd25d8",
+      "upload": "2026-12-21",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 50000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "sy._.home",
+      "group": "여성·엄마 일상",
+      "category": "살림·생활 절약",
+      "concept": "퇴근 후 틈틈이 걷기",
+      "persona": "30대 중반(90년생) 워킹맘",
+      "followers": "2.3천",
+      "audience": "3040 워킹맘",
+      "median": 10425,
+      "median_n": 10,
+      "thumb": "thumbs/sy._.home.jpg",
+      "account": "워킹맘 살림"
+    },
+    {
+      "name": "육남매",
+      "code": "YUKNAM",
+      "link": "https://ahealth.onelink.me/0mmS/yuknam",
+      "user_id": "6b2209d7c7786e8b85dd25da",
+      "upload": "",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 50000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "6namma",
+      "group": "가족·돌봄",
+      "category": "부부·가족 이야기",
+      "concept": "시골 부모님 일상",
+      "persona": "30~40대 자녀 + 시골 부모",
+      "followers": "3.5천",
+      "audience": "3050 가족",
+      "median": 12839,
+      "median_n": 10,
+      "thumb": "thumbs/6namma.jpg",
+      "account": "시골 부모님 농사"
+    },
+    {
+      "name": "이아람",
+      "code": "DANGRA",
+      "link": "https://ahealth.onelink.me/0mmS/dangra",
+      "user_id": "6b2209d7c7786e8b85dd25dc",
+      "upload": "2026-12-29",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 200000,
+      "cost_note": "3.3% 떼기 전",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "dangdang_rami",
+      "group": "가족·돌봄",
+      "category": "투병·부모 돌봄",
+      "concept": "부모님 돌봄",
+      "persona": "41세 요양보호사 워킹맘",
+      "followers": "4.4천",
+      "audience": "4050 여성·돌봄 종사자",
+      "median": 40000,
+      "median_n": 9,
+      "thumb": "thumbs/dangdang_rami.jpg",
+      "account": "요양보호 워킹맘"
+    },
+    {
+      "name": "연선",
+      "code": "YEONSN",
+      "link": "",
+      "user_id": "",
+      "upload": "2026-12-27",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 100000,
+      "cost_note": "",
+      "post": null,
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "ximximxeonxeon",
+      "group": "운동·건강",
+      "category": "다이어트·감량·유지",
+      "concept": "-27kg 감량기",
+      "persona": "20대 여성",
+      "followers": "2.1천",
+      "audience": "2030 여성 감량·패션",
+      "median": 6630,
+      "median_n": 10,
+      "thumb": "thumbs/ximximxeonxeon.jpg",
+      "account": "-27kg 감량"
+    },
+    {
+      "name": "백간",
+      "code": "BACKBO",
+      "link": "",
+      "user_id": "",
+      "upload": "",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 500000,
+      "cost_note": "",
+      "post": null,
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "backbombb",
+      "group": "운동·건강",
+      "category": "운동 강사·건강 정보",
+      "concept": "간호사가 쓰는 건강 앱",
+      "persona": "30대 남성 간호사",
+      "followers": "3.2만",
+      "audience": "2030 남녀, 간호·운동·재테크 관심",
+      "median": 61000,
+      "median_n": 9,
+      "thumb": "thumbs/backbombb.jpg",
+      "account": "간호사 · 운동 · 재테크 · 연기 (인증 계정)"
+    },
+    {
+      "name": "무수코드",
+      "code": "MOOSOO",
+      "link": "",
+      "user_id": "",
+      "upload": "2026-12-22",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 150000,
+      "cost_note": "",
+      "post": "https://www.instagram.com/reel/DhPtmShzTQP/",
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "moosoo_code",
+      "group": "가족·돌봄",
+      "category": "부부·가족 이야기",
+      "concept": "부부 일상 콩트",
+      "persona": "부부 계정",
+      "followers": "2.2천",
+      "audience": "부부 일상 콩트 시청자",
+      "median": 18500,
+      "median_n": 10,
+      "account": "부부 일상 콩트",
+      "thumb": "thumbs/moosoo_code.jpg"
+    },
+    {
+      "name": "초초로그",
+      "code": "CHOCHO",
+      "link": "",
+      "user_id": "",
+      "upload": "2026-12-31",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 100000,
+      "cost_note": "",
+      "post": null,
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "choice_o.x",
+      "group": "가족·돌봄",
+      "category": "부부·가족 이야기",
+      "concept": "대가족 육아 일상",
+      "persona": "30대 엄마, 대가족·육아 일상(육남매 장녀)",
+      "followers": "1.2천",
+      "audience": "3040 엄마, 육아·대가족 공감",
+      "median": 11000,
+      "median_n": 9,
+      "thumb": "thumbs/choice_o.x.jpg",
+      "account": "이초희 · 연상연하부부·육아·대가족·라이프스타일"
+    },
+    {
+      "name": "진진파파",
+      "code": "JJPAPA",
+      "link": "",
+      "user_id": "",
+      "upload": "2026-12-22",
+      "uploaded": true,
+      "channel": "인스타그램 릴스",
+      "cost": 200000,
+      "cost_note": "3.3% 떼기 전",
+      "post": null,
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "bliss_tory",
+      "group": "가족·돌봄",
+      "category": "부부·가족 이야기",
+      "concept": "",
+      "persona": "",
+      "followers": "",
+      "audience": "",
+      "median": null,
+      "median_n": null,
+      "thumb": "",
+      "account": ""
+    }
   ],
-  "split": [
-   [
-    "유연조",
-    407327,
-    139,
-    0.688,
-    166
-   ],
-   [
-    "여준영",
-    191065,
-    46,
-    0.272,
-    65
-   ],
-   [
-    "고잉메리미",
-    42076,
-    3,
-    0.041,
-    10
-   ]
+  "signups": [
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-24 21:13",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-24 21:16",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-24 21:46",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-24 21:47",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-24 22:00",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-24 22:02",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-24 22:03",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-24 22:38",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-24 22:52",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-24 22:53",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-24 23:06",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-25 00:58",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-25 05:06",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-25 05:19",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-25 06:29",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-25 06:58",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-25 10:24",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-25 21:11",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-26 16:04",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-11-26 23:26",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-12-03 00:49",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-12-03 06:32",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-12-03 21:36",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-12-06 13:51",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-12-06 22:40",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-12-07 07:11",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd238",
+      "at": "2026-12-03 17:34",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd238",
+      "at": "2026-12-04 04:21",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd238",
+      "at": "2026-12-04 09:49",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd238",
+      "at": "2026-12-04 17:23",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd238",
+      "at": "2026-12-05 04:34",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd238",
+      "at": "2026-12-06 15:15",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd238",
+      "at": "2026-12-08 08:43",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd238",
+      "at": "2026-12-08 18:36",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd238",
+      "at": "2026-12-12 07:15",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd238",
+      "at": "2026-12-13 14:50",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd238",
+      "at": "2026-12-14 07:48",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-29 20:34",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-29 20:57",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-29 21:10",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-29 21:11",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-29 21:13",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-29 21:29",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-29 21:56",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-29 22:14",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-29 22:43",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-29 23:01",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-29 23:09",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-29 23:37",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-30 00:15",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-30 00:27",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-30 01:27",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-30 08:22",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-30 08:35",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-11-30 11:56",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-12-01 13:23",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-12-02 00:10",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-12-02 03:20",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-12-04 20:06",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-12-07 08:17",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-12-08 07:57",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-12-11 11:24",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-12-13 22:39",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 10:22",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 10:22",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 10:23",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 10:30",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 10:38",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 10:38",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 10:43",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 10:50",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 10:55",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 11:01",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 11:02",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 11:13",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 11:24",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 11:27",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 11:50",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 12:27",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 12:28",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 12:31",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 12:45",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 12:46",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 12:52",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 13:34",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 13:45",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 14:12",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 14:18",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 15:11",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 15:24",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 15:41",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 16:40",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 17:45",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 17:56",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 18:03",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 18:03",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 20:23",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 20:28",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 20:36",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 20:39",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 20:49",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 21:29",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 22:10",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 22:13",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-20 23:19",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-21 00:09",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-21 07:44",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-21 08:28",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-21 09:17",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-21 10:44",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-21 11:11",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-21 11:16",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-21 11:52",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-21 12:10",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-21 12:20",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-21 14:09",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-21 16:09",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-22 15:23",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-22 19:27",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-22 22:11",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-23 12:01",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-23 19:00",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-23 19:13",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-24 14:09",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-24 22:59",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-25 00:53",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-25 17:41",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-25 20:51",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-26 12:30",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-26 23:44",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-27 00:31",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-28 15:15",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-29 13:56",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-29 14:12",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-29 19:58",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-29 21:42",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-11-30 21:22",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-01 12:40",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-03 08:15",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-03 23:33",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-04 00:08",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-04 13:26",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-04 13:44",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-04 14:07",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-05 10:42",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-06 10:30",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-07 00:23",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-07 08:53",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-07 23:05",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-08 14:45",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-13 03:41",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-16 13:44",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-16 21:02",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-18 00:48",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-18 17:44",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 08:59",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 11:46",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 18:14",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 18:22",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 18:25",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 18:27",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 18:35",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 18:39",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 18:42",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 18:44",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 18:48",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 18:48",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:02",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:07",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:13",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:14",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:16",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:19",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:31",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:32",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:35",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:35",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:41",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:43",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:44",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:52",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 19:53",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 20:02",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 20:12",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 20:14",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 20:17",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 20:17",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 20:24",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 20:26",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 20:28",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 20:34",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 20:50",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 21:09",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 21:10",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 21:13",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 21:16",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 21:18",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 21:37",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 21:45",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 21:58",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 21:59",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:03",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:05",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:08",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:10",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:11",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:14",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:16",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:17",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:17",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:24",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:28",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:43",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:44",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:45",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 23:04",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 23:12",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 23:20",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 23:26",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 23:32",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 23:46",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 23:47",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 23:48",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 23:52",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 23:58",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 23:59",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 00:01",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 00:04",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 00:08",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 00:14",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 00:18",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 00:20",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 00:22",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 00:24",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 00:26",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 00:33",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 00:49",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 00:54",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 01:07",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 01:10",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 01:11",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 01:17",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 01:38",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 01:42",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 01:55",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 01:59",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 02:09",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 02:19",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 02:36",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 02:55",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 03:16",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 03:50",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 04:33",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 05:23",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 07:13",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 07:14",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 07:17",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 07:36",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 07:44",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 07:51",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 08:13",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 09:00",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 09:02",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 09:19",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 09:25",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 09:35",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 09:59",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 10:05",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 10:15",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 10:27",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 10:40",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 10:44",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 10:46",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 10:50",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 10:59",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 10:59",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 11:03",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 11:05",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 11:05",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 11:05",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 11:13",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 11:34",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 12:06",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 12:45",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 13:01",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 13:11",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 13:12",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 13:18",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 14:02",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 14:09",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 15:20",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 15:39",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 15:42",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 16:28",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 17:26",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 17:26",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 18:17",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 18:30",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 23:04",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 23:32",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-22 10:04",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-22 11:43",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-22 13:25",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-22 14:06",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-22 17:17",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-22 20:53",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-22 22:49",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-23 03:12",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-23 07:31",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-23 11:47",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-23 11:56",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-23 13:06",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-23 13:23",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-23 22:58",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-24 00:54",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-24 09:03",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-24 10:18",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-24 13:43",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-24 14:47",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-24 15:06",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-24 21:41",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-24 22:29",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-25 13:18",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-25 14:08",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-26 09:32",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-26 18:18",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-26 18:31",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-26 19:46",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-26 22:35",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-27 14:03",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-28 04:27",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-29 02:05",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-30 21:05",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-01 17:26",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-02 01:15",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-06 13:30",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-06 18:00",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-06 20:52",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-06 21:40",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-06 21:53",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-06 23:27",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-07 03:53",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-07 20:18",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-09 01:14",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-10 01:29",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-10 17:59",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-19 19:11",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-19 19:38",
+      "os": "안드로이드",
+      "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-20 07:38",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-20 10:01",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-20 21:30",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-22 03:37",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-26 10:44",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-26 19:41",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-27 19:40",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-27 23:33",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-27 23:55",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-28 01:53",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-28 04:56",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-28 05:20",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-28 10:55",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-28 18:02",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-11-29 17:59",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-03 15:20",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-04 05:32",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-05 23:05",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-06 09:03",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-06 13:08",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-06 19:13",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-07 13:59",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-07 14:51",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-08 15:09",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-08 21:50",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-09 14:46",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-12 15:31",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-13 23:26",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-16 20:32",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0b9778efceaf159b69e",
+      "at": "2026-12-13 22:34",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0b9778efceaf159b69e",
+      "at": "2026-12-14 05:34",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0b9778efceaf159b69e",
+      "at": "2026-12-14 09:11",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0b9778efceaf159b69e",
+      "at": "2026-12-14 12:19",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0b9778efceaf159b6a0",
+      "at": "2026-12-16 21:08",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0b9778efceaf159b6a0",
+      "at": "2026-12-17 14:42",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0bb778efceaf159b6a8",
+      "at": "2026-12-19 15:11",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd242",
+      "at": "2026-12-19 16:33",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-11 12:33",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-11 12:34",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-11 14:05",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-11 15:25",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-12 01:20",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-12 10:03",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-13 16:25",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-14 23:20",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-14 23:26",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-16 14:05",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-17 09:00",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-17 20:43",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-18 17:00",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-18 17:40",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-18 17:49",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-18 19:26",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-19 23:05",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-20 09:16",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b1f3ace0b3f8a3e820cd52c",
+      "at": "2026-12-14 18:42",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b1f3ace0b3f8a3e820cd52c",
+      "at": "2026-12-14 18:46",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b1f3ace0b3f8a3e820cd52c",
+      "at": "2026-12-14 21:10",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b1f3ace0b3f8a3e820cd52c",
+      "at": "2026-12-14 21:42",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b1f3ace0b3f8a3e820cd52c",
+      "at": "2026-12-14 21:45",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b1f3ace0b3f8a3e820cd52c",
+      "at": "2026-12-14 22:30",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b1f3ace0b3f8a3e820cd52c",
+      "at": "2026-12-15 00:13",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b1f3ace0b3f8a3e820cd52c",
+      "at": "2026-12-15 02:11",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b1f3ace0b3f8a3e820cd52c",
+      "at": "2026-12-15 14:48",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b1f3ace0b3f8a3e820cd52c",
+      "at": "2026-12-18 20:52",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b1f3ace0b3f8a3e820cd52c",
+      "at": "2026-12-20 05:20",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-20 14:20",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-20 21:10",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-21 08:43",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af57ebb9da3d4668e933468",
+      "at": "2026-12-20 23:14",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0bc778efceaf159b6ac",
+      "at": "2026-12-21 13:25",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2209d4c7786e8b85dd25c8",
+      "at": "2026-12-21 15:41",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2209d3c7786e8b85dd25bc",
+      "at": "2026-12-19 10:56",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2209d3c7786e8b85dd25bc",
+      "at": "2026-12-19 23:54",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2209d3c7786e8b85dd25bc",
+      "at": "2026-12-20 16:46",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2209d3c7786e8b85dd25bc",
+      "at": "2026-12-20 16:49",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0bc778efceaf159b6ae",
+      "at": "2026-12-22 20:20",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0bc778efceaf159b6ae",
+      "at": "2026-12-22 20:31",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-22 03:16",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-22 15:45",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd23a",
+      "at": "2026-12-21 20:11",
+      "os": "안드로이드",
+      "via": "code"
+    }
   ],
-  "organic_daily_source": "Mixpanel 한국 sign-up 순 사용자, media_source 없음",
-  "organic_daily": [
-   [
-    "11-10",
-    585
-   ],
-   [
-    "11-11",
-    569
-   ],
-   [
-    "11-12",
-    643
-   ],
-   [
-    "11-13",
-    557
-   ],
-   [
-    "11-14",
-    641
-   ],
-   [
-    "11-15",
-    608
-   ],
-   [
-    "11-16",
-    588
-   ],
-   [
-    "11-17",
-    626
-   ],
-   [
-    "11-18",
-    615
-   ],
-   [
-    "11-19",
-    679
-   ],
-   [
-    "11-20",
-    778
-   ],
-   [
-    "11-21",
-    883
-   ],
-   [
-    "11-22",
-    671
-   ],
-   [
-    "11-23",
-    630
-   ],
-   [
-    "11-24",
-    529
-   ],
-   [
-    "11-25",
-    490
-   ],
-   [
-    "11-26",
-    512
-   ],
-   [
-    "11-27",
-    449
-   ],
-   [
-    "11-28",
-    548
-   ],
-   [
-    "11-29",
-    668
-   ],
-   [
-    "11-30",
-    539
-   ],
-   [
-    "12-01",
-    598
-   ],
-   [
-    "12-02",
-    605
-   ],
-   [
-    "12-03",
-    642
-   ],
-   [
-    "12-04",
-    533
-   ],
-   [
-    "12-05",
-    639
-   ],
-   [
-    "12-06",
-    798
-   ],
-   [
-    "12-07",
-    615
-   ],
-   [
-    "12-08",
-    499
-   ],
-   [
-    "12-09",
-    501
-   ],
-   [
-    "12-10",
-    470
-   ]
-  ],
-  "zister_af": {
-   "baseline": 157.8,
-   "sd": 25.2,
-   "line": 208.1,
-   "days": [
-    [
-     "12-14",
-     147
-    ],
-    [
-     "12-15",
-     179
-    ],
-    [
-     "12-16",
-     154
+  "kr_paid": {
+    "period": "10월 6일~11월 5일",
+    "spend": 186600000,
+    "impressions": 39900000,
+    "signups": 54886,
+    "media": [
+      [
+        "페이스북·인스타",
+        59270000,
+        5880000
+      ],
+      [
+        "구글",
+        48760000,
+        12320000
+      ],
+      [
+        "몰로코",
+        32330000,
+        15070000
+      ],
+      [
+        "앱러빈",
+        31460000,
+        3170000
+      ],
+      [
+        "틱톡",
+        9190000,
+        3340000
+      ],
+      [
+        "애플 검색광고",
+        5590000,
+        120000
+      ]
     ]
-   ]
   },
-  "paid_reuse": {
-   "name": "유연조",
-   "cost": 2930000,
-   "signups": 668,
-   "cpa": 4390
+  "mongo_as_of": "2026-12-22 21:25",
+  "mixpanel": {
+    "as_of": "2026-12-17 10:30",
+    "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
+    "by_code": {
+      "YEONJO": 180,
+      "YEOJUN": 76,
+      "NADOSD": 21,
+      "GOINGM": 26,
+      "MIYEON": 15,
+      "HGYEOL": 7
+    }
+  },
+  "round1_final": {
+    "as_of": "2026-12-17 12:30",
+    "kr_paid_cpa": 4300,
+    "baseline": 615.6,
+    "sd": 59,
+    "uplift": {
+      "유연조": 166,
+      "여준영": 65,
+      "고잉메리미": 10
+    },
+    "credited_days": [
+      [
+        "2026-11-20",
+        778,
+        162
+      ],
+      [
+        "2026-11-21",
+        883,
+        267
+      ]
+    ],
+    "split": [
+      [
+        "유연조",
+        407327,
+        139,
+        0.688,
+        166
+      ],
+      [
+        "여준영",
+        191065,
+        46,
+        0.272,
+        65
+      ],
+      [
+        "고잉메리미",
+        42076,
+        3,
+        0.041,
+        10
+      ]
+    ],
+    "organic_daily_source": "Mixpanel 한국 sign-up 순 사용자, media_source 없음",
+    "organic_daily": [
+      [
+        "11-10",
+        585
+      ],
+      [
+        "11-11",
+        569
+      ],
+      [
+        "11-12",
+        643
+      ],
+      [
+        "11-13",
+        557
+      ],
+      [
+        "11-14",
+        641
+      ],
+      [
+        "11-15",
+        608
+      ],
+      [
+        "11-16",
+        588
+      ],
+      [
+        "11-17",
+        626
+      ],
+      [
+        "11-18",
+        615
+      ],
+      [
+        "11-19",
+        679
+      ],
+      [
+        "11-20",
+        778
+      ],
+      [
+        "11-21",
+        883
+      ],
+      [
+        "11-22",
+        671
+      ],
+      [
+        "11-23",
+        630
+      ],
+      [
+        "11-24",
+        529
+      ],
+      [
+        "11-25",
+        490
+      ],
+      [
+        "11-26",
+        512
+      ],
+      [
+        "11-27",
+        449
+      ],
+      [
+        "11-28",
+        548
+      ],
+      [
+        "11-29",
+        668
+      ],
+      [
+        "11-30",
+        539
+      ],
+      [
+        "12-01",
+        598
+      ],
+      [
+        "12-02",
+        605
+      ],
+      [
+        "12-03",
+        642
+      ],
+      [
+        "12-04",
+        533
+      ],
+      [
+        "12-05",
+        639
+      ],
+      [
+        "12-06",
+        798
+      ],
+      [
+        "12-07",
+        615
+      ],
+      [
+        "12-08",
+        499
+      ],
+      [
+        "12-09",
+        501
+      ],
+      [
+        "12-10",
+        470
+      ]
+    ],
+    "zister_af": {
+      "baseline": 157.8,
+      "sd": 25.2,
+      "line": 208.1,
+      "days": [
+        [
+          "12-14",
+          147
+        ],
+        [
+          "12-15",
+          179
+        ],
+        [
+          "12-16",
+          154
+        ]
+      ]
+    },
+    "paid_reuse": {
+      "name": "유연조",
+      "cost": 2930000,
+      "signups": 668,
+      "cpa": 4390
+    }
+  },
+  "round2_uplift": {
+    "as_of": "2026-12-21 21:37",
+    "source": "회사 데이터 창고(Databricks) 회원 표에서 한국 가입 중 광고 매체 기록이 없는 사람",
+    "baseline": 397.8,
+    "sd": 69.4,
+    "line": 536.6,
+    "days": [
+      [
+        "11-10",
+        423
+      ],
+      [
+        "11-11",
+        411
+      ],
+      [
+        "11-12",
+        456
+      ],
+      [
+        "11-13",
+        406
+      ],
+      [
+        "11-14",
+        427
+      ],
+      [
+        "11-15",
+        425
+      ],
+      [
+        "11-16",
+        441
+      ],
+      [
+        "11-17",
+        441
+      ],
+      [
+        "11-18",
+        451
+      ],
+      [
+        "11-19",
+        501
+      ],
+      [
+        "11-20",
+        532
+      ],
+      [
+        "11-21",
+        639
+      ],
+      [
+        "11-22",
+        537
+      ],
+      [
+        "11-23",
+        434
+      ],
+      [
+        "11-24",
+        375
+      ],
+      [
+        "11-25",
+        349
+      ],
+      [
+        "11-26",
+        352
+      ],
+      [
+        "11-27",
+        303
+      ],
+      [
+        "11-28",
+        363
+      ],
+      [
+        "11-29",
+        442
+      ],
+      [
+        "11-30",
+        359
+      ],
+      [
+        "12-01",
+        368
+      ],
+      [
+        "12-02",
+        372
+      ],
+      [
+        "12-03",
+        371
+      ],
+      [
+        "12-04",
+        361
+      ],
+      [
+        "12-05",
+        450
+      ],
+      [
+        "12-06",
+        566
+      ],
+      [
+        "12-07",
+        436
+      ],
+      [
+        "12-08",
+        337
+      ],
+      [
+        "12-09",
+        374
+      ],
+      [
+        "12-10",
+        343
+      ],
+      [
+        "12-11",
+        306
+      ],
+      [
+        "12-12",
+        399
+      ],
+      [
+        "12-13",
+        492
+      ],
+      [
+        "12-14",
+        336
+      ],
+      [
+        "12-15",
+        380
+      ],
+      [
+        "12-16",
+        327
+      ],
+      [
+        "12-17",
+        476
+      ],
+      [
+        "12-18",
+        378
+      ],
+      [
+        "12-19",
+        398
+      ],
+      [
+        "12-20",
+        429
+      ]
+    ],
+    "uplift": {},
+    "base_from": "12-01",
+    "base_to": "12-10",
+    "start": "12-11"
   }
- },
- "round2_uplift": {
-  "as_of": "2026-12-21 21:37",
-  "source": "회사 데이터 창고(Databricks) 회원 표에서 한국 가입 중 광고 매체 기록이 없는 사람",
-  "baseline": 397.8,
-  "sd": 69.4,
-  "line": 536.6,
-  "days": [
-   [
-    "11-10",
-    423
-   ],
-   [
-    "11-11",
-    411
-   ],
-   [
-    "11-12",
-    456
-   ],
-   [
-    "11-13",
-    406
-   ],
-   [
-    "11-14",
-    427
-   ],
-   [
-    "11-15",
-    425
-   ],
-   [
-    "11-16",
-    441
-   ],
-   [
-    "11-17",
-    441
-   ],
-   [
-    "11-18",
-    451
-   ],
-   [
-    "11-19",
-    501
-   ],
-   [
-    "11-20",
-    532
-   ],
-   [
-    "11-21",
-    639
-   ],
-   [
-    "11-22",
-    537
-   ],
-   [
-    "11-23",
-    434
-   ],
-   [
-    "11-24",
-    375
-   ],
-   [
-    "11-25",
-    349
-   ],
-   [
-    "11-26",
-    352
-   ],
-   [
-    "11-27",
-    303
-   ],
-   [
-    "11-28",
-    363
-   ],
-   [
-    "11-29",
-    442
-   ],
-   [
-    "11-30",
-    359
-   ],
-   [
-    "12-01",
-    368
-   ],
-   [
-    "12-02",
-    372
-   ],
-   [
-    "12-03",
-    371
-   ],
-   [
-    "12-04",
-    361
-   ],
-   [
-    "12-05",
-    450
-   ],
-   [
-    "12-06",
-    566
-   ],
-   [
-    "12-07",
-    436
-   ],
-   [
-    "12-08",
-    337
-   ],
-   [
-    "12-09",
-    374
-   ],
-   [
-    "12-10",
-    343
-   ],
-   [
-    "12-11",
-    306
-   ],
-   [
-    "12-12",
-    399
-   ],
-   [
-    "12-13",
-    492
-   ],
-   [
-    "12-14",
-    336
-   ],
-   [
-    "12-15",
-    380
-   ],
-   [
-    "12-16",
-    327
-   ],
-   [
-    "12-17",
-    476
-   ],
-   [
-    "12-18",
-    378
-   ],
-   [
-    "12-19",
-    398
-   ],
-   [
-    "12-20",
-    429
-   ]
-  ],
-  "uplift": {},
-  "base_from": "12-01",
-  "base_to": "12-10",
-  "start": "12-11"
- }
 }
