@@ -166,15 +166,19 @@ def final1(mem):
 <p class="muted">춘자·건강봇 같은 온드미디어는 계산에서 뺐습니다. 11/20~21 한국 계정 조회는 하루 1.7만~1.9만 회로 평소와 같았고 춘자가 하루 30만~61만 회 늘어난 11/24~26·12/4에도 한국 오가닉 가입은 오르지 않았습니다.</p></section>"""
 
 def uplift2(mem):
-    """2차 코드 없이 들어온 증분. 1차와 같은 규칙(기준 + 하루 흔들림 × 2 를 넘은 날만 인정)."""
+    """2차 최종 성과. 1차와 같은 표·카드, 증분은 1차와 같은 규칙(기준 + 하루 흔들림 × 2 를 넘은 날만 인정)."""
     f = d.get("round2_uplift")
     if not f: return ""
     up = f["uplift"]; line = f["line"]; ms = [i for i in mem if i.get("uploaded") or cnt(i["user_id"])]
-    ms.sort(key=lambda i: (-cnt(i["user_id"]), i["upload"] or "9"))
-    row = lambda i: (f'<tr><td><b>{e(i["name"])}</b><br><span class="muted">{day(i["upload"]) if i.get("uploaded") else "업로드 전"}</span></td><td class="n">{man(i["cost"])}</td>'
-        f'<td class="n g">{cnt(i["user_id"], "code")}명</td><td class="n">{cnt(i["user_id"], "link")}명</td><td class="n"><b>{up.get(i["name"], 0)}명</b></td></tr>')
-    tc, tl = (sum(cnt(i["user_id"], v) for i in ms) for v in ("code", "link"))
-    body = "".join(map(row, ms)) + f'<tr class="sum"><td><b>합계</b></td><td class="n"><b>{man(sum(i["cost"] for i in ms))}</b></td><td class="n g"><b>{tc}명</b></td><td class="n"><b>{tl}명</b></td><td class="n"><b>{sum(up.values())}명</b></td></tr>'
+    rows = []; C = S = 0
+    for i in ms:
+        c, l, a = cnt(i["user_id"], "code"), cnt(i["user_id"], "link"), up.get(i["name"], 0)
+        t = c + l + a; C += i["cost"]; S += t
+        rows.append((i["cost"] / t if t else 9e9, f'<tr><td><b>{e(i["name"])}</b><br><span class="muted">{day(i["upload"]) if i.get("uploaded") and i.get("upload") else "업로드 전"}</span></td><td class="n">{man(i["cost"])}</td><td class="n g">{c}명</td><td class="n">{l}명</td><td class="n">{a}명</td><td class="n g"><b>{t}명</b></td><td class="n"><b>{won(i["cost"] / t) if t else "-"}</b></td></tr>'))
+    tc, tl = (sum(cnt(i["user_id"], v) for i in ms) for v in ("code", "link")); ta = sum(up.values())
+    body = "".join(r for _, r in sorted(rows, key=lambda x: x[0])) + f'<tr class="sum"><td><b>합계</b></td><td class="n"><b>{man(C)}</b></td><td class="n g"><b>{tc}명</b></td><td class="n"><b>{tl}명</b></td><td class="n"><b>{ta}명</b></td><td class="n g"><b>{S}명</b></td><td class="n"><b>{won(C / S) if S else "-"}</b></td></tr>'
+    top2 = sorted(ms, key=lambda i: -(cnt(i["user_id"]) + up.get(i["name"], 0)))[:2]; t2 = sum(cnt(i["user_id"]) + up.get(i["name"], 0) for i in top2)
+    paid = d["round1_final"]["kr_paid_cpa"]; nup = sum(1 for i in ms if i.get("uploaded"))
     mx = max([line] + [v for _, v in f["days"]]) * 1.1; ups = {}
     for i in d["influencers"]:
         if i.get("uploaded") and i.get("upload"): ups.setdefault(i["upload"][5:], []).append(i["name"])
@@ -184,8 +188,12 @@ def uplift2(mem):
     hl = lambda y, c, t: f'<div style="position:absolute;left:0;right:0;bottom:{y / mx * 150 + 70:.0f}px;border-top:1px dashed {c}"><span style="position:absolute;right:0;top:-17px;font-size:11px;color:{c};background:var(--bg,#fff);padding:0 4px">{t}</span></div>'
     over = [k for k, v in f["days"] if k >= f["start"] and v > line]
     res = f'넘은 날은 {", ".join(k.replace("-", "/") for k in over)}입니다.' if over else "넘은 날이 없어 2차 영상의 코드 없이 들어온 증분은 0명입니다."
-    return f"""<section><h2>2차 가입 · 코드 없이 들어온 증분</h2><p class="muted">1차와 같은 방법으로 계산했습니다. {stamp(f["as_of"])} 기준이고 가입 수를 다 센 {f["days"][-1][0].replace("-", "/")}까지 봤습니다.</p>
-<div class="scroll"><table class="kr" style="min-width:560px"><thead><tr><th>인플루언서</th><th class="n">비용</th><th class="n g">초대 코드</th><th class="n">링크</th><th class="n">코드 없이 들어온 증분</th></tr></thead><tbody>{body}</tbody></table></div>
+    return f"""<section><h2>2차 최종 성과</h2><p class="muted">{stamp(d["as_of"])} 기준 · 업로드했거나 가입이 생긴 {len(ms)}명(업로드 {nup}명) · 금액은 협업 금액(3.3% 떼기 전) · 막 올린 영상이 많아 숫자는 계속 늘어납니다</p>
+<div class="pair" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="kpi"><div class="k">최종 기여 가입</div><div class="v brand">{S}명</div><div class="s">코드 {tc} · 링크 {tl} · 코드 없이 들어온 증분 {ta}</div></div>
+<div class="kpi"><div class="k">가입 1명당 비용</div><div class="v">{won(C / S) if S else "-"}</div><div class="s">1차 기간 한국 유료 광고 약 {paid:,}원의 {C / S / paid:.1f}배</div></div>
+<div class="kpi"><div class="k">상위 2명 비중</div><div class="v">{t2 / S * 100 if S else 0:.0f}%</div><div class="s">{e(" · ".join(i["name"] for i in top2))} {t2}명</div></div></div>
+<div class="scroll" style="margin-top:16px"><table class="kr" style="min-width:640px"><thead><tr><th>인플루언서</th><th class="n">비용</th><th class="n g">초대 코드</th><th class="n">링크</th><th class="n">코드 없이 들어온 증분</th><th class="n g">최종 기여</th><th class="n">가입 1명당</th></tr></thead><tbody>{body}</tbody></table></div>
+<p class="muted">계산 방법은 1차와 같습니다. 최종 기여 = 초대 코드 가입 + 링크 가입 + 코드 없이 들어온 증분. 증분은 가입 수를 다 센 {f["days"][-1][0].replace("-", "/")}까지 봤습니다.</p>
 <h3 style="margin-top:22px">인정된 날</h3>
 <p>2차 첫 업로드 전 열흘({f["base_from"].replace("-", "/")}~{f["base_to"].replace("-", "/")})은 하루 평균 {f["baseline"]:.0f}명이고, 인정선은 {line:.0f}명(평소 + 하루 흔들림 {f["sd"]:.0f}명 × 2)입니다. {res}</p>
 <div class="scroll"><div style="position:relative;display:flex;align-items:flex-end;gap:3px;min-width:1080px;padding:8px 84px 0 0">{hl(f["baseline"], "#868e96", f'기준 {f["baseline"]:.0f}명')}{hl(line, "var(--brand-ink)", f"인정선 {line:.0f}명")}{bars}</div></div>
