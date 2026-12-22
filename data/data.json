@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22 15:21",
+  "as_of": "2026-12-22 21:40",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -260,7 +260,8 @@
       "median": 13000,
       "median_n": 10,
       "thumb": "thumbs/jeongmi23funny.jpg",
-      "account": "오봉이와 할머니"
+      "account": "오봉이와 할머니",
+      "code_pending": "JEOOMI"
     },
     {
       "name": "지수",
@@ -315,7 +316,7 @@
       "code": "XXEUNG",
       "link": "https://ahealth.onelink.me/0mmS/xxeung",
       "user_id": "6b2209d4c7786e8b85dd25c6",
-      "upload": "",
+      "upload": "2026-12-23",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 150000,
@@ -372,7 +373,7 @@
       "link": "https://ahealth.onelink.me/0mmS/aneunj",
       "user_id": "6b17b0bc778efceaf159b6ac",
       "upload": "2026-12-22",
-      "uploaded": false,
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 150000,
       "cost_note": "3.3% 떼기 전",
@@ -389,7 +390,7 @@
       "median_n": 9,
       "thumb": "thumbs/ahneunji.moves.jpg",
       "account": "필라테스 강사",
-      "post": null
+      "post": "https://www.instagram.com/reel/DhPyLWZS2wo/"
     },
     {
       "name": "머니스낵",
@@ -450,7 +451,7 @@
       "code": "SEORIN",
       "link": "https://ahealth.onelink.me/0mmS/seorin",
       "user_id": "6b17b0bd778efceaf159b6b4",
-      "upload": "2026-12-28",
+      "upload": "2026-12-23",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 100000,
@@ -471,10 +472,10 @@
     },
     {
       "name": "둥지",
-      "code": "",
+      "code": "DUNGJI",
       "link": "https://ahealth.onelink.me/0mmS/dungji",
       "user_id": "6b17b0ba778efceaf159b6a2",
-      "upload": "2026-12-24",
+      "upload": "2026-12-22",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 200000,
@@ -491,15 +492,14 @@
       "median": 4494,
       "median_n": 9,
       "thumb": "thumbs/doong.gee.jpg",
-      "account": "대기업 직장인 러너",
-      "code_pending": "DUNGJI"
+      "account": "대기업 직장인 러너"
     },
     {
       "name": "혜니",
       "code": "HYEFIT",
       "link": "https://ahealth.onelink.me/0mmS/hyefit",
       "user_id": "6b17b0bb778efceaf159b6a6",
-      "upload": "2026-12-28",
+      "upload": "2026-12-23",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 400000,
@@ -571,7 +571,7 @@
       "code": "RUNMIL",
       "link": "https://ahealth.onelink.me/0mmS/runmil",
       "user_id": "6b2209d0c7786e8b85dd25a8",
-      "upload": "2027-01-02",
+      "upload": "2026-12-30",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 400000,
@@ -595,8 +595,8 @@
       "code": "DABANG",
       "link": "https://ahealth.onelink.me/0mmS/dabang",
       "user_id": "6b2209d0c7786e8b85dd25aa",
-      "upload": "2026-12-24",
-      "uploaded": false,
+      "upload": "2026-12-22",
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 250000,
       "cost_note": "부가세 별도",
@@ -612,7 +612,8 @@
       "median": 15500,
       "median_n": 10,
       "thumb": "thumbs/be_yeon_.jpg",
-      "account": "다이어트 정보(소속사)"
+      "account": "다이어트 정보(소속사)",
+      "post": "https://www.instagram.com/reel/DhPyZsUoNJt/"
     },
     {
       "name": "오늘건강",
@@ -620,7 +621,7 @@
       "link": "https://ahealth.onelink.me/0mmS/realok",
       "user_id": "6b2209d0c7786e8b85dd25ac",
       "upload": "2026-12-22",
-      "uploaded": false,
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 50000,
       "cost_note": "3.3% 떼기 전",
@@ -636,7 +637,8 @@
       "median": 4158,
       "median_n": 10,
       "thumb": "thumbs/realokjoo.jpg",
-      "account": "건강 정보"
+      "account": "건강 정보",
+      "post": "https://www.instagram.com/reel/DhPtjNxyAUt/"
     },
     {
       "name": "주누맘",
@@ -667,7 +669,7 @@
       "code": "HYEONH",
       "link": "https://ahealth.onelink.me/0mmS/hyeonh",
       "user_id": "6b2209d1c7786e8b85dd25b0",
-      "upload": "2026-12-28",
+      "upload": "2026-12-23",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 300000,
@@ -739,7 +741,7 @@
       "code": "QUOKKA",
       "link": "https://ahealth.onelink.me/0mmS/quokka",
       "user_id": "6b2209d2c7786e8b85dd25b8",
-      "upload": "2026-12-30",
+      "upload": "2026-12-28",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 350000,
@@ -793,7 +795,7 @@
       "code": "DORONG",
       "link": "https://ahealth.onelink.me/0mmS/dorong",
       "user_id": "6b2209d4c7786e8b85dd25c8",
-      "upload": "2026-12-29",
+      "upload": "2026-12-23",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 100000,
@@ -865,8 +867,8 @@
       "code": "MYOUNG",
       "link": "https://ahealth.onelink.me/0mmS/myoung",
       "user_id": "6b2209d5c7786e8b85dd25ca",
-      "upload": "2026-12-24",
-      "uploaded": false,
+      "upload": "2026-12-22",
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 100000,
       "cost_note": "3.3% 떼기 전",
@@ -882,14 +884,15 @@
       "median": 9591,
       "median_n": 9,
       "thumb": "thumbs/myoung.daily.jpg",
-      "account": "40대 애둘맘 절약 쇼핑"
+      "account": "40대 애둘맘 절약 쇼핑",
+      "post": "https://www.instagram.com/reel/DhPy2WSR5UF/"
     },
     {
       "name": "지후",
       "code": "LITTLE",
       "link": "https://ahealth.onelink.me/0mmS/little",
       "user_id": "6b2209d6c7786e8b85dd25d2",
-      "upload": "",
+      "upload": "2026-12-30",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 200000,
@@ -913,7 +916,7 @@
       "code": "CHOONG",
       "link": "https://ahealth.onelink.me/0mmS/choong",
       "user_id": "6b2209d6c7786e8b85dd25d4",
-      "upload": "2026-12-30",
+      "upload": "2026-12-27",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 100000,
@@ -937,7 +940,7 @@
       "code": "HYEMNI",
       "link": "https://ahealth.onelink.me/0mmS/hyemni",
       "user_id": "6b2209d6c7786e8b85dd25d6",
-      "upload": "2027-01-15",
+      "upload": "2026-12-30",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 150000,
@@ -1009,7 +1012,7 @@
       "code": "DANGRA",
       "link": "https://ahealth.onelink.me/0mmS/dangra",
       "user_id": "6b2209d7c7786e8b85dd25dc",
-      "upload": "",
+      "upload": "2026-12-29",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 200000,
@@ -1030,10 +1033,10 @@
     },
     {
       "name": "연선",
-      "code": "",
+      "code": "YEONSN",
       "link": "",
       "user_id": "",
-      "upload": "2026-12-30",
+      "upload": "2026-12-27",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 100000,
@@ -1051,12 +1054,11 @@
       "median": 6630,
       "median_n": 10,
       "thumb": "thumbs/ximximxeonxeon.jpg",
-      "code_pending": "YEONSN",
       "account": "-27kg 감량"
     },
     {
       "name": "백간",
-      "code": "",
+      "code": "BACKBO",
       "link": "",
       "user_id": "",
       "upload": "",
@@ -1077,20 +1079,19 @@
       "median": 61000,
       "median_n": 9,
       "thumb": "thumbs/backbombb.jpg",
-      "account": "간호사 · 운동 · 재테크 · 연기 (인증 계정)",
-      "code_pending": "BACKBO"
+      "account": "간호사 · 운동 · 재테크 · 연기 (인증 계정)"
     },
     {
       "name": "무수코드",
-      "code": "",
+      "code": "MOOSOO",
       "link": "",
       "user_id": "",
-      "upload": "2026-12-26",
-      "uploaded": false,
+      "upload": "2026-12-22",
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 150000,
       "cost_note": "",
-      "post": null,
+      "post": "https://www.instagram.com/reel/DhPtmShzTQP/",
       "campaign": "전환 캠페인",
       "round": "2차",
       "handle": "moosoo_code",
@@ -1103,15 +1104,14 @@
       "median": 18500,
       "median_n": 10,
       "account": "부부 일상 콩트",
-      "thumb": "thumbs/moosoo_code.jpg",
-      "code_pending": "MOOSOO"
+      "thumb": "thumbs/moosoo_code.jpg"
     },
     {
       "name": "초초로그",
-      "code": "",
+      "code": "CHOCHO",
       "link": "",
       "user_id": "",
-      "upload": "2027-01-02",
+      "upload": "2026-12-31",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 100000,
@@ -1129,15 +1129,14 @@
       "median": 11000,
       "median_n": 9,
       "thumb": "thumbs/choice_o.x.jpg",
-      "account": "이초희 · 연상연하부부·육아·대가족·라이프스타일",
-      "code_pending": "CHOCHO"
+      "account": "이초희 · 연상연하부부·육아·대가족·라이프스타일"
     },
     {
       "name": "진진파파",
-      "code": "",
+      "code": "JJPAPA",
       "link": "",
       "user_id": "",
-      "upload": "2026-12-24",
+      "upload": "2026-12-22",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 200000,
@@ -1155,8 +1154,7 @@
       "median": null,
       "median_n": null,
       "thumb": "",
-      "account": "",
-      "code_pending": "JJPAPA"
+      "account": ""
     }
   ],
   "signups": [
