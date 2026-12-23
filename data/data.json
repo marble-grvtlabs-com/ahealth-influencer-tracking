@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22 21:26",
+  "as_of": "2026-12-23 10:23",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -211,7 +211,7 @@
       "code": "JOUIYE",
       "link": "https://ahealth.onelink.me/0mmS/jouiye",
       "user_id": "6b17b0b9778efceaf159b69e",
-      "upload": "2026-12-14",
+      "upload": "2026-12-13",
       "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 300000,
@@ -671,7 +671,7 @@
       "link": "https://ahealth.onelink.me/0mmS/hyeonh",
       "user_id": "6b2209d1c7786e8b85dd25b0",
       "upload": "2026-12-23",
-      "uploaded": false,
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 300000,
       "cost_note": "3.3% 떼기 전",
@@ -893,7 +893,7 @@
       "code": "LITTLE",
       "link": "https://ahealth.onelink.me/0mmS/little",
       "user_id": "6b2209d6c7786e8b85dd25d2",
-      "upload": "2026-12-30",
+      "upload": "2026-12-22",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 200000,
