@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23 21:32",
+  "as_of": "2026-12-23 21:36",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -700,8 +700,8 @@
       "account": "육아 부부",
       "post": "https://www.instagram.com/reel/DhSnUn7yzus/",
       "posted_at": "2026-12-23 21:20",
-      "views_src": "",
-      "views": null
+      "views_src": "화면",
+      "views": 41
     },
     {
       "name": "송현하",
@@ -3827,7 +3827,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-23 19:07",
+  "mongo_as_of": "2026-12-23 21:35",
   "mixpanel": {
     "as_of": "2026-12-23 21:22",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
