@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23 15:37",
+  "as_of": "2026-12-23 19:20",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -13,7 +13,7 @@
       "cost_note": "VAT 별도",
       "post": "https://www.instagram.com/reel/Df6rhsqSCyJ/",
       "posted_at": "2026-11-19 17:48",
-      "views": 298000,
+      "views": 306000,
       "likes": 942,
       "comments": 25,
       "shares": 112,
@@ -44,7 +44,7 @@
       "cost_note": "3.3% 떼기 전",
       "post": "https://www.instagram.com/reel/Df8bijhzXyq/",
       "posted_at": "2026-11-20 10:05",
-      "views": 529000,
+      "views": 537000,
       "likes": 9920,
       "comments": 103,
       "shares": 1614,
@@ -108,7 +108,7 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 87683,
+      "views": 87784,
       "likes": 651,
       "comments": 153,
       "shares": 0,
@@ -161,7 +161,18 @@
       "likes": 48,
       "comments": 62,
       "round": "1차",
-      "views_src": "화면"
+      "views_src": "화면",
+      "day7": {
+        "views": 15000,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "signups_code": 11,
+        "signups_link": 0,
+        "recorded_at": "2026-12-23 19:20",
+        "note": "9일차 화면 조회(좋아요 등은 이번에 읽지 않음)"
+      }
     },
     {
       "name": "신은희",
@@ -176,7 +187,7 @@
       "campaign": "전환 캠페인",
       "post": "https://www.instagram.com/reel/DgyvBsYS-Ie/",
       "posted_at": "2026-12-11 12:13",
-      "views": 23000,
+      "views": 27000,
       "likes": 179,
       "comments": 8,
       "round": "2차",
@@ -236,7 +247,18 @@
       "account": "15년차 트레이너",
       "up_post": "https://www.instagram.com/reel/Dg4tPqJyU91/",
       "up_views": "3.7만",
-      "views_src": "화면"
+      "views_src": "화면",
+      "day7": {
+        "views": 39000,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "signups_code": 4,
+        "signups_link": 0,
+        "recorded_at": "2026-12-23 19:20",
+        "note": "9일차 화면 조회(좋아요 등은 이번에 읽지 않음)"
+      }
     },
     {
       "name": "정서영",
@@ -311,7 +333,7 @@
       "account": "신혼 구축집 살림·리빙",
       "post": "https://www.instagram.com/reel/DhP69DohtF0/",
       "posted_at": "2026-12-22 20:14",
-      "views": 3439,
+      "views": 4131,
       "views_src": "화면"
     },
     {
@@ -340,11 +362,22 @@
       "up_post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
       "up_views": "1,998",
       "post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
-      "views": 3113,
+      "views": 3124,
       "views_src": "화면",
       "likes": 13,
       "comments": 5,
-      "posted_at": "2026-12-16 16:42"
+      "posted_at": "2026-12-16 16:42",
+      "day7": {
+        "views": 3124,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "signups_code": 2,
+        "signups_link": 0,
+        "recorded_at": "2026-12-23 19:20",
+        "note": "7일차 화면 조회(좋아요 등은 이번에 읽지 않음)"
+      }
     },
     {
       "name": "아는지",
@@ -371,7 +404,7 @@
       "account": "필라테스 강사",
       "post": "https://www.instagram.com/reel/DhPyLWZS2wo/",
       "posted_at": "2026-12-22 18:57",
-      "views": 844,
+      "views": 936,
       "views_src": "화면"
     },
     {
@@ -397,7 +430,7 @@
       "median_n": 10,
       "thumb": "thumbs/money_snack_.jpg",
       "account": "월급 310만 직장인 재테크",
-      "views": 3720,
+      "views": 3734,
       "likes": 35,
       "comments": 16,
       "views_src": "화면",
@@ -457,8 +490,8 @@
       "code": "DUNGJI",
       "link": "https://ahealth.onelink.me/0mmS/dungji",
       "user_id": "6b17b0ba778efceaf159b6a2",
-      "upload": "2026-12-22",
-      "uploaded": false,
+      "upload": "2026-12-23",
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 200000,
       "cost_note": "3.3% 떼기 전",
@@ -474,7 +507,13 @@
       "median": 4494,
       "median_n": 9,
       "thumb": "thumbs/doong.gee.jpg",
-      "account": "대기업 직장인 러너"
+      "account": "대기업 직장인 러너",
+      "post": "https://www.instagram.com/reel/DhSSqH2p-4b/",
+      "posted_at": "2026-12-23 18:20",
+      "likes": 13,
+      "comments": 1,
+      "views": 363,
+      "views_src": "화면"
     },
     {
       "name": "혜니",
@@ -482,7 +521,7 @@
       "link": "https://ahealth.onelink.me/0mmS/hyefit",
       "user_id": "6b17b0bb778efceaf159b6a6",
       "upload": "2026-12-23",
-      "uploaded": false,
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 400000,
       "cost_note": "3.3% 떼기 전",
@@ -498,7 +537,11 @@
       "median": 35500,
       "median_n": 10,
       "thumb": "thumbs/hyeni_fit.jpg",
-      "account": "산후 20kg 감량 워킹맘"
+      "account": "산후 20kg 감량 워킹맘",
+      "post": "https://www.instagram.com/reel/DhSLy15OfH1/",
+      "posted_at": "2026-12-23 17:20",
+      "views": 1070,
+      "views_src": "화면"
     },
     {
       "name": "오세훈",
@@ -525,7 +568,7 @@
       "account": "PT 지도자",
       "post": "https://www.instagram.com/reel/DhP5anezjev/",
       "posted_at": "2026-12-22 20:01",
-      "views": 4582,
+      "views": 4787,
       "views_src": "화면"
     },
     {
@@ -601,7 +644,7 @@
       "account": "다이어트 정보(소속사)",
       "post": "https://www.instagram.com/reel/DhPyZsUoNJt/",
       "posted_at": "2026-12-22 18:59",
-      "views": 1489,
+      "views": 1527,
       "views_src": "화면"
     },
     {
@@ -629,7 +672,7 @@
       "account": "건강 정보",
       "post": "https://www.instagram.com/reel/DhPtjNxyAUt/",
       "posted_at": "2026-12-22 18:17",
-      "views": 538,
+      "views": 573,
       "views_src": "화면"
     },
     {
@@ -681,7 +724,7 @@
       "account": "사춘기 키우는 엄마",
       "post": "https://www.instagram.com/reel/DhRLXEUSPWM/",
       "posted_at": "2026-12-23 07:57",
-      "views": 1364,
+      "views": 1563,
       "views_src": "화면"
     },
     {
@@ -709,7 +752,7 @@
       "account": "덤벨 든 아빠",
       "post": "https://www.instagram.com/reel/DhNfNeozH7z/",
       "posted_at": "2026-12-21 21:33",
-      "views": 2259,
+      "views": 2299,
       "views_src": "화면"
     },
     {
@@ -795,7 +838,7 @@
       "code": "DORONG",
       "link": "https://ahealth.onelink.me/0mmS/dorong",
       "user_id": "6b2209d4c7786e8b85dd25c8",
-      "upload": "2026-12-23",
+      "upload": "2026-12-28",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 100000,
@@ -887,7 +930,7 @@
       "account": "40대 애둘맘 절약 쇼핑",
       "post": "https://www.instagram.com/reel/DhPy2WSR5UF/",
       "posted_at": "2026-12-22 19:03",
-      "views": 3756,
+      "views": 4011,
       "views_src": "화면"
     },
     {
@@ -895,7 +938,7 @@
       "code": "LITTLE",
       "link": "https://ahealth.onelink.me/0mmS/little",
       "user_id": "6b2209d6c7786e8b85dd25d2",
-      "upload": "2026-12-22",
+      "upload": "2026-12-23",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 200000,
@@ -987,7 +1030,7 @@
       "account": "워킹맘 살림",
       "post": "https://www.instagram.com/reel/DhNHgRnh05m/",
       "posted_at": "2026-12-21 18:06",
-      "views": 7525,
+      "views": 7592,
       "views_src": "화면"
     },
     {
@@ -1089,7 +1132,7 @@
       "account": "부부 일상 콩트",
       "thumb": "thumbs/moosoo_code.jpg",
       "posted_at": "2026-12-22 18:17",
-      "views": 2636,
+      "views": 2986,
       "views_src": "화면"
     },
     {
@@ -3734,6 +3777,12 @@
       "at": "2026-12-23 01:25",
       "os": "아이폰",
       "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a2",
+      "at": "2026-12-23 18:41",
+      "os": "아이폰",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -3774,14 +3823,14 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-23 10:29",
+  "mongo_as_of": "2026-12-23 19:07",
   "mixpanel": {
-    "as_of": "2026-12-23 15:37",
+    "as_of": "2026-12-23 19:08",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
     "by_code": {
       "YEONJO": 182,
       "YEOJUN": 83,
-      "JJPAPA": 48,
+      "JJPAPA": 50,
       "GOINGM": 30,
       "NADOSD": 25,
       "EUNHEE": 20,
