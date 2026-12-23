@@ -117,6 +117,12 @@ def render(members):
     
     return camp_cards, rows
 
+def nm(i):
+    """이름 = 업로드 영상 링크, 아래 @아이디 = 릴스 탭 링크."""
+    n = f'<a href="{e(i["post"])}"><b>{e(i["name"])}</b></a>' if i.get("post") else f'<b>{e(i["name"])}</b>'
+    h = i.get("handle")
+    return n + (f' <a class="muted" href="https://www.instagram.com/{e(h)}/reels/">@{e(h)}</a>' if h else "")
+
 def final1(mem):
     f = d.get("round1_final")
     if not f: return ""
@@ -124,7 +130,7 @@ def final1(mem):
     for i in mem:
         c, l, a = cnt(i["user_id"], "code"), cnt(i["user_id"], "link"), up.get(i["name"], 0)
         t = c + l + a; C += i["cost"]; S += t
-        rows.append((i["cost"] / t if t else 9e9, f'<tr><td><b>{e(i["name"])}</b><br><span class="muted">{day(i["upload"])}</span></td><td class="n">{man(i["cost"])}</td><td class="n g">{c}명</td><td class="n">{l}명</td><td class="n">{a}명</td><td class="n g"><b>{t}명</b></td><td class="n"><b>{won(i["cost"] / t) if t else "-"}</b></td></tr>'))
+        rows.append((i["cost"] / t if t else 9e9, f'<tr><td>{nm(i)}<br><span class="muted">{day(i["upload"])}</span></td><td class="n">{man(i["cost"])}</td><td class="n g">{c}명</td><td class="n">{l}명</td><td class="n">{a}명</td><td class="n g"><b>{t}명</b></td><td class="n"><b>{won(i["cost"] / t) if t else "-"}</b></td></tr>'))
     body = "".join(r for _, r in sorted(rows))
     tc = sum(cnt(i["user_id"], "code") for i in mem); tl = sum(cnt(i["user_id"], "link") for i in mem); ta = sum(up.values())
     body += f'<tr class="sum"><td><b>합계</b></td><td class="n"><b>{man(C)}</b></td><td class="n g"><b>{tc}명</b></td><td class="n"><b>{tl}명</b></td><td class="n"><b>{ta}명</b></td><td class="n g"><b>{S}명</b></td><td class="n"><b>{won(C / S)}</b></td></tr>'
@@ -174,7 +180,7 @@ def uplift2(mem):
     for i in ms:
         c, l, a = cnt(i["user_id"], "code"), cnt(i["user_id"], "link"), up.get(i["name"], 0)
         t = c + l + a; C += i["cost"]; S += t
-        rows.append((i["cost"] / t if t else 9e9, f'<tr><td><b>{e(i["name"])}</b><br><span class="muted">{day(i["upload"]) if i.get("uploaded") and i.get("upload") else "업로드 전"}</span></td><td class="n">{man(i["cost"])}</td><td class="n g">{c}명</td><td class="n">{l}명</td><td class="n">{a}명</td><td class="n g"><b>{t}명</b></td><td class="n"><b>{won(i["cost"] / t) if t else "-"}</b></td></tr>'))
+        rows.append((i["cost"] / t if t else 9e9, f'<tr><td>{nm(i)}<br><span class="muted">{day(i["upload"]) if i.get("uploaded") and i.get("upload") else "업로드 전"}</span></td><td class="n">{man(i["cost"])}</td><td class="n g">{c}명</td><td class="n">{l}명</td><td class="n">{a}명</td><td class="n g"><b>{t}명</b></td><td class="n"><b>{won(i["cost"] / t) if t else "-"}</b></td></tr>'))
     tc, tl = (sum(cnt(i["user_id"], v) for i in ms) for v in ("code", "link")); ta = sum(up.values())
     body = "".join(r for _, r in sorted(rows, key=lambda x: x[0])) + f'<tr class="sum"><td><b>합계</b></td><td class="n"><b>{man(C)}</b></td><td class="n g"><b>{tc}명</b></td><td class="n"><b>{tl}명</b></td><td class="n"><b>{ta}명</b></td><td class="n g"><b>{S}명</b></td><td class="n"><b>{won(C / S) if S else "-"}</b></td></tr>'
     top2 = sorted(ms, key=lambda i: -(cnt(i["user_id"]) + up.get(i["name"], 0)))[:2]; t2 = sum(cnt(i["user_id"]) + up.get(i["name"], 0) for i in top2)
