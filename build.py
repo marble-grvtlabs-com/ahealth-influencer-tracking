@@ -118,10 +118,9 @@ def render(members):
     return camp_cards, rows
 
 def nm(i):
-    """이름 = 업로드 영상 링크, 아래 @아이디 = 릴스 탭 링크."""
+    """이름 = 업로드 영상 링크."""
     n = f'<a href="{e(i["post"])}"><b>{e(i["name"])}</b></a>' if i.get("post") else f'<b>{e(i["name"])}</b>'
-    h = i.get("handle")
-    return n + (f' <a class="muted" href="https://www.instagram.com/{e(h)}/reels/">@{e(h)}</a>' if h else "")
+    return n
 
 def final1(mem):
     f = d.get("round1_final")
