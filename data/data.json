@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23 21:36",
+  "as_of": "2026-12-24 10:04",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -3787,6 +3787,24 @@
       "at": "2026-12-23 18:41",
       "os": "아이폰",
       "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a2",
+      "at": "2026-12-23 22:56",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a2",
+      "at": "2026-12-24 07:05",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a2",
+      "at": "2026-12-24 07:13",
+      "os": "안드로이드",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -3827,7 +3845,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-23 21:35",
+  "mongo_as_of": "2026-12-24 10:04",
   "mixpanel": {
     "as_of": "2026-12-23 21:22",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
