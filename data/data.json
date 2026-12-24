@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24 10:04",
+  "as_of": "2026-12-24 10:25",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -13,7 +13,7 @@
       "cost_note": "VAT 별도",
       "post": "https://www.instagram.com/reel/Df6rhsqSCyJ/",
       "posted_at": "2026-11-19 17:48",
-      "views": 306000,
+      "views": 309000,
       "likes": 942,
       "comments": 25,
       "shares": 112,
@@ -44,7 +44,7 @@
       "cost_note": "3.3% 떼기 전",
       "post": "https://www.instagram.com/reel/Df8bijhzXyq/",
       "posted_at": "2026-11-20 10:05",
-      "views": 537000,
+      "views": 538000,
       "likes": 9920,
       "comments": 103,
       "shares": 1614,
@@ -66,7 +66,7 @@
       "campaign": "조회 캠페인",
       "post": "https://www.instagram.com/reel/Df9RtJzB6dW/",
       "posted_at": "2026-11-20 17:56",
-      "views": 574000,
+      "views": 575000,
       "likes": 4665,
       "comments": 98,
       "shares": 11258,
@@ -265,8 +265,8 @@
       "code": "JEOOMI",
       "link": "https://ahealth.onelink.me/0mmS/seoyng",
       "user_id": "",
-      "upload": "2026-12-22",
-      "uploaded": false,
+      "upload": "2026-12-23",
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 100000,
       "cost_note": "3.3% 떼기 전",
@@ -282,7 +282,11 @@
       "median": 13000,
       "median_n": 10,
       "thumb": "thumbs/jeongmi23funny.jpg",
-      "account": "오봉이와 할머니"
+      "account": "오봉이와 할머니",
+      "post": "https://www.instagram.com/reel/DhSzvSjSwQr/",
+      "posted_at": "2026-12-23 23:09",
+      "views": 3571,
+      "views_src": "화면"
     },
     {
       "name": "냐냐효빈",
@@ -333,7 +337,7 @@
       "account": "신혼 구축집 살림·리빙",
       "post": "https://www.instagram.com/reel/DhP69DohtF0/",
       "posted_at": "2026-12-22 20:14",
-      "views": 5190,
+      "views": 5397,
       "views_src": "화면"
     },
     {
@@ -362,7 +366,7 @@
       "up_post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
       "up_views": "1,998",
       "post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
-      "views": 3133,
+      "views": 3155,
       "views_src": "화면",
       "likes": 13,
       "comments": 5,
@@ -404,7 +408,7 @@
       "account": "필라테스 강사",
       "post": "https://www.instagram.com/reel/DhPyLWZS2wo/",
       "posted_at": "2026-12-22 18:57",
-      "views": 1000,
+      "views": 1122,
       "views_src": "화면"
     },
     {
@@ -430,7 +434,7 @@
       "median_n": 10,
       "thumb": "thumbs/money_snack_.jpg",
       "account": "월급 310만 직장인 재테크",
-      "views": 3751,
+      "views": 3802,
       "likes": 35,
       "comments": 16,
       "views_src": "화면",
@@ -467,7 +471,7 @@
       "link": "https://ahealth.onelink.me/0mmS/seorin",
       "user_id": "6b17b0bd778efceaf159b6b4",
       "upload": "2026-12-23",
-      "uploaded": false,
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 100000,
       "cost_note": "3.3% 떼기 전",
@@ -483,7 +487,11 @@
       "median": 5623,
       "median_n": 9,
       "thumb": "thumbs/yunavely_mom.jpg",
-      "account": "키 182 엄마 뷰티·라이프"
+      "account": "키 182 엄마 뷰티·라이프",
+      "post": "https://www.instagram.com/reel/DhSrSTUtUlV/",
+      "posted_at": "2026-12-23 21:55",
+      "views": 2408,
+      "views_src": "화면"
     },
     {
       "name": "둥지",
@@ -512,7 +520,7 @@
       "posted_at": "2026-12-23 18:20",
       "likes": 13,
       "comments": 1,
-      "views": 1900,
+      "views": 3539,
       "views_src": "화면"
     },
     {
@@ -540,7 +548,7 @@
       "account": "산후 20kg 감량 워킹맘",
       "post": "https://www.instagram.com/reel/DhSLy15OfH1/",
       "posted_at": "2026-12-23 17:20",
-      "views": 1929,
+      "views": 4667,
       "views_src": "화면"
     },
     {
@@ -568,7 +576,7 @@
       "account": "PT 지도자",
       "post": "https://www.instagram.com/reel/DhP5anezjev/",
       "posted_at": "2026-12-22 20:01",
-      "views": 4853,
+      "views": 5043,
       "views_src": "화면"
     },
     {
@@ -644,7 +652,7 @@
       "account": "다이어트 정보(소속사)",
       "post": "https://www.instagram.com/reel/DhPyZsUoNJt/",
       "posted_at": "2026-12-22 18:59",
-      "views": 1530,
+      "views": 1554,
       "views_src": "화면"
     },
     {
@@ -672,7 +680,7 @@
       "account": "건강 정보",
       "post": "https://www.instagram.com/reel/DhPtjNxyAUt/",
       "posted_at": "2026-12-22 18:17",
-      "views": 575,
+      "views": 585,
       "views_src": "화면"
     },
     {
@@ -701,7 +709,7 @@
       "post": "https://www.instagram.com/reel/DhSnUn7yzus/",
       "posted_at": "2026-12-23 21:20",
       "views_src": "화면",
-      "views": 41
+      "views": 1105
     },
     {
       "name": "송현하",
@@ -728,7 +736,7 @@
       "account": "사춘기 키우는 엄마",
       "post": "https://www.instagram.com/reel/DhRLXEUSPWM/",
       "posted_at": "2026-12-23 07:57",
-      "views": 1628,
+      "views": 1930,
       "views_src": "화면"
     },
     {
@@ -756,7 +764,7 @@
       "account": "덤벨 든 아빠",
       "post": "https://www.instagram.com/reel/DhNfNeozH7z/",
       "posted_at": "2026-12-21 21:33",
-      "views": 2304,
+      "views": 2346,
       "views_src": "화면"
     },
     {
@@ -934,7 +942,7 @@
       "account": "40대 애둘맘 절약 쇼핑",
       "post": "https://www.instagram.com/reel/DhPy2WSR5UF/",
       "posted_at": "2026-12-22 19:03",
-      "views": 4072,
+      "views": 4173,
       "views_src": "화면"
     },
     {
@@ -1034,7 +1042,7 @@
       "account": "워킹맘 살림",
       "post": "https://www.instagram.com/reel/DhNHgRnh05m/",
       "posted_at": "2026-12-21 18:06",
-      "views": 7742,
+      "views": 8197,
       "views_src": "화면"
     },
     {
@@ -1136,7 +1144,7 @@
       "account": "부부 일상 콩트",
       "thumb": "thumbs/moosoo_code.jpg",
       "posted_at": "2026-12-22 18:17",
-      "views": 3171,
+      "views": 3556,
       "views_src": "화면"
     },
     {
@@ -1189,7 +1197,7 @@
       "thumb": "",
       "account": "",
       "posted_at": "2026-12-22 17:06",
-      "views": 12000,
+      "views": 13000,
       "views_src": "화면",
       "likes": 185,
       "comments": 15
