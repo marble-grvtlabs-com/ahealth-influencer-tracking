@@ -51,7 +51,18 @@
       "saves": 337,
       "campaign": "조회 캠페인",
       "round": "1차",
-      "views_src": "화면"
+      "views_src": "화면",
+      "day7": {
+        "views": 311511,
+        "likes": 6505,
+        "comments": 90,
+        "shares": 1391,
+        "saves": 296,
+        "signups_code": 59,
+        "signups_link": 9,
+        "recorded_at": "2026-11-27 10:26",
+        "note": "7일차 기록(갱신 이력에서 옮김)"
+      }
     },
     {
       "name": "유연조",
@@ -72,7 +83,18 @@
       "shares": 11258,
       "saves": 535,
       "round": "1차",
-      "views_src": "화면"
+      "views_src": "화면",
+      "day7": {
+        "views": 469004,
+        "likes": 4116,
+        "comments": 87,
+        "shares": 10626,
+        "saves": 513,
+        "signups_code": 169,
+        "signups_link": 8,
+        "recorded_at": "2026-11-30 09:15",
+        "note": "9일차 기록(갱신 이력에서 옮김)"
+      }
     },
     {
       "name": "고도비만 미연이",
@@ -93,7 +115,18 @@
       "shares": 2,
       "saves": 12,
       "round": "1차",
-      "views_src": "화면"
+      "views_src": "화면",
+      "day7": {
+        "views": 10000,
+        "likes": 101,
+        "comments": 19,
+        "shares": 2,
+        "saves": 12,
+        "signups_code": 13,
+        "signups_link": 7,
+        "recorded_at": "2026-12-01 21:30",
+        "note": "7일차 기록(갱신 이력에서 옮김)"
+      }
     },
     {
       "name": "나도 산다",
@@ -108,8 +141,8 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 87886,
-      "likes": 654,
+      "views": 88206,
+      "likes": 655,
       "comments": 153,
       "shares": 0,
       "saves": 0,
@@ -142,7 +175,18 @@
       "likes": 87,
       "comments": 6,
       "round": "1차",
-      "views_src": "화면"
+      "views_src": "화면",
+      "day7": {
+        "views": 15363,
+        "likes": 84,
+        "comments": 6,
+        "shares": null,
+        "saves": null,
+        "signups_code": 9,
+        "signups_link": 2,
+        "recorded_at": "2026-12-16 12:45",
+        "note": "12일차 기록(갱신 이력에서 옮김)"
+      }
     },
     {
       "name": "지스터",
@@ -3853,14 +3897,14 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-24 10:04",
+  "mongo_as_of": "2026-12-24 10:22",
   "mixpanel": {
-    "as_of": "2026-12-23 21:22",
+    "as_of": "2026-12-24 10:24",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
     "by_code": {
       "YEONJO": 182,
       "YEOJUN": 83,
-      "JJPAPA": 50,
+      "JJPAPA": 54,
       "GOINGM": 30,
       "NADOSD": 25,
       "EUNHEE": 20,
@@ -3871,11 +3915,12 @@
       "JOUIYE": 4,
       "SEHOON": 3,
       "HEYAJI": 2,
-      "DUNGJI": 1,
+      "DUNGJI": 4,
       "MOOSOO": 1,
       "DORONG": 1,
       "MOSNAK": 1,
-      "ANEUNJ": 1
+      "ANEUNJ": 1,
+      "JEOOMI": 1
     }
   },
   "round1_final": {
