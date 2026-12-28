@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24 15:31",
+  "as_of": "2026-12-28 09:00",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -141,9 +141,9 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 88359,
-      "likes": 654,
-      "comments": 153,
+      "views": 89959,
+      "likes": 660,
+      "comments": 155,
       "shares": 0,
       "saves": 0,
       "day7": {
@@ -381,7 +381,7 @@
       "account": "신혼 구축집 살림·리빙",
       "post": "https://www.instagram.com/reel/DhP69DohtF0/",
       "posted_at": "2026-12-22 20:14",
-      "views": 5426,
+      "views": 5477,
       "views_src": "화면"
     },
     {
@@ -410,7 +410,7 @@
       "up_post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
       "up_views": "1,998",
       "post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
-      "views": 3162,
+      "views": 3179,
       "views_src": "화면",
       "likes": 13,
       "comments": 5,
@@ -452,7 +452,7 @@
       "account": "필라테스 강사",
       "post": "https://www.instagram.com/reel/DhPyLWZS2wo/",
       "posted_at": "2026-12-22 18:57",
-      "views": 1172,
+      "views": 1314,
       "views_src": "화면"
     },
     {
@@ -478,7 +478,7 @@
       "median_n": 10,
       "thumb": "thumbs/money_snack_.jpg",
       "account": "월급 310만 직장인 재테크",
-      "views": 3823,
+      "views": 3885,
       "likes": 35,
       "comments": 16,
       "views_src": "화면",
@@ -915,9 +915,9 @@
     },
     {
       "name": "오묘씨",
-      "code": "OMYOSI",
-      "link": "https://ahealth.onelink.me/0mmS/omyosi",
-      "user_id": "6b2209d5c7786e8b85dd25cc",
+      "code": "OMOSSI",
+      "link": "https://ahealth.onelink.me/0mmS/omossi",
+      "user_id": "6b2cbeee6de357f9cfb2fc0e",
       "upload": "2026-12-28",
       "uploaded": false,
       "channel": "인스타그램 릴스",
@@ -999,7 +999,7 @@
       "link": "https://ahealth.onelink.me/0mmS/little",
       "user_id": "6b2209d6c7786e8b85dd25d2",
       "upload": "2026-12-24",
-      "uploaded": false,
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 200000,
       "cost_note": "3.3% 떼기 전",
@@ -1015,7 +1015,11 @@
       "median": 22500,
       "median_n": 10,
       "thumb": "thumbs/the_littlehouse__.jpg",
-      "account": "50대 전원주택"
+      "account": "50대 전원주택",
+      "post": "https://www.instagram.com/reel/DhU7zD-yG1r/",
+      "posted_at": "2026-12-24 18:58",
+      "views": 5266,
+      "views_src": "화면"
     },
     {
       "name": "김생충",
@@ -3861,6 +3865,30 @@
       "at": "2026-12-24 07:13",
       "os": "안드로이드",
       "via": "code"
+    },
+    {
+      "inviter": "6b2209d6c7786e8b85dd25d2",
+      "at": "2026-12-24 20:22",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-25 06:18",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867e963745c0cc1cd238",
+      "at": "2026-12-27 12:28",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2209d6c7786e8b85dd25d2",
+      "at": "2026-12-25 17:26",
+      "os": "안드로이드",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -3901,27 +3929,28 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-24 15:25",
+  "mongo_as_of": "2026-12-28 08:58",
   "mixpanel": {
-    "as_of": "2026-12-24 15:26",
+    "as_of": "2026-12-28 08:59",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
     "by_code": {
       "YEONJO": 182,
       "YEOJUN": 83,
-      "JJPAPA": 57,
+      "JJPAPA": 66,
       "GOINGM": 30,
       "NADOSD": 25,
       "EUNHEE": 20,
       "MIYEON": 16,
       "ZISTER": 11,
-      "HGYEOL": 9,
+      "HGYEOL": 10,
       "HAESOL": 5,
       "DUNGJI": 4,
       "JOUIYE": 4,
       "SEHOON": 3,
       "JEOOMI": 2,
       "HEYAJI": 2,
-      "MOOSOO": 1,
+      "MOOSOO": 2,
+      "LITTLE": 2,
       "DORONG": 1,
       "MOSNAK": 1,
       "ANEUNJ": 1
@@ -4126,7 +4155,7 @@
     }
   },
   "round2_uplift": {
-    "as_of": "2026-12-24 09:57",
+    "as_of": "2026-12-28 08:58",
     "source": "회사 데이터 창고(Databricks) 회원 표에서 한국 가입 중 광고 매체 기록이 없는 사람",
     "baseline": 397.8,
     "sd": 69.4,
@@ -4307,6 +4336,22 @@
       [
         "12-23",
         326
+      ],
+      [
+        "12-24",
+        297
+      ],
+      [
+        "12-25",
+        263
+      ],
+      [
+        "12-26",
+        359
+      ],
+      [
+        "12-27",
+        383
       ]
     ],
     "uplift": {},
