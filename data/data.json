@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28 21:24",
+  "as_of": "2026-12-28 21:26",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -913,7 +913,9 @@
       "median": 38000,
       "median_n": 10,
       "thumb": "thumbs/omyo_ssi.jpg",
-      "account": "AI 캐릭터 인스타툰"
+      "account": "AI 캐릭터 인스타툰",
+      "post": "https://www.instagram.com/p/DhfW9BOGCXI/",
+      "posted_at": "2026-12-28 20:07"
     },
     {
       "name": "비비",
@@ -3913,9 +3915,9 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-28 21:24",
+  "mongo_as_of": "2026-12-28 21:26",
   "mixpanel": {
-    "as_of": "2026-12-28 21:24",
+    "as_of": "2026-12-28 21:26",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
     "by_code": {
       "YEONJO": 182,
