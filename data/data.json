@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28 15:22",
+  "as_of": "2026-12-28 21:24",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -141,8 +141,8 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 90024,
-      "likes": 660,
+      "views": 90126,
+      "likes": 661,
       "comments": 155,
       "shares": 0,
       "saves": 0,
@@ -897,7 +897,7 @@
       "link": "https://ahealth.onelink.me/0mmS/omossi",
       "user_id": "6b2cbeee6de357f9cfb2fc0e",
       "upload": "2026-12-28",
-      "uploaded": false,
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 400000,
       "cost_note": "3.3% 떼기 전",
@@ -3843,6 +3843,36 @@
       "at": "2026-12-25 17:26",
       "os": "안드로이드",
       "via": "code"
+    },
+    {
+      "inviter": "6b1f3ace0b3f8a3e820cd52c",
+      "at": "2026-12-28 18:47",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-28 20:26",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-28 20:27",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-28 20:44",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-28 21:10",
+      "os": "안드로이드",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -3883,19 +3913,19 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-28 15:22",
+  "mongo_as_of": "2026-12-28 21:24",
   "mixpanel": {
-    "as_of": "2026-12-28 15:22",
+    "as_of": "2026-12-28 21:24",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
     "by_code": {
       "YEONJO": 182,
       "YEOJUN": 83,
-      "JJPAPA": 66,
+      "JJPAPA": 67,
       "GOINGM": 30,
       "NADOSD": 25,
       "EUNHEE": 20,
       "MIYEON": 16,
-      "ZISTER": 11,
+      "ZISTER": 12,
       "HGYEOL": 10,
       "HAESOL": 5,
       "DUNGJI": 4,
@@ -3907,7 +3937,8 @@
       "LITTLE": 2,
       "DORONG": 1,
       "MOSNAK": 1,
-      "ANEUNJ": 1
+      "ANEUNJ": 1,
+      "OMOSSI": 3
     }
   },
   "round1_final": {
