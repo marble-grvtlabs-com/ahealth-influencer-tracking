@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28 10:22",
+  "as_of": "2026-12-28 15:22",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -141,7 +141,7 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 89965,
+      "views": 90024,
       "likes": 660,
       "comments": 155,
       "shares": 0,
@@ -622,30 +622,6 @@
       "posted_at": "2026-12-22 20:01",
       "views": 5093,
       "views_src": "화면"
-    },
-    {
-      "name": "다은",
-      "code": "DAEUNI",
-      "link": "https://ahealth.onelink.me/0mmS/daeuni",
-      "user_id": "6b17b0bc778efceaf159b6b0",
-      "upload": "",
-      "uploaded": false,
-      "channel": "인스타그램 릴스",
-      "cost": 200000,
-      "cost_note": "3.3% 떼기 전",
-      "campaign": "전환 캠페인",
-      "round": "2차",
-      "handle": "cass2000cc",
-      "group": "운동·건강",
-      "category": "러닝·등산",
-      "concept": "러닝·대회 기록",
-      "persona": "30대 여성",
-      "followers": "-",
-      "audience": "2030 러너·하이록스",
-      "median": 20000,
-      "median_n": 9,
-      "thumb": "thumbs/cass2000cc.jpg",
-      "account": "러닝·대회 기록"
     },
     {
       "name": "윤성",
@@ -3907,9 +3883,9 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-28 10:22",
+  "mongo_as_of": "2026-12-28 15:22",
   "mixpanel": {
-    "as_of": "2026-12-28 10:22",
+    "as_of": "2026-12-28 15:22",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
     "by_code": {
       "YEONJO": 182,
