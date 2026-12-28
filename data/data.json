@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28 09:00",
+  "as_of": "2026-12-28 10:22",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -141,7 +141,7 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 89959,
+      "views": 89965,
       "likes": 660,
       "comments": 155,
       "shares": 0,
@@ -816,7 +816,7 @@
       "code": "CHRSTI",
       "link": "https://ahealth.onelink.me/0mmS/chrsti",
       "user_id": "6b2209d2c7786e8b85dd25b6",
-      "upload": "",
+      "upload": "2026-12-30",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 50000,
@@ -894,8 +894,8 @@
       "code": "DORONG",
       "link": "https://ahealth.onelink.me/0mmS/dorong",
       "user_id": "6b2209d4c7786e8b85dd25c8",
-      "upload": "2026-12-24",
-      "uploaded": false,
+      "upload": "2026-12-28",
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 100000,
       "cost_note": "3.3% 떼기 전",
@@ -911,7 +911,9 @@
       "median": 10443,
       "median_n": 10,
       "thumb": "thumbs/workingmom_dororong_.jpg",
-      "account": "40대 워킹맘(얼굴 없음)"
+      "account": "40대 워킹맘(얼굴 없음)",
+      "post": "https://www.instagram.com/reel/DheCHz1PlkY/",
+      "posted_at": "2026-12-28 07:46"
     },
     {
       "name": "오묘씨",
@@ -1044,30 +1046,6 @@
       "median_n": 10,
       "thumb": "thumbs/kimsaengchoong.jpg",
       "account": "짠테크·N잡"
-    },
-    {
-      "name": "등산하는 HYEM",
-      "code": "HYEMNI",
-      "link": "https://ahealth.onelink.me/0mmS/hyemni",
-      "user_id": "6b2209d6c7786e8b85dd25d6",
-      "upload": "2026-12-31",
-      "uploaded": false,
-      "channel": "인스타그램 릴스",
-      "cost": 150000,
-      "cost_note": "3.3% 떼기 전",
-      "campaign": "전환 캠페인",
-      "round": "2차",
-      "handle": "hhhyemnni",
-      "group": "운동·건강",
-      "category": "러닝·등산",
-      "concept": "등산하며 적립",
-      "persona": "30대 여성",
-      "followers": "1만",
-      "audience": "2030 등산",
-      "median": 8765,
-      "median_n": 10,
-      "thumb": "thumbs/hhhyemnni.jpg",
-      "account": "등산 여성"
     },
     {
       "name": "시연",
@@ -3929,9 +3907,9 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-28 08:58",
+  "mongo_as_of": "2026-12-28 10:22",
   "mixpanel": {
-    "as_of": "2026-12-28 08:59",
+    "as_of": "2026-12-28 10:22",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
     "by_code": {
       "YEONJO": 182,
