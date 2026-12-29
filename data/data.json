@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29 21:21",
+  "as_of": "2026-12-29 21:26",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -141,8 +141,8 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 90447,
-      "likes": 661,
+      "views": 90486,
+      "likes": 662,
       "comments": 155,
       "shares": 0,
       "saves": 0,
@@ -4067,7 +4067,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-29 21:21",
+  "mongo_as_of": "2026-12-29 21:26",
   "mixpanel": {
     "as_of": "2026-12-28 21:26",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
