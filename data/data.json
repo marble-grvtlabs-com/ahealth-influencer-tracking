@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29 15:22",
+  "as_of": "2026-12-29 21:21",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -141,7 +141,7 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 90383,
+      "views": 90447,
       "likes": 661,
       "comments": 155,
       "shares": 0,
@@ -1059,7 +1059,7 @@
       "link": "https://ahealth.onelink.me/0mmS/dangra",
       "user_id": "6b2209d7c7786e8b85dd25dc",
       "upload": "2026-12-29",
-      "uploaded": false,
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 200000,
       "cost_note": "3.3% 떼기 전",
@@ -1075,7 +1075,9 @@
       "median": 40000,
       "median_n": 9,
       "thumb": "thumbs/dangdang_rami.jpg",
-      "account": "요양보호 워킹맘"
+      "account": "요양보호 워킹맘",
+      "post": "https://www.instagram.com/reel/DhhlswdR0mw/",
+      "posted_at": "2026-12-29 16:55"
     },
     {
       "name": "연선",
@@ -4013,6 +4015,18 @@
       "at": "2026-12-29 14:24",
       "os": "안드로이드",
       "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-29 16:39",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-29 19:35",
+      "os": "안드로이드",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -4053,7 +4067,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-29 15:22",
+  "mongo_as_of": "2026-12-29 21:21",
   "mixpanel": {
     "as_of": "2026-12-28 21:26",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
