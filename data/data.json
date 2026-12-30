@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30 15:22",
+  "as_of": "2026-12-30 22:23",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -141,8 +141,8 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 90759,
-      "likes": 662,
+      "views": 90849,
+      "likes": 663,
       "comments": 155,
       "shares": 0,
       "saves": 0,
@@ -338,7 +338,7 @@
       "link": "https://ahealth.onelink.me/0mmS/hyobin",
       "user_id": "6b2209d2c7786e8b85dd25ba",
       "upload": "2026-12-30",
-      "uploaded": false,
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 200000,
       "cost_note": "3.3% 떼기 전",
@@ -354,7 +354,9 @@
       "median": 28000,
       "median_n": 9,
       "thumb": "thumbs/nyanya_hyobin.jpg",
-      "account": "가족·육아 상황극"
+      "account": "가족·육아 상황극",
+      "post": "https://www.instagram.com/reel/DhkF4MLAFFt/",
+      "posted_at": "2026-12-30 16:14"
     },
     {
       "name": "씅새댁",
@@ -819,7 +821,7 @@
       "link": "https://ahealth.onelink.me/0mmS/quokka",
       "user_id": "6b2209d2c7786e8b85dd25b8",
       "upload": "2026-12-30",
-      "uploaded": false,
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 350000,
       "cost_note": "3.3% 떼기 전",
@@ -835,7 +837,9 @@
       "median": 61000,
       "median_n": 10,
       "thumb": "thumbs/quokka_fintips.jpg",
-      "account": "직장인 1억 모으기"
+      "account": "직장인 1억 모으기",
+      "post": "https://www.instagram.com/reel/DhkR82SguTb/",
+      "posted_at": "2026-12-30 18:00"
     },
     {
       "name": "햇살부부",
@@ -4065,6 +4069,36 @@
       "at": "2026-12-29 14:23",
       "os": "아이폰",
       "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-30 16:44",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-30 18:30",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-30 20:35",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-30 21:31",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-30 22:08",
+      "os": "아이폰",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -4105,7 +4139,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-30 15:21",
+  "mongo_as_of": "2026-12-30 22:23",
   "mixpanel": {
     "as_of": "2026-12-28 21:26",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
