@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29 21:26",
+  "as_of": "2026-12-30 10:21",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -141,7 +141,7 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 90486,
+      "views": 90691,
       "likes": 662,
       "comments": 155,
       "shares": 0,
@@ -3855,6 +3855,12 @@
       "via": "code"
     },
     {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-28 21:51",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
       "inviter": "6b2cbeee6de357f9cfb2fc0e",
       "at": "2026-12-28 20:26",
       "os": "아이폰",
@@ -3876,12 +3882,6 @@
       "inviter": "6b2cbeee6de357f9cfb2fc0e",
       "at": "2026-12-28 21:10",
       "os": "안드로이드",
-      "via": "code"
-    },
-    {
-      "inviter": "6b17b0ba778efceaf159b6a4",
-      "at": "2026-12-28 21:51",
-      "os": "아이폰",
       "via": "code"
     },
     {
@@ -3994,6 +3994,12 @@
     },
     {
       "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-29 10:17",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
       "at": "2026-12-29 10:21",
       "os": "아이폰",
       "via": "code"
@@ -4025,6 +4031,30 @@
     {
       "inviter": "6b2cbeee6de357f9cfb2fc0e",
       "at": "2026-12-29 19:35",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-29 23:19",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-30 02:41",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-30 08:09",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-30 10:01",
       "os": "안드로이드",
       "via": "code"
     }
@@ -4067,7 +4097,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-29 21:26",
+  "mongo_as_of": "2026-12-30 10:21",
   "mixpanel": {
     "as_of": "2026-12-28 21:26",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
