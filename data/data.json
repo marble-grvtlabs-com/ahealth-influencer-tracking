@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31 10:22",
+  "as_of": "2026-12-31 14:29",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -13,9 +13,9 @@
       "cost_note": "VAT 별도",
       "post": "https://www.instagram.com/reel/Df6rhsqSCyJ/",
       "posted_at": "2026-11-19 17:48",
-      "views": 310000,
-      "likes": 942,
-      "comments": 25,
+      "views": 326708,
+      "likes": 1010,
+      "comments": 26,
       "shares": 112,
       "saves": 98,
       "campaign": "조회 캠페인",
@@ -29,8 +29,7 @@
         "signups_link": 1,
         "recorded_at": "2026-11-26 21:27"
       },
-      "round": "1차",
-      "views_src": "화면"
+      "round": "1차"
     },
     {
       "name": "여준영",
@@ -44,14 +43,13 @@
       "cost_note": "3.3% 떼기 전",
       "post": "https://www.instagram.com/reel/Df8bijhzXyq/",
       "posted_at": "2026-11-20 10:05",
-      "views": 538000,
-      "likes": 9920,
-      "comments": 103,
+      "views": 548297,
+      "likes": 10083,
+      "comments": 104,
       "shares": 1614,
       "saves": 337,
       "campaign": "조회 캠페인",
       "round": "1차",
-      "views_src": "화면",
       "day7": {
         "views": 311511,
         "likes": 6505,
@@ -109,13 +107,12 @@
       "campaign": "전환 캠페인",
       "post": "https://www.instagram.com/reel/DgH8icsCKsi/",
       "posted_at": "2026-11-24 21:23",
-      "views": 16000,
-      "likes": 113,
+      "views": 17378,
+      "likes": 114,
       "comments": 20,
       "shares": 2,
       "saves": 12,
       "round": "1차",
-      "views_src": "화면",
       "day7": {
         "views": 10000,
         "likes": 101,
@@ -141,7 +138,7 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 91027,
+      "views": 91066,
       "likes": 665,
       "comments": 155,
       "shares": 0,
@@ -171,11 +168,10 @@
       "campaign": "전환 캠페인",
       "post": "https://www.instagram.com/reel/DgesMN5AcRr/",
       "posted_at": "2026-12-03 17:23",
-      "views": 16000,
-      "likes": 87,
+      "views": 16494,
+      "likes": 89,
       "comments": 6,
       "round": "1차",
-      "views_src": "화면",
       "day7": {
         "views": 15363,
         "likes": 84,
@@ -201,11 +197,10 @@
       "campaign": "전환 캠페인",
       "post": "https://www.instagram.com/reel/Dg7BgfYzbKQ/",
       "posted_at": "2026-12-14 17:31",
-      "views": 15000,
-      "likes": 48,
-      "comments": 62,
+      "views": 16727,
+      "likes": 52,
+      "comments": 71,
       "round": "1차",
-      "views_src": "화면",
       "day7": {
         "views": 15000,
         "likes": null,
@@ -231,8 +226,8 @@
       "campaign": "전환 캠페인",
       "post": "https://www.instagram.com/reel/DgyvBsYS-Ie/",
       "posted_at": "2026-12-11 12:13",
-      "views": 27000,
-      "likes": 179,
+      "views": 28364,
+      "likes": 183,
       "comments": 8,
       "round": "2차",
       "handle": "ssapsa",
@@ -248,7 +243,6 @@
       "account": "-33kg 러닝 감량",
       "up_post": "https://www.instagram.com/reel/DgyvBsYS-Ie/",
       "up_views": "1.6만",
-      "views_src": "화면",
       "day7": {
         "views": 22000,
         "likes": null,
@@ -274,8 +268,8 @@
       "campaign": "전환 캠페인",
       "post": "https://www.instagram.com/reel/Dg4tPqJyU91/",
       "posted_at": "2026-12-13 19:53",
-      "views": 39000,
-      "likes": 191,
+      "views": 39852,
+      "likes": 198,
       "comments": 3,
       "round": "2차",
       "handle": "h_jotv",
@@ -291,7 +285,6 @@
       "account": "15년차 트레이너",
       "up_post": "https://www.instagram.com/reel/Dg4tPqJyU91/",
       "up_views": "3.7만",
-      "views_src": "화면",
       "day7": {
         "views": 39000,
         "likes": null,
@@ -329,8 +322,9 @@
       "account": "오봉이와 할머니",
       "post": "https://www.instagram.com/reel/DhSzvSjSwQr/",
       "posted_at": "2026-12-23 23:09",
-      "views": 5051,
-      "views_src": "화면"
+      "views": 15214,
+      "likes": 214,
+      "comments": 8
     },
     {
       "name": "냐냐효빈",
@@ -356,7 +350,10 @@
       "thumb": "thumbs/nyanya_hyobin.jpg",
       "account": "가족·육아 상황극",
       "post": "https://www.instagram.com/reel/DhkF4MLAFFt/",
-      "posted_at": "2026-12-30 16:14"
+      "posted_at": "2026-12-30 16:14",
+      "views": 563,
+      "likes": 14,
+      "comments": 5
     },
     {
       "name": "씅새댁",
@@ -383,8 +380,9 @@
       "account": "신혼 구축집 살림·리빙",
       "post": "https://www.instagram.com/reel/DhP69DohtF0/",
       "posted_at": "2026-12-22 20:14",
-      "views": 5477,
-      "views_src": "화면"
+      "views": 5679,
+      "likes": 188,
+      "comments": 30
     },
     {
       "name": "해야지",
@@ -412,9 +410,8 @@
       "up_post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
       "up_views": "1,998",
       "post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
-      "views": 3179,
-      "views_src": "화면",
-      "likes": 13,
+      "views": 3383,
+      "likes": 14,
       "comments": 5,
       "posted_at": "2026-12-16 16:42",
       "day7": {
@@ -455,7 +452,9 @@
       "post": "https://www.instagram.com/reel/DhPyLWZS2wo/",
       "posted_at": "2026-12-22 18:57",
       "views": 1314,
-      "views_src": "화면"
+      "views_src": "화면",
+      "likes": 93,
+      "comments": 3
     },
     {
       "name": "머니스낵",
@@ -480,10 +479,9 @@
       "median_n": 10,
       "thumb": "thumbs/money_snack_.jpg",
       "account": "월급 310만 직장인 재테크",
-      "views": 3885,
-      "likes": 35,
-      "comments": 16,
-      "views_src": "화면",
+      "views": 4297,
+      "likes": 42,
+      "comments": 35,
       "post": "https://www.instagram.com/reel/DhHoxh7y5X1/",
       "posted_at": "2026-12-19 15:03"
     },
@@ -492,7 +490,7 @@
       "code": "JINSUN",
       "link": "https://ahealth.onelink.me/0mmS/jinsun",
       "user_id": "6b17b0bb778efceaf159b6aa",
-      "upload": "2027-01-07",
+      "upload": "2027-01-14",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 400000,
@@ -564,10 +562,9 @@
       "account": "대기업 직장인 러너",
       "post": "https://www.instagram.com/reel/DhSSqH2p-4b/",
       "posted_at": "2026-12-23 18:20",
-      "likes": 13,
-      "comments": 1,
-      "views": 3747,
-      "views_src": "화면"
+      "likes": 38,
+      "comments": 3,
+      "views": 4240
     },
     {
       "name": "혜니",
@@ -594,8 +591,8 @@
       "account": "산후 20kg 감량 워킹맘",
       "post": "https://www.instagram.com/reel/DhSLy15OfH1/",
       "posted_at": "2026-12-23 17:20",
-      "views": 5209,
-      "views_src": "화면"
+      "views": 7648,
+      "comments": 7
     },
     {
       "name": "오세훈",
@@ -622,8 +619,9 @@
       "account": "PT 지도자",
       "post": "https://www.instagram.com/reel/DhP5anezjev/",
       "posted_at": "2026-12-22 20:01",
-      "views": 5093,
-      "views_src": "화면"
+      "views": 6305,
+      "likes": 75,
+      "comments": 26
     },
     {
       "name": "윤성",
@@ -631,7 +629,7 @@
       "link": "https://ahealth.onelink.me/0mmS/runmil",
       "user_id": "6b2209d0c7786e8b85dd25a8",
       "upload": "2026-12-31",
-      "uploaded": false,
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 400000,
       "cost_note": "3.3% 떼기 전",
@@ -647,7 +645,12 @@
       "median": 90000,
       "median_n": 10,
       "thumb": "thumbs/run_military.jpg",
-      "account": "20대 러닝 도전"
+      "account": "20대 러닝 도전",
+      "post": "https://www.instagram.com/reel/DhmD3K-qjA-/",
+      "posted_at": "2026-12-31 10:44",
+      "views": 2423,
+      "likes": 22,
+      "comments": 10
     },
     {
       "name": "평다빵",
@@ -674,8 +677,9 @@
       "account": "다이어트 정보(소속사)",
       "post": "https://www.instagram.com/reel/DhPyZsUoNJt/",
       "posted_at": "2026-12-22 18:59",
-      "views": 1565,
-      "views_src": "화면"
+      "views": 1739,
+      "likes": 7,
+      "comments": 1
     },
     {
       "name": "오늘건강",
@@ -702,8 +706,9 @@
       "account": "건강 정보",
       "post": "https://www.instagram.com/reel/DhPtjNxyAUt/",
       "posted_at": "2026-12-22 18:17",
-      "views": 598,
-      "views_src": "화면"
+      "views": 693,
+      "likes": 12,
+      "comments": 7
     },
     {
       "name": "주누맘",
@@ -730,8 +735,9 @@
       "account": "육아 부부",
       "post": "https://www.instagram.com/reel/DhSnUn7yzus/",
       "posted_at": "2026-12-23 21:20",
-      "views_src": "화면",
-      "views": 1254
+      "views": 2200,
+      "likes": 24,
+      "comments": 5
     },
     {
       "name": "송현하",
@@ -786,8 +792,9 @@
       "account": "덤벨 든 아빠",
       "post": "https://www.instagram.com/reel/DhNfNeozH7z/",
       "posted_at": "2026-12-21 21:33",
-      "views": 2374,
-      "views_src": "화면"
+      "views": 2878,
+      "likes": 45,
+      "comments": 15
     },
     {
       "name": "크리스틴",
@@ -813,7 +820,10 @@
       "thumb": "thumbs/christine_ahn_.jpg",
       "account": "워킹맘 자기관리",
       "post": "https://www.instagram.com/reel/DhjoMsTyktK/",
-      "posted_at": "2026-12-30 11:55"
+      "posted_at": "2026-12-30 11:55",
+      "views": 10167,
+      "likes": 141,
+      "comments": 6
     },
     {
       "name": "정은지",
@@ -839,7 +849,10 @@
       "thumb": "thumbs/quokka_fintips.jpg",
       "account": "직장인 1억 모으기",
       "post": "https://www.instagram.com/reel/DhkR82SguTb/",
-      "posted_at": "2026-12-30 18:00"
+      "posted_at": "2026-12-30 18:00",
+      "views": 2667,
+      "likes": 3,
+      "comments": 8
     },
     {
       "name": "햇살부부",
@@ -864,10 +877,9 @@
       "median_n": 10,
       "thumb": "thumbs/sunshine_couple_yy.jpg",
       "account": "사투리 부부",
-      "views": 14000,
-      "likes": 166,
-      "comments": 10,
-      "views_src": "화면",
+      "views": 23806,
+      "likes": 273,
+      "comments": 17,
       "post": "https://www.instagram.com/reel/DhF1uBvPBR3/",
       "posted_at": "2026-12-18 22:19"
     },
@@ -895,7 +907,10 @@
       "thumb": "thumbs/workingmom_dororong_.jpg",
       "account": "40대 워킹맘(얼굴 없음)",
       "post": "https://www.instagram.com/reel/DheCHz1PlkY/",
-      "posted_at": "2026-12-28 07:46"
+      "posted_at": "2026-12-28 07:46",
+      "views": 1915,
+      "likes": 17,
+      "comments": 3
     },
     {
       "name": "오묘씨",
@@ -921,7 +936,9 @@
       "thumb": "thumbs/omyo_ssi.jpg",
       "account": "AI 캐릭터 인스타툰",
       "post": "https://www.instagram.com/p/DhfW9BOGCXI/",
-      "posted_at": "2026-12-28 20:07"
+      "posted_at": "2026-12-28 20:07",
+      "likes": 684,
+      "comments": 13
     },
     {
       "name": "비비",
@@ -948,8 +965,9 @@
       "account": "초딩맘 일상·등산",
       "post": "https://www.instagram.com/reel/DhUixYaSMbz/",
       "posted_at": "2026-12-24 15:19",
-      "views": 10,
-      "views_src": "화면"
+      "views": 417,
+      "likes": 22,
+      "comments": 3
     },
     {
       "name": "묭언니",
@@ -976,8 +994,9 @@
       "account": "40대 애둘맘 절약 쇼핑",
       "post": "https://www.instagram.com/reel/DhPy2WSR5UF/",
       "posted_at": "2026-12-22 19:03",
-      "views": 4204,
-      "views_src": "화면"
+      "views": 4574,
+      "likes": 28,
+      "comments": 8
     },
     {
       "name": "지후",
@@ -1004,15 +1023,16 @@
       "account": "50대 전원주택",
       "post": "https://www.instagram.com/reel/DhU7zD-yG1r/",
       "posted_at": "2026-12-24 18:58",
-      "views": 5266,
-      "views_src": "화면"
+      "views": 9197,
+      "likes": 464,
+      "comments": 63
     },
     {
       "name": "김생충",
       "code": "CHOONG",
       "link": "https://ahealth.onelink.me/0mmS/choong",
       "user_id": "6b2209d6c7786e8b85dd25d4",
-      "upload": "2026-12-30",
+      "upload": "2026-12-31",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 100000,
@@ -1056,8 +1076,9 @@
       "account": "워킹맘 살림",
       "post": "https://www.instagram.com/reel/DhNHgRnh05m/",
       "posted_at": "2026-12-21 18:06",
-      "views": 8232,
-      "views_src": "화면"
+      "views": 9690,
+      "likes": 48,
+      "comments": 3
     },
     {
       "name": "이아람",
@@ -1083,7 +1104,10 @@
       "thumb": "thumbs/dangdang_rami.jpg",
       "account": "요양보호 워킹맘",
       "post": "https://www.instagram.com/reel/DhhlswdR0mw/",
-      "posted_at": "2026-12-29 16:55"
+      "posted_at": "2026-12-29 16:55",
+      "views": 10530,
+      "likes": 78,
+      "comments": 3
     },
     {
       "name": "연선",
@@ -1095,7 +1119,7 @@
       "channel": "인스타그램 릴스",
       "cost": 100000,
       "cost_note": "",
-      "post": "https://www.instagram.com/share/FVSGKqMXF",
+      "post": "https://www.instagram.com/reel/DhkVUEOtmTV/",
       "campaign": "전환 캠페인",
       "round": "2차",
       "handle": "ximximxeonxeon",
@@ -1108,7 +1132,11 @@
       "median": 6630,
       "median_n": 10,
       "thumb": "thumbs/ximximxeonxeon.jpg",
-      "account": "-27kg 감량"
+      "account": "-27kg 감량",
+      "posted_at": "2026-12-30 18:33",
+      "views": 1129,
+      "likes": 16,
+      "comments": 5
     },
     {
       "name": "무수코드",
@@ -1135,8 +1163,9 @@
       "account": "부부 일상 콩트",
       "thumb": "thumbs/moosoo_code.jpg",
       "posted_at": "2026-12-22 18:17",
-      "views": 3705,
-      "views_src": "화면"
+      "views": 6273,
+      "likes": 42,
+      "comments": 1
     },
     {
       "name": "초초로그",
@@ -1144,11 +1173,11 @@
       "link": "",
       "user_id": "",
       "upload": "2026-12-31",
-      "uploaded": false,
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 100000,
       "cost_note": "",
-      "post": null,
+      "post": "https://www.instagram.com/reel/DhmKb1KMyqq/",
       "campaign": "전환 캠페인",
       "round": "2차",
       "handle": "choice_o.x",
@@ -1161,7 +1190,10 @@
       "median": 11000,
       "median_n": 9,
       "thumb": "thumbs/choice_o.x.jpg",
-      "account": "이초희 · 연상연하부부·육아·대가족·라이프스타일"
+      "account": "이초희 · 연상연하부부·육아·대가족·라이프스타일",
+      "posted_at": "2026-12-31 11:45",
+      "views": 204,
+      "comments": 1
     },
     {
       "name": "진진파파",
@@ -1188,10 +1220,9 @@
       "thumb": "",
       "account": "",
       "posted_at": "2026-12-22 17:06",
-      "views": 13000,
-      "views_src": "화면",
-      "likes": 185,
-      "comments": 15
+      "views": 16881,
+      "likes": 249,
+      "comments": 32
     }
   ],
   "signups": [
@@ -4138,7 +4169,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-31 10:22",
+  "mongo_as_of": "2026-12-31 14:28",
   "mixpanel": {
     "as_of": "2026-12-28 21:26",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
