@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30 22:23",
+  "as_of": "2026-12-31 10:22",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -141,8 +141,8 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 90849,
-      "likes": 663,
+      "views": 91027,
+      "likes": 665,
       "comments": 155,
       "shares": 0,
       "saves": 0,
@@ -1091,11 +1091,11 @@
       "link": "",
       "user_id": "",
       "upload": "2026-12-30",
-      "uploaded": false,
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 100000,
       "cost_note": "",
-      "post": null,
+      "post": "https://www.instagram.com/share/FVSGKqMXF",
       "campaign": "전환 캠페인",
       "round": "2차",
       "handle": "ximximxeonxeon",
@@ -1109,31 +1109,6 @@
       "median_n": 10,
       "thumb": "thumbs/ximximxeonxeon.jpg",
       "account": "-27kg 감량"
-    },
-    {
-      "name": "백간",
-      "code": "BACKBO",
-      "link": "",
-      "user_id": "",
-      "upload": "",
-      "uploaded": false,
-      "channel": "인스타그램 릴스",
-      "cost": 500000,
-      "cost_note": "",
-      "post": null,
-      "campaign": "전환 캠페인",
-      "round": "2차",
-      "handle": "backbombb",
-      "group": "운동·건강",
-      "category": "운동 강사·건강 정보",
-      "concept": "간호사가 쓰는 건강 앱",
-      "persona": "30대 남성 간호사",
-      "followers": "3.2만",
-      "audience": "2030 남녀, 간호·운동·재테크 관심",
-      "median": 61000,
-      "median_n": 9,
-      "thumb": "thumbs/backbombb.jpg",
-      "account": "간호사 · 운동 · 재테크 · 연기 (인증 계정)"
     },
     {
       "name": "무수코드",
@@ -4099,6 +4074,30 @@
       "at": "2026-12-30 22:08",
       "os": "아이폰",
       "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-31 08:14",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-12-31 09:08",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2209d2c7786e8b85dd25b8",
+      "at": "2026-12-31 07:08",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a2",
+      "at": "2026-12-31 00:31",
+      "os": "안드로이드",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -4139,7 +4138,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-30 22:23",
+  "mongo_as_of": "2026-12-31 10:22",
   "mixpanel": {
     "as_of": "2026-12-28 21:26",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
