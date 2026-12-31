@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31 14:29",
+  "as_of": "2026-12-31 15:22",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -382,7 +382,18 @@
       "posted_at": "2026-12-22 20:14",
       "views": 5679,
       "likes": 188,
-      "comments": 30
+      "comments": 30,
+      "day7": {
+        "views": 5679,
+        "likes": 188,
+        "comments": 30,
+        "shares": null,
+        "saves": null,
+        "signups_code": 0,
+        "signups_link": 0,
+        "recorded_at": "2026-12-31 14:29",
+        "note": "8일차 조회(공유·저장은 읽지 못함)"
+      }
     },
     {
       "name": "해야지",
@@ -483,7 +494,18 @@
       "likes": 42,
       "comments": 35,
       "post": "https://www.instagram.com/reel/DhHoxh7y5X1/",
-      "posted_at": "2026-12-19 15:03"
+      "posted_at": "2026-12-19 15:03",
+      "day7": {
+        "views": 4297,
+        "likes": 42,
+        "comments": 35,
+        "shares": null,
+        "saves": null,
+        "signups_code": 1,
+        "signups_link": 0,
+        "recorded_at": "2026-12-31 14:29",
+        "note": "11일차 조회(공유·저장은 읽지 못함)"
+      }
     },
     {
       "name": "김진선",
@@ -564,7 +586,18 @@
       "posted_at": "2026-12-23 18:20",
       "likes": 38,
       "comments": 3,
-      "views": 4240
+      "views": 4240,
+      "day7": {
+        "views": 4240,
+        "likes": 38,
+        "comments": 3,
+        "shares": null,
+        "saves": null,
+        "signups_code": 5,
+        "signups_link": 0,
+        "recorded_at": "2026-12-31 14:29",
+        "note": "7일차 조회(공유·저장은 읽지 못함)"
+      }
     },
     {
       "name": "혜니",
@@ -592,7 +625,18 @@
       "post": "https://www.instagram.com/reel/DhSLy15OfH1/",
       "posted_at": "2026-12-23 17:20",
       "views": 7648,
-      "comments": 7
+      "comments": 7,
+      "day7": {
+        "views": 7648,
+        "likes": null,
+        "comments": 7,
+        "shares": null,
+        "saves": null,
+        "signups_code": 0,
+        "signups_link": 0,
+        "recorded_at": "2026-12-31 14:29",
+        "note": "7일차 조회(공유·저장은 읽지 못함)"
+      }
     },
     {
       "name": "오세훈",
@@ -621,7 +665,18 @@
       "posted_at": "2026-12-22 20:01",
       "views": 6305,
       "likes": 75,
-      "comments": 26
+      "comments": 26,
+      "day7": {
+        "views": 6305,
+        "likes": 75,
+        "comments": 26,
+        "shares": null,
+        "saves": null,
+        "signups_code": 3,
+        "signups_link": 0,
+        "recorded_at": "2026-12-31 14:29",
+        "note": "8일차 조회(공유·저장은 읽지 못함)"
+      }
     },
     {
       "name": "윤성",
@@ -679,7 +734,18 @@
       "posted_at": "2026-12-22 18:59",
       "views": 1739,
       "likes": 7,
-      "comments": 1
+      "comments": 1,
+      "day7": {
+        "views": 1739,
+        "likes": 7,
+        "comments": 1,
+        "shares": null,
+        "saves": null,
+        "signups_code": 0,
+        "signups_link": 0,
+        "recorded_at": "2026-12-31 14:29",
+        "note": "8일차 조회(공유·저장은 읽지 못함)"
+      }
     },
     {
       "name": "오늘건강",
@@ -708,7 +774,18 @@
       "posted_at": "2026-12-22 18:17",
       "views": 693,
       "likes": 12,
-      "comments": 7
+      "comments": 7,
+      "day7": {
+        "views": 693,
+        "likes": 12,
+        "comments": 7,
+        "shares": null,
+        "saves": null,
+        "signups_code": 0,
+        "signups_link": 0,
+        "recorded_at": "2026-12-31 14:29",
+        "note": "8일차 조회(공유·저장은 읽지 못함)"
+      }
     },
     {
       "name": "주누맘",
@@ -737,7 +814,18 @@
       "posted_at": "2026-12-23 21:20",
       "views": 2200,
       "likes": 24,
-      "comments": 5
+      "comments": 5,
+      "day7": {
+        "views": 2200,
+        "likes": 24,
+        "comments": 5,
+        "shares": null,
+        "saves": null,
+        "signups_code": 0,
+        "signups_link": 0,
+        "recorded_at": "2026-12-31 14:29",
+        "note": "7일차 조회(공유·저장은 읽지 못함)"
+      }
     },
     {
       "name": "송현하",
@@ -794,7 +882,18 @@
       "posted_at": "2026-12-21 21:33",
       "views": 2878,
       "likes": 45,
-      "comments": 15
+      "comments": 15,
+      "day7": {
+        "views": 2878,
+        "likes": 45,
+        "comments": 15,
+        "shares": null,
+        "saves": null,
+        "signups_code": 0,
+        "signups_link": 0,
+        "recorded_at": "2026-12-31 14:29",
+        "note": "9일차 조회(공유·저장은 읽지 못함)"
+      }
     },
     {
       "name": "크리스틴",
@@ -881,7 +980,18 @@
       "likes": 273,
       "comments": 17,
       "post": "https://www.instagram.com/reel/DhF1uBvPBR3/",
-      "posted_at": "2026-12-18 22:19"
+      "posted_at": "2026-12-18 22:19",
+      "day7": {
+        "views": 23806,
+        "likes": 273,
+        "comments": 17,
+        "shares": null,
+        "saves": null,
+        "signups_code": 6,
+        "signups_link": 0,
+        "recorded_at": "2026-12-31 14:29",
+        "note": "12일차 조회(공유·저장은 읽지 못함)"
+      }
     },
     {
       "name": "도로롱",
@@ -967,7 +1077,18 @@
       "posted_at": "2026-12-24 15:19",
       "views": 417,
       "likes": 22,
-      "comments": 3
+      "comments": 3,
+      "day7": {
+        "views": 417,
+        "likes": 22,
+        "comments": 3,
+        "shares": null,
+        "saves": null,
+        "signups_code": 0,
+        "signups_link": 0,
+        "recorded_at": "2026-12-31 14:29",
+        "note": "6일차 조회(공유·저장은 읽지 못함)"
+      }
     },
     {
       "name": "묭언니",
@@ -996,7 +1117,18 @@
       "posted_at": "2026-12-22 19:03",
       "views": 4574,
       "likes": 28,
-      "comments": 8
+      "comments": 8,
+      "day7": {
+        "views": 4574,
+        "likes": 28,
+        "comments": 8,
+        "shares": null,
+        "saves": null,
+        "signups_code": 0,
+        "signups_link": 0,
+        "recorded_at": "2026-12-31 14:29",
+        "note": "8일차 조회(공유·저장은 읽지 못함)"
+      }
     },
     {
       "name": "지후",
@@ -1078,7 +1210,18 @@
       "posted_at": "2026-12-21 18:06",
       "views": 9690,
       "likes": 48,
-      "comments": 3
+      "comments": 3,
+      "day7": {
+        "views": 9690,
+        "likes": 48,
+        "comments": 3,
+        "shares": null,
+        "saves": null,
+        "signups_code": 0,
+        "signups_link": 0,
+        "recorded_at": "2026-12-31 14:29",
+        "note": "9일차 조회(공유·저장은 읽지 못함)"
+      }
     },
     {
       "name": "이아람",
@@ -4129,6 +4272,12 @@
       "at": "2026-12-31 00:31",
       "os": "안드로이드",
       "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2026-12-31 14:49",
+      "os": "아이폰",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -4169,7 +4318,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-31 14:28",
+  "mongo_as_of": "2026-12-31 15:21",
   "mixpanel": {
     "as_of": "2026-12-28 21:26",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
