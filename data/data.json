@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01 21:03",
+  "as_of": "2027-01-01 21:22",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -140,7 +140,7 @@
       "posted_at": "2026-11-29 20:30",
       "views": 91428,
       "likes": 667,
-      "comments": 155,
+      "comments": 157,
       "shares": 0,
       "saves": 0,
       "day7": {
@@ -4344,7 +4344,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2027-01-01 21:02",
+  "mongo_as_of": "2027-01-01 21:22",
   "mixpanel": {
     "as_of": "2026-12-28 21:26",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
