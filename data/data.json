@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31 15:26",
+  "as_of": "2027-01-01 21:03",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -138,8 +138,8 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 91067,
-      "likes": 665,
+      "views": 91428,
+      "likes": 667,
       "comments": 155,
       "shares": 0,
       "saves": 0,
@@ -512,7 +512,7 @@
       "code": "JINSUN",
       "link": "https://ahealth.onelink.me/0mmS/jinsun",
       "user_id": "6b17b0bb778efceaf159b6aa",
-      "upload": "2027-01-14",
+      "upload": "2027-01-08",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 400000,
@@ -1165,7 +1165,7 @@
       "link": "https://ahealth.onelink.me/0mmS/choong",
       "user_id": "6b2209d6c7786e8b85dd25d4",
       "upload": "2026-12-31",
-      "uploaded": false,
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 100000,
       "cost_note": "3.3% 떼기 전",
@@ -1181,7 +1181,9 @@
       "median": 42000,
       "median_n": 10,
       "thumb": "thumbs/kimsaengchoong.jpg",
-      "account": "짠테크·N잡"
+      "account": "짠테크·N잡",
+      "post": "https://www.instagram.com/reel/Dhm0wvDyNOk/",
+      "posted_at": "2026-12-31 17:50"
     },
     {
       "name": "시연",
@@ -4278,6 +4280,30 @@
       "at": "2026-12-31 14:49",
       "os": "아이폰",
       "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2027-01-01 09:57",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2027-01-01 11:49",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2027-01-01 17:13",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b2cbeee6de357f9cfb2fc0e",
+      "at": "2027-01-01 17:13",
+      "os": "안드로이드",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -4318,7 +4344,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-31 15:26",
+  "mongo_as_of": "2027-01-01 21:02",
   "mixpanel": {
     "as_of": "2026-12-28 21:26",
     "source": "invite-regist-complete 순 사용자(Databricks product.silver.analysis_events), 초대 코드별, 11/15~",
